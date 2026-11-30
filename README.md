@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35592165/README.md)
+[README.md](https://github.com/user-attachments/files/35593535/README.md)
 # 장 초반 주가 추적 (GitHub Actions → 텔레그램)
 
 평일 09:03에 한국경제TV 해외고수기법·매수유망패턴 포착 종목을 1회 수집하고, 아침 장전 리포트(노션)의 '오늘의 섹터' 종목과 함께 09:05~10:10 5분 간격으로 KIS 시세를 텔레그램에 보냅니다. 결과는 `results/YYYYMMDD.json`으로 커밋되고, Claude가 이를 읽어 노션 리포트에 일지로 정리합니다. 매매 기능은 없습니다.
