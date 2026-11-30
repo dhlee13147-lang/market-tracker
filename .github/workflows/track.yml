@@ -1,9 +1,21 @@
 name: 장 초반 주가 추적
 
-# 실행은 구글 Apps Script가 평일 08:45 KST에 깃헙 API(workflow_dispatch)로 겁니다.
+# 실행은 구글 Apps Script가 깃헙 API(workflow_dispatch)로 겁니다(apps_script/dispatch.gs).
+#   - 평일 06:00 무렵: mode=premarket (장전 데이터 수집 → data/premarket/)
+#   - 평일 08:45     : mode 없음(track, 장 초반 추적)
 # 깃헙 자체 예약(schedule)은 지연이 잦고, 같이 켜 두면 두 번 실행되므로 넣지 않습니다.
+# 과거 날짜 재분석: Actions → Run workflow → backfill_date 에 20261130 (여러 날은 쉼표로) 입력
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "track(장 초반 추적, 기본) / premarket(06:00 장전 데이터 수집)"
+        required: false
+        default: "track"
+      backfill_date:
+        description: "비우면 실시간 추적. 날짜(YYYYMMDD, 쉼표 구분)를 넣으면 그 날짜 1분봉 사후 분석만 실행"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -32,13 +44,26 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-        run: python tracker/main.py
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          BACKFILL_DATE: ${{ inputs.backfill_date }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$MODE" = "premarket" ]; then
+            python tracker/premarket.py
+          elif [ -n "$BACKFILL_DATE" ]; then
+            python tracker/analyze.py --date "$BACKFILL_DATE"
+          else
+            python tracker/main.py
+          fi
       - name: 결과 커밋
         if: always()
+        env:
+          BACKFILL_DATE: ${{ inputs.backfill_date }}
+          MODE: ${{ inputs.mode }}
         run: |
           git config user.name "tracker-bot"
           git config user.email "tracker-bot@users.noreply.github.com"
-          git add results || true
-          git diff --cached --quiet || git commit -m "results $(TZ=Asia/Seoul date +%Y%m%d)"
+          git add results data || true
+          git diff --cached --quiet || git commit -m "${MODE:-track} $(TZ=Asia/Seoul date +%Y%m%d) ${BACKFILL_DATE:+backfill $BACKFILL_DATE}"
           git pull --rebase || true
           git push || true
