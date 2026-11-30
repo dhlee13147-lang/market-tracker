@@ -1,26 +1,30 @@
 #!/usr/bin/env python3
-"""장 초반 주가 추적 (GitHub Actions)
-- 08:30 KST 시작 → 노션 아침 리포트에서 '오늘의 섹터' 종목 확보
-- 09:03 한국경제TV 해외고수기법·매수유망패턴 포착 종목 1회 수집(이후 추가 없음)
-- 09:05~10:10 5분 간격 KIS 시세 조회 → 텔레그램 발송
-- results/YYYYMMDD.json 저장(워크플로가 커밋) → Claude가 읽어 노션 일지로 정리
+"""장 초반 주가 추적 (GitHub Actions) v2
+- 08:45 KST 시작 → 노션 아침 리포트에서 '오늘의 섹터' 종목·테마 확보
+- 09:03 한국경제TV 해외고수기법·매수유망패턴 포착 종목 전체 수집(이후 추가 없음)
+- 09:03~09:05 포착 전체 KIS 시세·일봉 조회 → 9개 지표 점수 → 상위 10종목 선정(scoring.py)
+- 09:05~10:10 5분 간격: 섹터 + 점수 상위 10종목만 텔레그램 발송(나머지는 발송 없이 기록)
+- 10:10 이후: 포착 전체 1분봉 수집 → 종목별·지표별·진입시각별 수익률 데이터화(analyze.py)
+- results/YYYYMMDD.json, data/ 저장(워크플로가 커밋) → Claude가 읽어 노션 일지로 정리
 필요한 Secrets: KIS_APP_KEY, KIS_APP_SECRET, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, NOTION_TOKEN
 """
 import datetime as dt
-import io
 import json
 import os
 import re
 import sys
 import time
-import zipfile
 
 import requests
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import analyze                                   # noqa: E402
+from kisapi import KIS, load_master              # noqa: E402
+from scoring import features, kind_of, score_all, theme_keywords, theme_match   # noqa: E402
 
 KST = dt.timezone(dt.timedelta(hours=9))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTION_PARENT = "424111d4-4844-813c-896a-dd21ca73fd33"
-KIS_BASE = "https://openapi.koreainvestment.com:9443"
 WOWTV_PAGES = [
     ("해외고수기법", "https://www.wowtv.co.kr/Finance/Trading/OverseasTechnique?menuSeq=571",
      ["니콜라스 이론", "윌리암오닐신고", "증권왕 로브단타", "사께다삼천"]),
@@ -29,7 +33,7 @@ WOWTV_PAGES = [
 ]
 CAPTURE_AT = (9, 3)
 TICK_START, TICK_END, INTERVAL_MIN = (9, 5), (10, 10), 5
-MAX_SECTOR, MAX_CAPTURED = 8, 10
+MAX_SECTOR, TOP_N = 9, 10   # 섹터: 업종 3개 × 최대 3종목
 HOLIDAYS = {
     "2026-12-25", "2026-12-31",
     "2027-01-01", "2027-02-08", "2027-02-09", "2027-03-01", "2027-05-03", "2027-05-05", "2027-05-13",
@@ -54,24 +58,6 @@ def sleep_until(h, m, s=0):
 
 
 # ---------------- 종목 마스터(이름→코드) ----------------
-def load_master():
-    """KIS 종목 마스터 파일(코스피·코스닥)에서 {종목명: 코드}"""
-    m = {}
-    for url, tail in (("https://new.real.download.dws.co.kr/common/master/kospi_code.mst.zip", 228),
-                      ("https://new.real.download.dws.co.kr/common/master/kosdaq_code.mst.zip", 222)):
-        try:
-            z = zipfile.ZipFile(io.BytesIO(requests.get(url, timeout=30).content))
-            raw = z.read(z.namelist()[0]).decode("cp949", errors="ignore")
-            for line in raw.splitlines():
-                head = line[:len(line) - tail]
-                code, name = head[0:9].strip(), head[21:].strip()
-                if len(code) == 6 and code.isdigit() and name:
-                    m.setdefault(name, code)
-        except Exception as e:
-            err(f"종목 마스터 실패 {url}: {e}")
-    return m
-
-
 def to_code(name, master):
     name = name.strip()
     if re.fullmatch(r"\d{6}", name):
@@ -149,17 +135,19 @@ def find_today_page(title, token):
 
 
 def sector_stocks(master):
+    """오늘 장전 리포트에서 (섹터 종목 목록, 테마 정보 {'names','codes','keywords'})"""
+    theme = {"names": [], "codes": [], "keywords": []}
     token = os.environ.get("NOTION_TOKEN")
     if not token:
         err("NOTION_TOKEN 없음 → 섹터 종목 생략")
-        return []
+        return [], theme
     d = now()
     title = f"{d:%Y.%m.%d}({WEEKDAY_KO[d.weekday()]}) 장전 리포트"
     try:
         page_id = find_today_page(title, token)
         if not page_id:
             LOG["notes"].append(f"오늘 리포트 없음 또는 접근 불가({title})")
-            return []
+            return [], theme
         lines, stack = [], [page_id]
         while stack:  # 하위 블록까지 펼쳐 읽기(콜아웃·토글 포함)
             for b in block_children(stack.pop(0), token):
@@ -168,24 +156,34 @@ def sector_stocks(master):
                     stack.append(b["id"])
     except Exception as e:
         err(f"노션 읽기 실패: {e}")
-        return []
-    # 1순위: '추적 대상: 005930, 000660' 줄
-    for _, t in lines:
-        if "추적 대상" in t:
-            codes = re.findall(r"\b\d{6}\b", t)
-            if codes:
-                return [{"code": c, "name": None, "src": "섹터"} for c in dict.fromkeys(codes)][:MAX_SECTOR]
-    # 2순위: '06 오늘의 섹터' 구간의 '대장:'·'종목:' 이름
-    names, on = [], False
+        return [], theme
+    # '06 오늘의 섹터' 구간: 업종 소제목(테마)·대장 이름·종목코드 수집
+    names, sec_lines, on = [], [], False
     for typ, t in lines:
         if typ.startswith("heading") and "오늘의 섹터" in t:
             on = True
             continue
-        if on and typ.startswith("heading_3") and re.match(r"0[7-9]", t.strip()):
+        if on and typ.startswith("heading") and re.match(r"0[7-9]", t.strip()):
             break
         if on:
+            sec_lines.append(t)
+            m = re.match(r"\s*\d\.\s*(.+)", t)
+            if typ.startswith("heading") and m:
+                theme["names"].append(m.group(1).strip())
             for seg in re.findall(r"(?:평소 대장|최근 대장)\s*:\s*([^/(]+)", t):
                 names += [x.strip() for x in seg.split(",") if x.strip()]
+    theme["keywords"] = theme_keywords(theme["names"])
+    theme["codes"] = list(dict.fromkeys(re.findall(r"\b\d{6}\b", " ".join(sec_lines))))
+    # 1순위: 섹터별 '추적 대상: 005930, 000660' 줄(여러 줄이면 업종 순서대로 모두 합침)
+    codes = []
+    for _, t in lines:
+        if "추적 대상" in t:
+            codes += re.findall(r"\b\d{6}\b", t)
+    if codes:
+        codes = list(dict.fromkeys(codes))
+        theme["codes"] = list(dict.fromkeys(theme["codes"] + codes))
+        return [{"code": c, "name": None, "src": "섹터"} for c in codes][:MAX_SECTOR], theme
+    # 2순위: 평소 대장·최근 대장 이름 → 코드
     out = []
     for n in dict.fromkeys(names):
         c = to_code(n, master)
@@ -193,7 +191,8 @@ def sector_stocks(master):
             out.append({"code": c, "name": n, "src": "섹터"})
         else:
             LOG["notes"].append(f"섹터 종목 코드 미확인: {n}")
-    return out[:MAX_SECTOR]
+    theme["codes"] = list(dict.fromkeys(theme["codes"] + [o["code"] for o in out]))
+    return out[:MAX_SECTOR], theme
 
 
 # ---------------- 한국경제TV 포착 종목 (09:03 1회) ----------------
@@ -273,45 +272,9 @@ def capture_wowtv(master):
             pg.screenshot(path=os.path.join(ROOT, "results", "debug", f"{now():%Y%m%d}_{safe}.png"), full_page=True)
         br.close()
     LOG["wowtv_raw"] = raw
-    # 탭별로 번갈아 뽑아 최대 10종목
-    by_tab, picked, seen = {}, [], set()
-    for f in found:
-        by_tab.setdefault(f["src"], []).append(f)
-    while len(picked) < MAX_CAPTURED and any(by_tab.values()):
-        for t in list(by_tab):
-            if len(picked) >= MAX_CAPTURED:
-                break
-            if by_tab[t]:
-                f = by_tab[t].pop(0)
-                if f["code"] not in seen:
-                    seen.add(f["code"])
-                    picked.append(f)
-    if not picked:
+    if not found:
         LOG["notes"].append("포착 종목 0개(목록 구조 확인 필요: results/debug 스크린샷·wowtv_raw 참고)")
-    return picked
-
-
-# ---------------- KIS 시세 ----------------
-class KIS:
-    def __init__(self):
-        self.key, self.secret = os.environ["KIS_APP_KEY"], os.environ["KIS_APP_SECRET"]
-        r = requests.post(KIS_BASE + "/oauth2/tokenP", timeout=30,
-                          json={"grant_type": "client_credentials", "appkey": self.key, "appsecret": self.secret})
-        r.raise_for_status()
-        self.token = r.json()["access_token"]
-
-    def quote(self, code):
-        for attempt in range(2):
-            r = requests.get(KIS_BASE + "/uapi/domestic-stock/v1/quotations/inquire-price", timeout=15,
-                             headers={"authorization": f"Bearer {self.token}", "appkey": self.key,
-                                      "appsecret": self.secret, "tr_id": "FHKST01010100", "custtype": "P"},
-                             params={"FID_COND_MRKT_DIV_CODE": "J", "FID_INPUT_ISCD": code})
-            j = r.json()
-            if j.get("rt_cd") == "0":
-                o = j["output"]
-                return {"price": int(o["stck_prpr"]), "chg": float(o["prdy_ctrt"]), "open": int(o["stck_oprc"])}
-            time.sleep(1)
-        raise RuntimeError(j.get("msg1", "KIS 오류"))
+    return found   # 선별은 main()에서 점수로 한다
 
 
 # ---------------- 텔레그램 ----------------
@@ -344,34 +307,76 @@ def save(state):
         json.dump(state, f, ensure_ascii=False, indent=1)
 
 
+def score_candidates(found, sec_codes, theme, kis, meta, date):
+    """포착 전체 → 탭 합치기 → KIS 현재가·일봉 → 9개 지표·점수 → 순위. 섹터 종목은 점수 대상에서 뺀다."""
+    by_code = {}
+    for f in found:
+        d = by_code.setdefault(f["code"], {"code": f["code"], "name": f.get("name"), "tabs": []})
+        if f["src"] not in d["tabs"]:
+            d["tabs"].append(f["src"])
+    rows = []
+    for code, d in by_code.items():
+        if code in sec_codes:
+            continue
+        mname, group = meta.get(code, (None, ""))
+        d["name"] = mname or d["name"] or code
+        d["kind"] = kind_of(d["name"], group)
+        try:
+            q = kis.quote(code)
+            daily = kis.daily(code, date)
+            vols = [v for _, _, v in daily[-20:]]
+            avg20 = sum(vols) / len(vols) if vols else None
+            prev = daily[-1][1] if daily else q["prev_close"]
+            d["f"] = features(q["price"], q["open"], q["high"], q["low"], q["vol"], q["value"], prev, avg20,
+                              len(d["tabs"]), theme_match(code, d["name"], q["industry"], theme), d["kind"])
+            d["quote_0903"] = {k: q[k] for k in ("price", "chg", "open", "high", "low", "vol", "value")}
+        except Exception as e:
+            err(f"09:03 시세 실패 {d['name']}: {e}")
+            d["f"] = {"chg": None, "vs_open": None, "range_pos": None, "rel_vol": None, "value": None, "gap": None,
+                      "n_tabs": len(d["tabs"]), "theme": 0, "kind": d["kind"]}
+        rows.append(d)
+    score_all(rows)
+    return sorted(rows, key=lambda r: (r["rank"] is None, r["rank"] or 0))
+
+
 def main():
     d = now()
     if d.weekday() >= 5 or d.strftime("%Y-%m-%d") in HOLIDAYS:
         print("휴장일 → 종료")
         return
-    state = {"date": d.strftime("%Y-%m-%d"), "interval_min": INTERVAL_MIN, "sector": [], "captured": [],
-             "ticks": [], "telegram_ok": 0, "telegram_fail": 0}
-    master = load_master()
-    names = {v: k for k, v in master.items()}
-    state["sector"] = sector_stocks(master)
+    date = d.strftime("%Y%m%d")
+    state = {"date": d.strftime("%Y-%m-%d"), "interval_min": INTERVAL_MIN, "version": 2, "sector": [], "theme": {},
+             "captured": [], "candidates": [], "timing": {}, "ticks": [], "telegram_ok": 0, "telegram_fail": 0}
+    meta = load_master(err)                         # {코드: (이름, 그룹)}
+    name2code = {v[0]: k for k, v in meta.items()}
+    state["sector"], state["theme"] = sector_stocks(name2code)
     kis = KIS()
 
     sleep_until(*CAPTURE_AT)
+    state["timing"]["capture_start"] = f"{now():%H:%M:%S}"
     try:
-        cap = capture_wowtv(master)
+        found = capture_wowtv(name2code)
     except Exception as e:
         err(f"포착 수집 실패: {e}")
-        cap = []
+        found = []
+    state["timing"]["capture_end"] = f"{now():%H:%M:%S}"
     sec_codes = {s["code"] for s in state["sector"]}
-    for c in cap:
-        if c["code"] in sec_codes:
-            for s in state["sector"]:
-                if s["code"] == c["code"]:
-                    s["src"] += f"·{c['src']}"
-        else:
-            state["captured"].append(c)
-    for s in state["sector"] + state["captured"]:
-        s["name"] = s.get("name") or names.get(s["code"], s["code"])
+    for f in found:   # 섹터 종목이 포착되면 출처에 탭명 덧붙임
+        for s in state["sector"]:
+            if s["code"] == f["code"] and f["src"] not in s["src"]:
+                s["src"] += f"·{f['src']}"
+    for s in state["sector"]:
+        s["name"] = s.get("name") or meta.get(s["code"], (s["code"],))[0]
+
+    cands = score_candidates(found, sec_codes, state["theme"], kis, meta, date)
+    state["timing"]["scored_at"] = f"{now():%H:%M:%S}"
+    top = [c for c in cands if c["rank"] and c["rank"] <= TOP_N]
+    for c in cands:
+        c["sent"] = c in top
+    state["candidates"] = [{k: c.get(k) for k in ("code", "name", "kind", "tabs", "f", "sub", "score", "eligible",
+                                                  "rank", "sent", "quote_0903")} for c in cands]
+    state["captured"] = [{"code": c["code"], "name": c["name"], "src": "·".join(c["tabs"]), "score": c["score"],
+                          "rank": c["rank"]} for c in top]
     allx = state["sector"] + state["captured"]
     for s in allx:  # 이름이 같은 종목(예: 비슷한 ETF)은 코드로 구분
         if sum(1 for x in allx if x["name"] == s["name"]) > 1:
@@ -380,39 +385,56 @@ def main():
 
     t = now().replace(hour=TICK_START[0], minute=TICK_START[1], second=0, microsecond=0)
     end = now().replace(hour=TICK_END[0], minute=TICK_END[1], second=0, microsecond=0)
-    step = INTERVAL_MIN
     first = True
     while t <= end:
         if (now() - t).total_seconds() > 120:  # 늦게 시작해 이미 지난 회차는 건너뜀
             LOG["notes"].append(f"{t:%H:%M} 회차 건너뜀(실행 지연)")
-            t += dt.timedelta(minutes=step)
+            t += dt.timedelta(minutes=INTERVAL_MIN)
             continue
         sleep_until(t.hour, t.minute)
         tick = {"time": f"{t:%H:%M}", "quotes": {}}
         for s in state["sector"] + state["captured"]:
             try:
-                tick["quotes"][s["code"]] = kis.quote(s["code"])
+                q = kis.quote(s["code"])
+                tick["quotes"][s["code"]] = {"price": q["price"], "chg": q["chg"], "open": q["open"]}
             except Exception as e:
                 err(f"{t:%H:%M} {s['name']} 시세 실패: {e}")
-            time.sleep(0.15)
         state["ticks"].append(tick)
         lines = [f"[추적 {t:%H:%M}] 전일 대비 %"]
-        for label, group in (("섹터", state["sector"]), ("포착(09:03)", state["captured"])):
+        for label, group in (("섹터", state["sector"]), (f"포착 점수 상위{TOP_N}", state["captured"])):
             if not group:
                 continue
             lines.append(f"■ {label}")
             for s in group:
                 q = tick["quotes"].get(s["code"])
-                tag = f" ({s['src']})" if first and label.startswith("포착") else ""
+                tag = f" [{s['score']:.0f}점·{s['src']}]" if first and "score" in s else ""
                 lines.append(f"{s['name']} {fmt(q['chg']) if q else '—'}{tag}")
-        if first and LOG["notes"]:
-            lines.append("※ " + " / ".join(LOG["notes"])[:300])
+        if first:
+            lines.append(f"※ 포착 {len(cands)}종목 중 점수 상위 {len(state['captured'])}종목 발송(나머지는 기록만)")
+            if LOG["notes"]:
+                lines.append("※ " + " / ".join(LOG["notes"])[:300])
         ok = telegram("\n".join(lines))
         state["telegram_ok" if ok else "telegram_fail"] += 1
         save(state)
         first = False
-        t += dt.timedelta(minutes=step)
+        t += dt.timedelta(minutes=INTERVAL_MIN)
     save(state)
+
+    # 10:10 이후: 1분봉 사후 분석(포착 전체·지표별·진입 시각별 수익률)
+    sleep_until(TICK_END[0], TICK_END[1], 40)   # 10:10 분봉이 닫힐 시간을 둔다
+    try:
+        a = analyze.run(date, kis, meta, log=print)
+        et = {r["entry"]: r["avg_ret"] for r in a["entry_timing"] if r["group"] == "포착 전체"}
+        telegram(f"[추적 {now():%H:%M}] 사후 분석 완료\n포착 {a['n_candidates']}종목 평균 {a['avg_ret_all']}% · "
+                 f"상위10 {a['avg_ret_top10']}% (09:03→10:10)\n진입 시각별 평균: "
+                 + " / ".join(f"{k} {v}%" for k, v in et.items()))
+    except Exception as e:
+        err(f"사후 분석 실패: {e}")
+        with open(os.path.join(ROOT, "results", f"{date}.json"), encoding="utf-8") as f:
+            st_ = json.load(f)
+        st_["errors"] = LOG["errors"]
+        with open(os.path.join(ROOT, "results", f"{date}.json"), "w", encoding="utf-8") as f:
+            json.dump(st_, f, ensure_ascii=False, indent=1)
     print("완료", json.dumps({k: state[k] for k in ("telegram_ok", "telegram_fail")}, ensure_ascii=False))
 
 
