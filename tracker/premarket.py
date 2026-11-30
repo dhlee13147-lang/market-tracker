@@ -3,7 +3,8 @@
 06:40 장전 리포트(Claude 예약 작업)가 PlayMCP 없이 읽을 수 있도록 국내 데이터를 미리 모아 커밋한다.
   1) 한국경제TV 테마 등락: 테마 목록(등락률·상승/하락 종목 수) + 선택 테마의 '세부보기' 구성종목(Playwright)
   2) 테마 구성종목 KIS 일봉 → 전일 등락률·전일 거래대금·20거래일 평균 거래대금, 시가총액(상위 후보만)
-       평소 대장   = 20거래일 평균 거래대금 상위 3 (동률이면 시가총액)  ← 추적 대상
+       평소 대장   = 20거래일 평균 거래대금 상위 3 (동률이면 시가총액, 평균 10억원 미만 제외)  ← 추적 대상
+                     조건을 넘는 종목이 2개 미만이면 usual_leaders를 비워 섹터 3 후보에서 빠지게 한다
        전일 주도주 = 상승 종목 중 전일 거래대금 상위 2 + 전일 상승률 1위(전일 거래대금 10억원 이상)
      테마 등락률은 구성종목 단순평균으로 KIS 기준 재계산해 부호·값을 검증한다.
   3) 코스피·코스닥 지수(종가·등락률·60거래일 종가 고점), 핀테크 피어 5종 전일 시세
@@ -31,16 +32,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 THEME_URL = "https://www.wowtv.co.kr/Finance/DomesticStock/ThemaPart?menuSeq=471"
 N_UP, N_DOWN = 8, 4                 # 구성종목까지 펼칠 상승·하락 테마 수
 N_USUAL, MIN_PREV_VALUE_EOK = 3, 10.0
+MIN_USUAL_VALUE_EOK, MIN_USUAL_COUNT = 10.0, 2   # 평소 대장 최소 20일 평균 거래대금(억원)·최소 종목 수
 EXCLUDE = re.compile(r"레버리지|인버스|우선주|ETF|ETN|스팩|그룹주")
 PEERS = [("462860", "더즌"), ("234340", "헥토파이낸셜"), ("294570", "쿠콘"), ("060250", "NHN KCP"), ("064260", "다날")]
 DOZEN_CORP_CODE = "01563667"
 # 매크로 시험 조회 후보(KIS 해외 기간별 시세). 코드는 문서·예제 기준 추정 → 첫 실행 로그(macro_probe)로 확정 후 정리
+# 2026-11-30 시험 실행에서 응답이 확인된 코드만 유지(달러인덱스·금은 응답 없음 → 장전 리포트가 웹 고정 출처로 채움)
 MACRO_PROBES = [
-    ("미 10년물(%)", "I", "Y0202"), ("미 10년물(%)", "I", "US10Y"),
-    ("달러인덱스", "N", "DXY"), ("달러인덱스", "N", ".DXY"),
-    ("원/달러", "X", "FX@KRW"),
-    ("VIX", "N", "VIX"), ("VIX", "N", ".VIX"),
-    ("금", "S", "GOLD"),
+    ("미 10년물(%)", "I", "Y0202"),
+    ("VIX", "N", "VIX"),
+    ("원/달러", "X", "FX@KRW"),   # 서울 현물환율(참고용, NDF 아님)
 ]
 LOG = {"errors": [], "notes": []}
 now = lambda: dt.datetime.now(KST)
@@ -206,7 +207,13 @@ def enrich_theme(name, codes, kis, meta, cache, base_date, today):
             except Exception:
                 cache[s["code"]]["mktcap_eok"] = None
         s["mktcap_eok"] = cache[s["code"]]["mktcap_eok"]
-    usual = sorted(cand, key=lambda s: (-s["avg_value20_eok"], -(s.get("mktcap_eok") or 0)))[:N_USUAL]
+    ranked = sorted(cand, key=lambda s: (-s["avg_value20_eok"], -(s.get("mktcap_eok") or 0)))
+    usual = [s for s in ranked if s["avg_value20_eok"] >= MIN_USUAL_VALUE_EOK][:N_USUAL]
+    usual_note = None
+    if len(usual) < MIN_USUAL_COUNT:   # 거래대금 조건을 넘는 대장이 부족 → 섹터 3 후보에서 제외되도록 비움
+        usual_note = (f"평소 대장 부족: 20일 평균 거래대금 {MIN_USUAL_VALUE_EOK:.0f}억원 이상 {len(usual)}종목"
+                      f"(필요 {MIN_USUAL_COUNT}) → 섹터 3 후보 제외")
+        usual = []
     risers = [s for s in plain if s["chg"] > 0]
     prev = sorted(risers, key=lambda s: -s["value_prev_eok"])[:2]
     top_chg = sorted([s for s in risers if s["value_prev_eok"] >= MIN_PREV_VALUE_EOK], key=lambda s: -s["chg"])[:1]
@@ -220,6 +227,7 @@ def enrich_theme(name, codes, kis, meta, cache, base_date, today):
         "n_up_kis": sum(1 for s in valid if s["chg"] > 0), "n_down_kis": sum(1 for s in valid if s["chg"] < 0),
         "chg_kis_avg": avg,
         "usual_leaders": [pick(s, ("code", "name", "avg_value20_eok", "mktcap_eok", "chg")) for s in usual],
+        "usual_note": usual_note,
         "prev_leaders": [dict(pick(s, ("code", "name", "chg", "value_prev_eok")),
                               basis="상승률 1위" if s in top_chg and s not in prev[:2] else "거래대금 상위") for s in prev],
         "members": sorted([pick(s, ("code", "name", "kind", "prev_close", "chg", "value_prev_eok", "avg_value20_eok", "note"))
@@ -305,7 +313,8 @@ def main():
     base = daily_full(kis, "005930", today)
     base_date = base[-1]["date"] if base else None
     out = {"date": today, "generated_at": now().strftime("%Y-%m-%d %H:%M:%S"), "base_date": base_date,
-           "basis": {"usual_leaders": f"구성종목 중 20거래일 평균 거래대금 상위 {N_USUAL}(동률 시 시가총액), 보통주만",
+           "basis": {"usual_leaders": (f"구성종목 중 20거래일 평균 거래대금 상위 {N_USUAL}(동률 시 시가총액), 보통주만, "
+                                f"평균 {MIN_USUAL_VALUE_EOK:.0f}억원 미만 제외, {MIN_USUAL_COUNT}종목 미만이면 비움(섹터 3 후보 제외)"),
                      "prev_leaders": f"상승 종목 중 전일 거래대금 상위 2 + 전일 상승률 1위(전일 거래대금 {MIN_PREV_VALUE_EOK:.0f}억원 이상)",
                      "theme_chg_kis": "구성종목 전일 등락률 단순평균(KIS 일봉)"}}
     out["indices"] = indices(kis, today)
