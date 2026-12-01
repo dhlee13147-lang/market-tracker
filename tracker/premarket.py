@@ -24,7 +24,7 @@ import time
 import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kisapi import KIS, daily_full, index_daily, load_master, overseas_daily   # noqa: E402
+from kisapi import KIS, daily_full, index_daily, load_master, overseas_daily, parallel_map   # noqa: E402
 from scoring import kind_of                                                    # noqa: E402
 
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -175,24 +175,36 @@ def select_themes(themes, _):
 
 
 # ---------------- 2) 구성종목 KIS 지표·대장 ----------------
+def stock_info(code, kis, meta, base_date, today):
+    """종목 1개 일봉 → 전일 등락률·전일 거래대금·20거래일 평균 거래대금"""
+    mname, group = meta.get(code, (code, ""))
+    s = {"code": code, "name": mname, "kind": kind_of(mname, group)}
+    try:
+        d = daily_full(kis, code, today)
+        last = d[-1] if d else None
+        if last and last["date"] == base_date and len(d) >= 2:
+            s.update({"prev_close": last["close"], "chg": _pct(last["close"], d[-2]["close"]),
+                      "value_prev_eok": round(last["value"] / 1e8, 2),
+                      "avg_value20_eok": round(st.mean(r["value"] for r in d[-20:]) / 1e8, 2)})
+        else:
+            s["note"] = f"전일({base_date}) 일봉 없음(거래정지 등)"
+    except Exception as e:
+        s["note"] = f"일봉 실패: {e}"[:100]
+    return s
+
+
+def prefetch(codes, kis, meta, cache, base_date, today):
+    """선택 테마 구성종목 전체를 동시에 미리 조회해 cache에 채움"""
+    todo = [c for c in dict.fromkeys(codes) if c not in cache]
+    for s in parallel_map(lambda c: stock_info(c, kis, meta, base_date, today), todo):
+        cache[s["code"]] = s
+
+
 def enrich_theme(name, codes, kis, meta, cache, base_date, today):
     stocks = []
     for code in codes:
         if code not in cache:
-            mname, group = meta.get(code, (code, ""))
-            s = {"code": code, "name": mname, "kind": kind_of(mname, group)}
-            try:
-                d = daily_full(kis, code, today)
-                last = d[-1] if d else None
-                if last and last["date"] == base_date and len(d) >= 2:
-                    s.update({"prev_close": last["close"], "chg": _pct(last["close"], d[-2]["close"]),
-                              "value_prev_eok": round(last["value"] / 1e8, 2),
-                              "avg_value20_eok": round(st.mean(r["value"] for r in d[-20:]) / 1e8, 2)})
-                else:
-                    s["note"] = f"전일({base_date}) 일봉 없음(거래정지 등)"
-            except Exception as e:
-                s["note"] = f"일봉 실패: {e}"[:100]
-            cache[code] = s
+            cache[code] = stock_info(code, kis, meta, base_date, today)
         stocks.append(dict(cache[code]))
     valid = [s for s in stocks if s.get("chg") is not None]
     plain = [s for s in valid if s["kind"] == "주식" and not re.search(r"우$|우B$|스팩", s["name"] or "")]
@@ -325,6 +337,7 @@ def main():
         err(f"테마 수집 실패: {e}")
         themes, members, raw = [], {}, {}
     cache, selected = {}, []
+    prefetch([c for t in select_themes(themes, None) for c in members.get(t["name"], [])], kis, meta, cache, base_date, today)
     for t in select_themes(themes, None):
         info = enrich_theme(t["name"], members.get(t["name"], []), kis, meta, cache, base_date, today)
         if t["sign"] and info["chg_kis_avg"] is not None and (info["chg_kis_avg"] > 0) != (t["sign"] > 0):
