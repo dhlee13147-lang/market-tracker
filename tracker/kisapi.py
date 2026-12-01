@@ -4,18 +4,31 @@
 - daily : 국내주식기간별시세 일봉 (FHKST03010100) — 전일 종가·20일 평균 거래량
 - minute: 주식일별분봉조회 (FHKST03010230) — 과거 일자 포함 1분봉, 1회 최대 120건
   · 분봉 시각(stck_cntg_hour)은 그 1분의 시작 시각(0905 = 09:05:00~09:05:59)
-호출 간격은 MIN_INTERVAL로 제한하고, 초당 호출 제한(EGW00201)이면 1초 쉬고 재시도한다.
+호출 간격은 MIN_INTERVAL로 제한하고(여러 스레드가 함께 써도 전체 기준), 초당 호출 제한(EGW00201)이면 1초 쉬고 재시도한다.
+v3.1: 스레드별 requests.Session으로 연결 재사용(호출마다 새 TLS 연결 → 지연의 주원인), parallel_map 추가.
 """
 import datetime as dt
 import io
 import os
+import threading
 import time
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
 KIS_BASE = "https://openapi.koreainvestment.com:9443"
-MIN_INTERVAL = 0.07   # 초당 약 14건(실전 계좌 제한보다 여유 있게)
+MIN_INTERVAL = 0.07   # 전체 초당 약 14건(실전 계좌 제한보다 여유 있게)
+WORKERS = 6           # 동시 조회 스레드 수(호출 간격 제한은 전체 공통)
+
+
+def parallel_map(fn, items, workers=WORKERS):
+    """items 순서를 유지하며 fn을 동시에 실행. 개별 예외는 fn 안에서 처리할 것"""
+    items = list(items)
+    if not items:
+        return []
+    with ThreadPoolExecutor(max_workers=min(workers, len(items))) as ex:
+        return list(ex.map(fn, items))
 
 
 def _i(x, default=0):
@@ -35,21 +48,36 @@ def _f(x, default=0.0):
 class KIS:
     def __init__(self):
         self.key, self.secret = os.environ["KIS_APP_KEY"], os.environ["KIS_APP_SECRET"]
-        r = requests.post(KIS_BASE + "/oauth2/tokenP", timeout=30,
-                          json={"grant_type": "client_credentials", "appkey": self.key, "appsecret": self.secret})
+        self._tls = threading.local()
+        self._lock = threading.Lock()
+        self._next = 0.0
+        r = self._session().post(KIS_BASE + "/oauth2/tokenP", timeout=30,
+                                 json={"grant_type": "client_credentials", "appkey": self.key, "appsecret": self.secret})
         r.raise_for_status()
         self.token = r.json()["access_token"]
-        self._last = 0.0
+
+    def _session(self):
+        """스레드마다 연결을 재사용하는 세션 1개"""
+        s = getattr(self._tls, "s", None)
+        if s is None:
+            s = self._tls.s = requests.Session()
+        return s
+
+    def _throttle(self):
+        """모든 스레드 합계 기준으로 호출 간격 MIN_INTERVAL 보장"""
+        with self._lock:
+            now = time.time()
+            slot = max(now, self._next)
+            self._next = slot + MIN_INTERVAL
+        if slot > now:
+            time.sleep(slot - now)
 
     def _get(self, path, tr_id, params, tries=3):
         j = {}
         for _ in range(tries):
-            wait = MIN_INTERVAL - (time.time() - self._last)
-            if wait > 0:
-                time.sleep(wait)
-            self._last = time.time()
+            self._throttle()
             try:
-                r = requests.get(KIS_BASE + path, timeout=15, params=params,
+                r = self._session().get(KIS_BASE + path, timeout=15, params=params,
                                  headers={"authorization": f"Bearer {self.token}", "appkey": self.key,
                                           "appsecret": self.secret, "tr_id": tr_id, "custtype": "P"})
                 j = r.json()
