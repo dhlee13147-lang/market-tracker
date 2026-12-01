@@ -21,7 +21,7 @@ import statistics as st
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kisapi import KIS, load_master          # noqa: E402
+from kisapi import KIS, load_master, parallel_map   # noqa: E402
 from scoring import (INDICATORS, features, kind_of, price_at, score_all,   # noqa: E402
                      snapshot_from_bars, theme_match)
 
@@ -107,9 +107,9 @@ def build_day(date, state, kis, meta, log=print):
     cands = candidates_from_state(state)
     sector = {s["code"]: s for s in state.get("sector", [])}
     theme = state.get("theme") or {}
-    rows, minute_rows = [], []
     codes = list(dict.fromkeys(list(sector) + list(cands)))
-    for code in codes:
+
+    def one(code):   # 종목 1개: 일봉·1분봉(·업종) 조회 → 지표·수익률 (6개 스레드 동시 실행)
         is_sec = code in sector
         c = cands.get(code, {"name": None, "tabs": [], "live": {}})
         mname, group = meta.get(code, (None, ""))
@@ -130,7 +130,7 @@ def build_day(date, state, kis, meta, log=print):
         except Exception as e:
             bars, r["note"] = [], (r["note"] + f" 분봉 실패: {e}")[:120]
         r["bars"] = len(bars)
-        minute_rows += [[code, b["t"], b["o"], b["h"], b["l"], b["c"], b["v"]] for b in bars]
+        mrows = [[code, b["t"], b["o"], b["h"], b["l"], b["c"], b["v"]] for b in bars]
         if theme.get("keywords"):
             try:
                 r["industry"] = kis.quote(code).get("industry", "")
@@ -157,7 +157,11 @@ def build_day(date, state, kis, meta, log=print):
             r["max_up"], r["max_up_time"] = _ret(p["0903"], hi["h"] or hi["c"]), hi["t"]
             r["max_down"], r["max_down_time"] = _ret(p["0903"], lo["l"] or lo["c"]), lo["t"]
         r["live_score"], r["live_rank"], r["sent"] = c["live"].get("score"), c["live"].get("rank"), c["live"].get("sent")
-        rows.append(r)
+        return r, mrows
+
+    out = parallel_map(one, codes)
+    rows = [r for r, _ in out]
+    minute_rows = [m for _, ms in out for m in ms]
     # 점수(포착 종목만, 분봉 기준 재계산 → 날짜 간 일관된 비교용)
     cap = [r for r in rows if r["group"] != "섹터"]
     score_all(cap)
