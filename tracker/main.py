@@ -19,7 +19,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import analyze                                   # noqa: E402
-from kisapi import KIS, load_master              # noqa: E402
+from kisapi import KIS, load_master, parallel_map  # noqa: E402
 from scoring import features, kind_of, score_all, theme_keywords, theme_match   # noqa: E402
 
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -314,10 +314,8 @@ def score_candidates(found, sec_codes, theme, kis, meta, date):
         d = by_code.setdefault(f["code"], {"code": f["code"], "name": f.get("name"), "tabs": []})
         if f["src"] not in d["tabs"]:
             d["tabs"].append(f["src"])
-    rows = []
-    for code, d in by_code.items():
-        if code in sec_codes:
-            continue
+    def one(d):   # 종목 1개: 현재가·일봉 → 9개 지표 (6개 스레드가 동시에 실행, 호출 간격 제한은 kisapi가 공통 관리)
+        code = d["code"]
         mname, group = meta.get(code, (None, ""))
         d["name"] = mname or d["name"] or code
         d["kind"] = kind_of(d["name"], group)
@@ -334,7 +332,9 @@ def score_candidates(found, sec_codes, theme, kis, meta, date):
             err(f"09:03 시세 실패 {d['name']}: {e}")
             d["f"] = {"chg": None, "vs_open": None, "range_pos": None, "rel_vol": None, "value": None, "gap": None,
                       "n_tabs": len(d["tabs"]), "theme": 0, "kind": d["kind"]}
-        rows.append(d)
+        return d
+
+    rows = parallel_map(one, [d for code, d in by_code.items() if code not in sec_codes])
     score_all(rows)
     return sorted(rows, key=lambda r: (r["rank"] is None, r["rank"] or 0))
 
@@ -345,7 +345,7 @@ def main():
         print("휴장일 → 종료")
         return
     date = d.strftime("%Y%m%d")
-    state = {"date": d.strftime("%Y-%m-%d"), "interval_min": INTERVAL_MIN, "version": 2, "sector": [], "theme": {},
+    state = {"date": d.strftime("%Y-%m-%d"), "interval_min": INTERVAL_MIN, "version": 3, "sector": [], "theme": {},
              "captured": [], "candidates": [], "timing": {}, "ticks": [], "telegram_ok": 0, "telegram_fail": 0}
     meta = load_master(err)                         # {코드: (이름, 그룹)}
     name2code = {v[0]: k for k, v in meta.items()}
@@ -383,32 +383,31 @@ def main():
             s["name"] = f"{s['name']}({s['code']})"
     save(state)
 
-    t = now().replace(hour=TICK_START[0], minute=TICK_START[1], second=0, microsecond=0)
-    end = now().replace(hour=TICK_END[0], minute=TICK_END[1], second=0, microsecond=0)
-    first = True
-    while t <= end:
-        if (now() - t).total_seconds() > 120:  # 늦게 시작해 이미 지난 회차는 건너뜀
-            LOG["notes"].append(f"{t:%H:%M} 회차 건너뜀(실행 지연)")
-            t += dt.timedelta(minutes=INTERVAL_MIN)
-            continue
-        sleep_until(t.hour, t.minute)
-        tick = {"time": f"{t:%H:%M}", "quotes": {}}
-        for s in state["sector"] + state["captured"]:
+    def do_tick(label, first):
+        """label 시각 회차: 섹터+상위10 시세 조회(동시) → 텔레그램 발송"""
+        tick = {"time": f"{label:%H:%M}", "quotes": {}}
+        group_all = state["sector"] + state["captured"]
+
+        def q1(x):
             try:
-                q = kis.quote(s["code"])
-                tick["quotes"][s["code"]] = {"price": q["price"], "chg": q["chg"], "open": q["open"]}
+                q = kis.quote(x["code"])
+                return x["code"], {"price": q["price"], "chg": q["chg"], "open": q["open"]}
             except Exception as e:
-                err(f"{t:%H:%M} {s['name']} 시세 실패: {e}")
+                err(f"{label:%H:%M} {x['name']} 시세 실패: {e}")
+                return x["code"], None
+        for code, q in parallel_map(q1, group_all):
+            if q:
+                tick["quotes"][code] = q
         state["ticks"].append(tick)
-        lines = [f"[추적 {t:%H:%M}] 전일 대비 %"]
-        for label, group in (("섹터", state["sector"]), (f"포착 점수 상위{TOP_N}", state["captured"])):
+        lines = [f"[추적 {label:%H:%M}] 전일 대비 %"]
+        for title, group in (("섹터", state["sector"]), (f"포착 점수 상위{TOP_N}", state["captured"])):
             if not group:
                 continue
-            lines.append(f"■ {label}")
-            for s in group:
-                q = tick["quotes"].get(s["code"])
-                tag = f" [{s['score']:.0f}점·{s['src']}]" if first and "score" in s else ""
-                lines.append(f"{s['name']} {fmt(q['chg']) if q else '—'}{tag}")
+            lines.append(f"■ {title}")
+            for x in group:
+                q = tick["quotes"].get(x["code"])
+                tag = f" [{x['score']:.0f}점·{x['src']}]" if first and "score" in x else ""
+                lines.append(f"{x['name']} {fmt(q['chg']) if q else '—'}{tag}")
         if first:
             lines.append(f"※ 포착 {len(cands)}종목 중 점수 상위 {len(state['captured'])}종목 발송(나머지는 기록만)")
             if LOG["notes"]:
@@ -416,6 +415,25 @@ def main():
         ok = telegram("\n".join(lines))
         state["telegram_ok" if ok else "telegram_fail"] += 1
         save(state)
+
+    t = now().replace(hour=TICK_START[0], minute=TICK_START[1], second=0, microsecond=0)
+    end = now().replace(hour=TICK_END[0], minute=TICK_END[1], second=0, microsecond=0)
+    first = True
+    while t <= end:
+        if (now() - t).total_seconds() > 120:
+            if first:   # 첫 회차는 건너뛰지 않고 지금 바로 발송(점수 계산 지연 대비)
+                label = now().replace(second=0, microsecond=0)
+                LOG["notes"].append(f"첫 회차 {t:%H:%M} 지연 → {label:%H:%M} 즉시 발송")
+                do_tick(label, True)
+                first = False
+                while t <= label:   # 즉시 발송한 시각 이전 회차는 중복 발송하지 않음
+                    t += dt.timedelta(minutes=INTERVAL_MIN)
+                continue
+            LOG["notes"].append(f"{t:%H:%M} 회차 건너뜀(실행 지연)")   # 그 밖에 이미 지난 회차는 건너뜀
+            t += dt.timedelta(minutes=INTERVAL_MIN)
+            continue
+        sleep_until(t.hour, t.minute)
+        do_tick(t, first)
         first = False
         t += dt.timedelta(minutes=INTERVAL_MIN)
     save(state)
