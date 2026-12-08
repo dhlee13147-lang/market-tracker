@@ -169,7 +169,8 @@ def build_day(date, state, kis, meta, log=print):
         r.setdefault("score", None)
         r.setdefault("rank", None)
         r.setdefault("eligible", None)
-        r["top10"] = bool(r["rank"] and r["rank"] <= TOP_N)
+        # 상위10 = 09:05에 실제로 발송한 종목(재채점 순위가 아님). 발송 기록이 없는 과거 날짜만 재계산 순위 사용
+        r["top10"] = bool(r.get("sent")) if state.get("candidates") else bool(r["rank"] and r["rank"] <= TOP_N)
         for k, _ in INDICATORS:
             r[k] = r["f"].get(k)
     log(f"분석 {date}: 종목 {len(rows)}개(포착 {len(cap)}), 분봉 {len(minute_rows)}건")
@@ -264,7 +265,7 @@ def write_outputs(date, rows, minute_rows):
         "avg_ret_all": _mean([r.get("ret0903") for r in allc]), "win_rate_all": _win([r.get("ret0903") for r in allc]),
         "avg_ret_top10": _mean([r.get("ret0903") for r in top]), "win_rate_top10": _win([r.get("ret0903") for r in top]),
         "top10": [{"code": r["code"], "name": r["name"], "score": r["score"], "ret0903": r.get("ret0903")}
-                  for r in sorted(top, key=lambda r: r["rank"])],
+                  for r in sorted(top, key=lambda r: r.get("live_rank") or r["rank"] or 999)],
         "entry_timing": ent, "indicator_returns": ind,
     }
 
