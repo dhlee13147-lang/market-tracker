@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""장 초반 주가 추적 (GitHub Actions) v2
+"""장 초반 주가 추적 (GitHub Actions) v4 — 모의매매 알림 추가(주문 기능 없음)
 - 08:45 KST 시작 → 노션 아침 리포트에서 '오늘의 섹터' 종목·테마 확보
 - 09:03 한국경제TV 해외고수기법·매수유망패턴 포착 종목 전체 수집(이후 추가 없음)
 - 09:03~09:05 포착 전체 KIS 시세·일봉 조회 → 9개 지표 점수 → 상위 10종목 선정(scoring.py)
-- 09:05~10:10 5분 간격: 섹터 + 점수 상위 10종목만 텔레그램 발송(나머지는 발송 없이 기록)
+- 09:05~10:10 5분 간격: 섹터 + 점수 상위 10종목(주식, 전일 대비 8% 미만)만 텔레그램 발송(나머지는 발송 없이 기록)
+- 09:05~10:10 1분 간격: 상위 10종목이 전일 종가 -2%에 닿으면 매수 신호, 이후 +3% 익절·-2% 손절·10:10 정리 알림(strategy.py)
 - 10:10 이후: 포착 전체 1분봉 수집 → 종목별·지표별·진입시각별 수익률 데이터화(analyze.py)
 - results/YYYYMMDD.json, data/ 저장(워크플로가 커밋) → Claude가 읽어 노션 일지로 정리
 필요한 Secrets: KIS_APP_KEY, KIS_APP_SECRET, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, NOTION_TOKEN
@@ -19,6 +20,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import analyze                                   # noqa: E402
+import strategy                                  # noqa: E402
 from kisapi import KIS, load_master, parallel_map  # noqa: E402
 from scoring import features, kind_of, score_all, theme_keywords, theme_match   # noqa: E402
 
@@ -327,6 +329,7 @@ def score_candidates(found, sec_codes, theme, kis, meta, date):
             prev = daily[-1][1] if daily else q["prev_close"]
             d["f"] = features(q["price"], q["open"], q["high"], q["low"], q["vol"], q["value"], prev, avg20,
                               len(d["tabs"]), theme_match(code, d["name"], q["industry"], theme), d["kind"])
+            d["prev_close"] = prev
             d["quote_0903"] = {k: q[k] for k in ("price", "chg", "open", "high", "low", "vol", "value")}
         except Exception as e:
             err(f"09:03 시세 실패 {d['name']}: {e}")
@@ -370,18 +373,84 @@ def main():
 
     cands = score_candidates(found, sec_codes, state["theme"], kis, meta, date)
     state["timing"]["scored_at"] = f"{now():%H:%M:%S}"
-    top = [c for c in cands if c["rank"] and c["rank"] <= TOP_N]
+    # 발송(매수 후보) = 순위가 있는 종목 중 주식이면서 전일 대비 8% 미만, 점수순 10개. 제외 종목도 candidates에는 모두 기록
+    top = [c for c in cands if c["rank"] and c["kind"] == "주식" and c["f"]["chg"] < strategy.MAX_CHG][:TOP_N]
     for c in cands:
         c["sent"] = c in top
     state["candidates"] = [{k: c.get(k) for k in ("code", "name", "kind", "tabs", "f", "sub", "score", "eligible",
-                                                  "rank", "sent", "quote_0903")} for c in cands]
+                                                  "rank", "sent", "quote_0903", "prev_close")} for c in cands]
     state["captured"] = [{"code": c["code"], "name": c["name"], "src": "·".join(c["tabs"]), "score": c["score"],
-                          "rank": c["rank"]} for c in top]
+                          "rank": c["rank"], "tabs": c["tabs"], "kind": c["kind"],
+                          "prev_close": c.get("prev_close")} for c in top]
     allx = state["sector"] + state["captured"]
     for s in allx:  # 이름이 같은 종목(예: 비슷한 ETF)은 코드로 구분
         if sum(1 for x in allx if x["name"] == s["name"]) > 1:
             s["name"] = f"{s['name']}({s['code']})"
     save(state)
+
+    live = {"trades": {}}   # 모의매매 진행 상태 {코드: 매매}
+
+    def send(text):
+        ok = telegram(text)
+        state["telegram_ok" if ok else "telegram_fail"] += 1
+
+    def watch_step():
+        """1분마다: 후보 1분봉 조회 → strategy.simulate → 새 매수·매도만 알림. 오류가 나도 추적은 계속한다."""
+        cur = f"{now():%H%M}"
+        if not state["captured"] or cur <= strategy.BUY_FROM or live.get("done"):
+            return
+        # 매수 마감 뒤에는 보유 종목만 조회
+        codes = [x for x in state["captured"] if cur <= strategy.BUY_UNTIL
+                 or (x["code"] in live["trades"] and live["trades"][x["code"]]["result"] == "보유")]
+        if not codes:
+            return
+
+        def bars1(x):
+            try:
+                return x["code"], kis.minute(x["code"], date, f"{cur}00")
+            except Exception as e:
+                err(f"{cur} {x['name']} 1분봉 실패: {e}")
+                return x["code"], None
+        live.setdefault("bars", {}).update({c: b for c, b in parallel_map(bars1, codes) if b})
+        for t in strategy.simulate(state["captured"], live["bars"], cur):
+            old = live["trades"].get(t["code"])
+            if old is None and (len(live["trades"]) >= strategy.MAX_POS):
+                continue
+            if old is not None and old["result"] != "보유":
+                continue
+            live["trades"][t["code"]] = t
+            if old is None:
+                e, qty = t["entry"], t["qty"]
+                buy = f"20만원이면 {qty}주({qty * e:,}원)" if qty else f"1주 {e:,}원(20만원 초과, 수익률로 기록)"
+                send(f"🔵 [매수 신호 {len(live['trades'])}/{strategy.MAX_POS}] {t['name']}\n"
+                     f"전일 종가 -2% 도달 · 점수 {t['score']:.0f} · {t['tabs']}\n"
+                     f"기준가 {e:,}원 ({t['entry_t'][:2]}:{t['entry_t'][2:]}) → {buy}\n"
+                     f"익절 {strategy.tp_price(e):,}원(+3%) / 손절 {strategy.sl_price(e):,}원(-2%)\n"
+                     f"둘 다 안 닿으면 10:10 정리 (모의)")
+            if t["result"] != "보유":
+                icon = {"익절": "🟢", "손절": "🔴"}.get(t["result"], "⚪")
+                send(f"{icon} [{t['result']}] {t['name']} {fmt(t['ret'])}%\n"
+                     f"{t['entry']:,}원 → {t['exit']:,}원 · 20만원 기준 {t['pnl']:+,}원 (모의)")
+        if cur >= strategy.EXIT:
+            live["done"] = True
+
+    def safe_step():
+        try:
+            watch_step()
+        except Exception as e:
+            err(f"모의매매 감시 실패: {e}")
+
+    def watch_until(t):
+        """t까지 기다리면서 매분 4초에 후보를 감시한다."""
+        while now() < t:
+            nxt = now().replace(second=4, microsecond=0)
+            if nxt <= now():
+                nxt += dt.timedelta(minutes=1)
+            if nxt >= t:
+                sleep_until(t.hour, t.minute, t.second)
+                return
+            time.sleep(max(0, (nxt - now()).total_seconds()))
+            safe_step()
 
     def do_tick(label, first):
         """label 시각 회차: 섹터+상위10 시세 조회(동시) → 텔레그램 발송"""
@@ -400,16 +469,30 @@ def main():
                 tick["quotes"][code] = q
         state["ticks"].append(tick)
         lines = [f"[추적 {label:%H:%M}] 전일 대비 %"]
-        for title, group in (("섹터", state["sector"]), (f"포착 점수 상위{TOP_N}", state["captured"])):
-            if not group:
-                continue
-            lines.append(f"■ {title}")
-            for x in group:
+        pos = live["trades"]
+        if pos:
+            lines.append("■ 모의매매 (매수가 대비 %)")
+            for t in pos.values():
+                q = tick["quotes"].get(t["code"])
+                r = t["ret"] if t["ret"] is not None else ((q["price"] / t["entry"] - 1) * 100 if q else None)
+                lines.append(f"{t['name']} {fmt(r) if r is not None else '—'} {t['result']}")
+        if state["captured"]:
+            lines.append(f"■ 매수 후보 (-{strategy.DIP:.0f}% 도달 시)")
+            for x in state["captured"]:
+                if x["code"] in pos:
+                    continue
                 q = tick["quotes"].get(x["code"])
-                tag = f" [{x['score']:.0f}점·{x['src']}]" if first and "score" in x else ""
-                lines.append(f"{x['name']} {fmt(q['chg']) if q else '—'}{tag}")
+                tag = f" [{x['score']:.0f}점·{x['src']}]" if first else ""
+                buy = f" → {strategy.dip_price(x['prev_close']):,}원" if first and x.get("prev_close") else ""
+                lines.append(f"{x['name']} {fmt(q['chg']) if q else '—'}{buy}{tag}")
+        if state["sector"]:
+            lines.append("■ 섹터")
+            for x in state["sector"]:
+                q = tick["quotes"].get(x["code"])
+                lines.append(f"{x['name']} {fmt(q['chg']) if q else '—'}")
         if first:
-            lines.append(f"※ 포착 {len(cands)}종목 중 점수 상위 {len(state['captured'])}종목 발송(나머지는 기록만)")
+            lines.append(f"※ 포착 {len(cands)}종목 중 후보 {len(state['captured'])}종목. → 는 매수 기준가(전일 종가 -2%)")
+            lines.append("※ 09:50까지 닿으면 종목당 20만원·최대 5종목, 없으면 관망(모의)")
             if LOG["notes"]:
                 lines.append("※ " + " / ".join(LOG["notes"])[:300])
         ok = telegram("\n".join(lines))
@@ -432,20 +515,39 @@ def main():
             LOG["notes"].append(f"{t:%H:%M} 회차 건너뜀(실행 지연)")   # 그 밖에 이미 지난 회차는 건너뜀
             t += dt.timedelta(minutes=INTERVAL_MIN)
             continue
-        sleep_until(t.hour, t.minute)
+        watch_until(t)
         do_tick(t, first)
         first = False
         t += dt.timedelta(minutes=INTERVAL_MIN)
+    save(state)
+
+    # 10:10 정리 알림
+    if now() < end + dt.timedelta(minutes=30):
+        sleep_until(TICK_END[0], TICK_END[1], 4)
+        safe_step()
+        for c, t in live["trades"].items():   # 마지막 1분봉 조회가 실패해 남은 종목
+            if t["result"] == "보유":
+                send(f"⚪ [정리] {t['name']} 시세 미확인 — 10:10 정리 대상 (모의)")
     save(state)
 
     # 10:10 이후: 1분봉 사후 분석(포착 전체·지표별·진입 시각별 수익률)
     sleep_until(TICK_END[0], TICK_END[1], 40)   # 10:10 분봉이 닫힐 시간을 둔다
     try:
         a = analyze.run(date, kis, meta, log=print)
-        et = {r["entry"]: r["avg_ret"] for r in a["entry_timing"] if r["group"] == "포착 전체"}
-        telegram(f"[추적 {now():%H:%M}] 사후 분석 완료\n포착 {a['n_candidates']}종목 평균 {a['avg_ret_all']}% · "
-                 f"상위10 {a['avg_ret_top10']}% (09:03→10:10)\n진입 시각별 평균: "
-                 + " / ".join(f"{k} {v}%" for k, v in et.items()))
+        r = strategy.rebuild(date)                # 모의매매 기록·노션 본문(저장된 전체 날짜 재계산)
+        td, cu = r["today"], r["cum"]
+        msg = [f"[모의매매 {now():%H:%M}] {d:%m/%d} 결과"]
+        msg += [f"{t['name']} {fmt(t['ret'])}% {t['result']} (최고 {fmt(t['max_up'])}%)" for t in r["trades"]] or ["-2% 도달 후보 없음 → 관망"]
+        if td["n"]:
+            msg.append(f"오늘 {td['n']}건 · 손익 {td['pnl']:+,}원")
+        if cu["n"]:
+            msg.append(f"누적 {r['days']}일 {cu['n']}건 · 승률 {cu['win'] / cu['n'] * 100:.0f}% (익절 {cu['tp']}·플러스 {cu['plus']}"
+                       f"·마이너스 {cu['minus']}·손절 {cu['sl']}) · {cu['pnl']:+,}원")
+        if r["cum_base"]["n"]:
+            msg.append(f"비교: 09:05 전부 매수 누적 건당 {fmt(r['cum_base']['avg_ret'])}%"
+                       + (f" / 주 전략 {fmt(cu['avg_ret'])}%" if cu["n"] else ""))
+        msg.append(f"포착 전체 {a['n_candidates']}종목 평균 {a['avg_ret_all']}% (09:03→10:10)")
+        telegram("\n".join(msg))
     except Exception as e:
         err(f"사후 분석 실패: {e}")
         with open(os.path.join(ROOT, "results", f"{date}.json"), encoding="utf-8") as f:
