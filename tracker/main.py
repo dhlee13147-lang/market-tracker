@@ -4,7 +4,8 @@
 - 09:03 한국경제TV 해외고수기법·매수유망패턴 포착 종목 전체 수집(이후 추가 없음)
 - 09:03~09:05 포착 전체 KIS 시세·일봉 조회 → 9개 지표 점수 → 상위 10종목 선정(scoring.py)
 - 09:05~10:10 5분 간격: 섹터 + 점수 상위 10종목(주식, 전일 대비 8% 미만)만 텔레그램 발송(나머지는 발송 없이 기록)
-- 09:05~10:10 1분 간격: 상위 10종목이 전일 종가 -2%에 닿으면 매수 신호, 이후 +3% 익절·-2% 손절·10:10 정리 알림(strategy.py)
+- 09:05~09:50 3초 간격: 상위 10종목 현재가 확인 → 전일 종가 -1.5% 접근·-2% 이하 매수 가능·반등 시 매수 보류 알림(모의)
+- 09:05~10:10 1분 간격: 상위 10종목이 전일 종가 -2%에 닿은 뒤 -2% 이하에서만 매수로 기록, 이후 +3% 익절·-2% 손절·10:10 정리 알림(strategy.py)
 - 10:10 이후: 포착 전체 1분봉 수집 → 종목별·지표별·진입시각별 수익률 데이터화(analyze.py)
 - results/YYYYMMDD.json, data/ 저장(워크플로가 커밋) → Claude가 읽어 노션 일지로 정리
 필요한 Secrets: KIS_APP_KEY, KIS_APP_SECRET, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, NOTION_TOKEN
@@ -25,6 +26,7 @@ from kisapi import KIS, load_master, parallel_map  # noqa: E402
 from scoring import features, kind_of, score_all, theme_keywords, theme_match   # noqa: E402
 
 KST = dt.timezone(dt.timedelta(hours=9))
+FAST_SEC, FAST_MAX, NEAR = 3, 12, 1.5   # 현재가 감시 간격(초), 조회 실패가 많을 때 최대 간격(초), 접근 알림 기준(전일 종가 -%)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTION_PARENT = "424111d4-4844-813c-896a-dd21ca73fd33"
 WOWTV_PAGES = [
@@ -389,6 +391,7 @@ def main():
     save(state)
 
     live = {"trades": {}}   # 모의매매 진행 상태 {코드: 매매}
+    fast = {"near": set(), "hold": set(), "hit": set(), "low": {}, "failed": set(), "gap": FAST_SEC}   # 3초 감시 상태
 
     def send(text):
         ok = telegram(text)
@@ -420,11 +423,12 @@ def main():
                 continue
             live["trades"][t["code"]] = t
             if old is None:
+                fast["hit"].add(t["code"])   # 이미 매수로 기록한 종목은 3초 감시에서 제외
                 e, qty = t["entry"], t["qty"]
                 buy = f"20만원이면 {qty}주({qty * e:,}원)" if qty else f"1주 {e:,}원(20만원 초과, 수익률로 기록)"
-                send(f"🔵 [매수 신호 {len(live['trades'])}/{strategy.MAX_POS}] {t['name']}\n"
-                     f"전일 종가 -2% 도달 · 점수 {t['score']:.0f} · {t['tabs']}\n"
-                     f"기준가 {e:,}원 ({t['entry_t'][:2]}:{t['entry_t'][2:]}) → {buy}\n"
+                send(f"📝 [모의 매수 {len(live['trades'])}/{strategy.MAX_POS}] {t['name']}\n"
+                     f"전일 종가 -2% 이하 매수 · 점수 {t['score']:.0f} · {t['tabs']}\n"
+                     f"매수가 {e:,}원 ({t['entry_t'][:2]}:{t['entry_t'][2:]}) → {buy}\n"
                      f"익절 {strategy.tp_price(e):,}원(+3%) / 손절 {strategy.sl_price(e):,}원(-2%)\n"
                      f"둘 다 안 닿으면 10:10 정리 (모의)")
             if t["result"] != "보유":
@@ -440,17 +444,69 @@ def main():
         except Exception as e:
             err(f"모의매매 감시 실패: {e}")
 
+    def fast_step():
+        """매수 시간(09:05~09:50)에 후보 현재가를 확인해 -1.5% 접근, -2% 이하 매수 가능을 바로 알린다.
+        -2%에 닿았지만 현재가가 이미 더 비싸면 매수 보류로 알리고, 다시 -2% 이하로 오면 매수 가능을 알린다.
+        확인 사이에 잠깐 닿고 반등한 경우도 당일 저가가 새로 낮아진 것으로 잡는다(09:05 이전 저가는 제외)."""
+        cur = f"{now():%H%M}"
+        if not (strategy.BUY_FROM <= cur < strategy.BUY_UNTIL) or len(live["trades"]) >= strategy.MAX_POS:
+            return
+        codes = [x for x in state["captured"] if x.get("prev_close") and x["code"] not in fast["hit"]]
+        if not codes:
+            return
+
+        def q1(x):
+            try:
+                return x, kis.quote(x["code"], tries=1)
+            except Exception as e:
+                if x["code"] not in fast["failed"]:   # 같은 종목 오류는 한 번만 기록
+                    fast["failed"].add(x["code"])
+                    err(f"{now():%H:%M:%S} {x['name']} 현재가 감시 실패: {e}")
+                return x, None
+        got = parallel_map(q1, codes)
+        ok = [(x, q) for x, q in got if q and q["price"]]
+        # 절반 넘게 실패하면 호출 제한으로 보고 간격을 늘리고, 정상이면 원래대로 되돌린다
+        fast["gap"] = min(fast["gap"] * 2, FAST_MAX) if len(ok) * 2 < len(got) else FAST_SEC
+        for x, q in sorted(ok, key=lambda p: -(p[0]["score"] or 0)):
+            code, pc, limit = x["code"], x["prev_close"], strategy.dip_price(x["prev_close"])
+            before = fast["low"].get(code)
+            fast["low"][code] = q["low"] or q["price"]
+            chg = (q["price"] / pc - 1) * 100
+            wick = before is not None and 0 < q["low"] < before and q["low"] <= limit
+            if q["price"] <= limit:
+                fast["hit"].add(code)
+                send(f"🔵 [매수 가능] {x['name']} {fmt(chg)}%\n"
+                     f"현재가 {q['price']:,}원 ≤ 상한가 {limit:,}원(전일 -2%) · {now():%H:%M:%S}\n"
+                     f"점수 {x['score']:.0f} · {x['src']}\n"
+                     f"{limit:,}원보다 비싸지면 사지 않음 (모의)")
+            elif wick:
+                if code not in fast["hold"]:
+                    fast["hold"].add(code)
+                    send(f"⚪ [매수 보류] {x['name']} {fmt(chg)}%\n"
+                         f"-2%에 닿았지만 현재가 {q['price']:,}원 > 상한가 {limit:,}원 · {now():%H:%M:%S}\n"
+                         f"다시 {limit:,}원 이하로 오면 알림 (모의)")
+            elif chg <= -NEAR and code not in fast["near"] | fast["hold"]:
+                fast["near"].add(code)
+                send(f"🟡 [접근] {x['name']} {fmt(chg)}%\n현재가 {q['price']:,}원 → 상한가 {limit:,}원(전일 -2%) (모의)")
+
+    def safe_fast():
+        try:
+            fast_step()
+        except Exception as e:
+            if "step" not in fast["failed"]:
+                fast["failed"].add("step")
+                err(f"현재가 감시 실패: {e}")
+
     def watch_until(t):
-        """t까지 기다리면서 매분 4초에 후보를 감시한다."""
+        """t까지 기다리면서 3초마다 현재가를, 매분 4초 이후 한 번 1분봉(체결·익절·손절)을 확인한다."""
         while now() < t:
-            nxt = now().replace(second=4, microsecond=0)
-            if nxt <= now():
-                nxt += dt.timedelta(minutes=1)
-            if nxt >= t:
-                sleep_until(t.hour, t.minute, t.second)
-                return
-            time.sleep(max(0, (nxt - now()).total_seconds()))
-            safe_step()
+            n = now()
+            if n.second >= 4 and live.get("minute") != f"{n:%H%M}":
+                live["minute"] = f"{n:%H%M}"
+                safe_step()
+            safe_fast()
+            rest = n + dt.timedelta(seconds=fast["gap"])
+            time.sleep(max(0.2, (min(rest, t) - now()).total_seconds()))
 
     def do_tick(label, first):
         """label 시각 회차: 섹터+상위10 시세 조회(동시) → 텔레그램 발송"""
@@ -491,7 +547,7 @@ def main():
                 q = tick["quotes"].get(x["code"])
                 lines.append(f"{x['name']} {fmt(q['chg']) if q else '—'}")
         if first:
-            lines.append(f"※ 포착 {len(cands)}종목 중 후보 {len(state['captured'])}종목. → 는 매수 기준가(전일 종가 -2%)")
+            lines.append(f"※ 포착 {len(cands)}종목 중 후보 {len(state['captured'])}종목. → 는 매수 상한가(전일 종가 -2%), 이보다 비싸면 사지 않음")
             lines.append("※ 09:50까지 닿으면 종목당 20만원·최대 5종목, 없으면 관망(모의)")
             if LOG["notes"]:
                 lines.append("※ " + " / ".join(LOG["notes"])[:300])
@@ -537,12 +593,16 @@ def main():
         r = strategy.rebuild(date)                # 모의매매 기록·노션 본문(저장된 전체 날짜 재계산)
         td, cu = r["today"], r["cum"]
         msg = [f"[모의매매 {now():%H:%M}] {d:%m/%d} 결과"]
-        msg += [f"{t['name']} {fmt(t['ret'])}% {t['result']} (최고 {fmt(t['max_up'])}%)" for t in r["trades"]] or ["-2% 도달 후보 없음 → 관망"]
+        msg += [f"{t['name']} {fmt(t['ret'])}% {t['result']} (최고 {fmt(t['max_up'])}%)" for t in r["trades"]] or ["-2% 이하 매수 없음 → 관망"]
         if td["n"]:
             msg.append(f"오늘 {td['n']}건 · 손익 {td['pnl']:+,}원")
         if cu["n"]:
             msg.append(f"누적 {r['days']}일 {cu['n']}건 · 승률 {cu['win'] / cu['n'] * 100:.0f}% (익절 {cu['tp']}·플러스 {cu['plus']}"
                        f"·마이너스 {cu['minus']}·손절 {cu['sl']}) · {cu['pnl']:+,}원")
+        ta, ca = r["today_alt"], r["cum_alt"]
+        if ca["n"]:
+            msg.append(f"[비교] 신호 즉시 매수: 오늘 {ta['n']}건 {ta['pnl']:+,}원 · 누적 {ca['n']}건 "
+                       f"승률 {ca['win'] / ca['n'] * 100:.0f}% {ca['pnl']:+,}원")
         if r["cum_base"]["n"]:
             msg.append(f"비교: 09:05 전부 매수 누적 건당 {fmt(r['cum_base']['avg_ret'])}%"
                        + (f" / 주 전략 {fmt(cu['avg_ret'])}%" if cu["n"] else ""))
