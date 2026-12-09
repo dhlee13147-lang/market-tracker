@@ -1,0 +1,10110 @@
+{
+ "date": "2026-12-09",
+ "interval_min": 5,
+ "version": 3,
+ "sector": [
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "src": "섹터"
+  },
+  {
+   "code": "373220",
+   "name": "LG에너지솔루션",
+   "src": "섹터"
+  },
+  {
+   "code": "086520",
+   "name": "에코프로",
+   "src": "섹터"
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "src": "섹터"
+  },
+  {
+   "code": "064400",
+   "name": "LG씨엔에스",
+   "src": "섹터"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "src": "섹터"
+  },
+  {
+   "code": "005490",
+   "name": "POSCO홀딩스",
+   "src": "섹터"
+  },
+  {
+   "code": "051910",
+   "name": "LG화학",
+   "src": "섹터"
+  },
+  {
+   "code": "004020",
+   "name": "현대제철",
+   "src": "섹터"
+  }
+ ],
+ "theme": {
+  "names": [
+   "2차전지 대표주",
+   "AI/클라우드컴퓨팅",
+   "소재(대형)"
+  ],
+  "codes": [
+   "006400",
+   "373220",
+   "086520",
+   "009150",
+   "064400",
+   "035420",
+   "005490",
+   "051910",
+   "004020"
+  ],
+  "keywords": [
+   "2차전지",
+   "AI",
+   "대표주",
+   "대형",
+   "클라우드컴퓨팅"
+  ]
+ },
+ "captured": [
+  {
+   "code": "304840",
+   "name": "타임X AI",
+   "src": "증권왕 로브단타",
+   "score": 77.18,
+   "rank": 1,
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "kind": "주식",
+   "prev_close": 1928
+  },
+  {
+   "code": "340810",
+   "name": "시선AI",
+   "src": "윌리암오닐신고",
+   "score": 73.32,
+   "rank": 2,
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "kind": "주식",
+   "prev_close": 2960
+  },
+  {
+   "code": "051630",
+   "name": "진양화학",
+   "src": "윌리암오닐신고",
+   "score": 70.16,
+   "rank": 3,
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "kind": "주식",
+   "prev_close": 5700
+  },
+  {
+   "code": "036200",
+   "name": "유니셈",
+   "src": "증권왕 로브단타",
+   "score": 69.49,
+   "rank": 4,
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "kind": "주식",
+   "prev_close": 8660
+  },
+  {
+   "code": "005440",
+   "name": "현대지에프홀딩스",
+   "src": "윌리암오닐신고",
+   "score": 66.9,
+   "rank": 5,
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "kind": "주식",
+   "prev_close": 12690
+  },
+  {
+   "code": "000210",
+   "name": "DL",
+   "src": "윌리암오닐신고",
+   "score": 65.58,
+   "rank": 6,
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "kind": "주식",
+   "prev_close": 51000
+  },
+  {
+   "code": "190510",
+   "name": "나무가",
+   "src": "윌리암오닐신고·증권왕 로브단타",
+   "score": 63.62,
+   "rank": 8,
+   "tabs": [
+    "윌리암오닐신고",
+    "증권왕 로브단타"
+   ],
+   "kind": "주식",
+   "prev_close": 18150
+  },
+  {
+   "code": "030000",
+   "name": "제일기획",
+   "src": "증권왕 로브단타",
+   "score": 63.38,
+   "rank": 9,
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "kind": "주식",
+   "prev_close": 19570
+  },
+  {
+   "code": "005940",
+   "name": "NH투자증권",
+   "src": "증권왕 로브단타",
+   "score": 63.2,
+   "rank": 10,
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "kind": "주식",
+   "prev_close": 25100
+  },
+  {
+   "code": "004800",
+   "name": "효성",
+   "src": "윌리암오닐신고",
+   "score": 62.63,
+   "rank": 11,
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "kind": "주식",
+   "prev_close": 149900
+  }
+ ],
+ "candidates": [
+  {
+   "code": "304840",
+   "name": "타임X AI",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 3.4751,
+    "vs_open": 3.4215,
+    "range_pos": 0.4891,
+    "rel_vol": 8.0705,
+    "value": 2.7158,
+    "gap": 0.0519,
+    "n_tabs": 1,
+    "theme": 1,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 90.5,
+    "vs_open": 94.4,
+    "range_pos": 48.9,
+    "rel_vol": 79.0,
+    "value": 81.8,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 100.0,
+    "kind": 100
+   },
+   "score": 77.18,
+   "eligible": true,
+   "rank": 1,
+   "sent": true,
+   "quote_0903": {
+    "price": 1995,
+    "chg": 3.48,
+    "open": 1929,
+    "high": 2065,
+    "low": 1928,
+    "vol": 135525,
+    "value": 271577982
+   },
+   "prev_close": 1928
+  },
+  {
+   "code": "340810",
+   "name": "시선AI",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 7.7703,
+    "vs_open": 7.7703,
+    "range_pos": 1.0,
+    "rel_vol": 6.8482,
+    "value": 3.1465,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 1,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 4.6,
+    "vs_open": 97.2,
+    "range_pos": 100.0,
+    "rel_vol": 75.5,
+    "value": 82.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 100.0,
+    "kind": 100
+   },
+   "score": 73.32,
+   "eligible": true,
+   "rank": 2,
+   "sent": true,
+   "quote_0903": {
+    "price": 3190,
+    "chg": 7.77,
+    "open": 2960,
+    "high": 3190,
+    "low": 2900,
+    "vol": 101974,
+    "value": 314648910
+   },
+   "prev_close": 2960
+  },
+  {
+   "code": "051630",
+   "name": "진양화학",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 2.1053,
+    "vs_open": 3.0088,
+    "range_pos": 1.0,
+    "rel_vol": 3.3295,
+    "value": 1.9929,
+    "gap": -0.8772,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 92.3,
+    "range_pos": 100.0,
+    "rel_vol": 59.4,
+    "value": 79.7,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 70.16,
+   "eligible": true,
+   "rank": 3,
+   "sent": true,
+   "quote_0903": {
+    "price": 5820,
+    "chg": 2.11,
+    "open": 5650,
+    "high": 5820,
+    "low": 5590,
+    "vol": 35046,
+    "value": 199292255
+   },
+   "prev_close": 5700
+  },
+  {
+   "code": "036200",
+   "name": "유니셈",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.5404,
+    "vs_open": 1.139,
+    "range_pos": 0.6667,
+    "rel_vol": 23.2362,
+    "value": 4.2578,
+    "gap": 1.3857,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 83.9,
+    "range_pos": 66.7,
+    "rel_vol": 89.5,
+    "value": 85.3,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 69.49,
+   "eligible": true,
+   "rank": 4,
+   "sent": true,
+   "quote_0903": {
+    "price": 8880,
+    "chg": 2.54,
+    "open": 8780,
+    "high": 8990,
+    "low": 8660,
+    "vol": 48151,
+    "value": 425778690
+   },
+   "prev_close": 8660
+  },
+  {
+   "code": "005440",
+   "name": "현대지에프홀딩스",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 1.9701,
+    "vs_open": 0.7004,
+    "range_pos": 0.6923,
+    "rel_vol": 8.0719,
+    "value": 1.804,
+    "gap": 1.2608,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 74.8,
+    "range_pos": 69.2,
+    "rel_vol": 79.7,
+    "value": 78.3,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 66.9,
+   "eligible": true,
+   "rank": 5,
+   "sent": true,
+   "quote_0903": {
+    "price": 12940,
+    "chg": 1.97,
+    "open": 12850,
+    "high": 12980,
+    "low": 12850,
+    "vol": 13980,
+    "value": 180397930
+   },
+   "prev_close": 12690
+  },
+  {
+   "code": "000210",
+   "name": "DL",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.7843,
+    "vs_open": 0.7843,
+    "range_pos": 0.5455,
+    "rel_vol": 6.5468,
+    "value": 3.9046,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 77.6,
+    "range_pos": 54.5,
+    "rel_vol": 74.1,
+    "value": 83.9,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 65.58,
+   "eligible": true,
+   "rank": 6,
+   "sent": true,
+   "quote_0903": {
+    "price": 51400,
+    "chg": 0.78,
+    "open": 51000,
+    "high": 51900,
+    "low": 50800,
+    "vol": 7603,
+    "value": 390457100
+   },
+   "prev_close": 51000
+  },
+  {
+   "code": "041460",
+   "name": "한국전자인증",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 10.4848,
+    "vs_open": 9.9888,
+    "range_pos": 1.0,
+    "rel_vol": 31.5324,
+    "value": 31.1948,
+    "gap": 0.451,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 99.3,
+    "range_pos": 100.0,
+    "rel_vol": 91.6,
+    "value": 98.6,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 65.5,
+   "eligible": true,
+   "rank": 7,
+   "sent": false,
+   "quote_0903": {
+    "price": 4900,
+    "chg": 10.48,
+    "open": 4455,
+    "high": 4900,
+    "low": 4400,
+    "vol": 672426,
+    "value": 3119484249
+   },
+   "prev_close": 4435
+  },
+  {
+   "code": "190510",
+   "name": "나무가",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고",
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.6446,
+    "vs_open": -0.1072,
+    "range_pos": 0.2564,
+    "rel_vol": 3.4755,
+    "value": 6.0241,
+    "gap": 2.7548,
+    "n_tabs": 2,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 46.9,
+    "range_pos": 25.6,
+    "rel_vol": 60.1,
+    "value": 88.8,
+    "gap": 81.1,
+    "n_tabs": 70,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 63.62,
+   "eligible": true,
+   "rank": 8,
+   "sent": true,
+   "quote_0903": {
+    "price": 18630,
+    "chg": 2.64,
+    "open": 18650,
+    "high": 18920,
+    "low": 18530,
+    "vol": 32283,
+    "value": 602407530
+   },
+   "prev_close": 18150
+  },
+  {
+   "code": "030000",
+   "name": "제일기획",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.6643,
+    "vs_open": 0.6129,
+    "range_pos": 0.8235,
+    "rel_vol": 1.6541,
+    "value": 1.2888,
+    "gap": 0.0511,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 74.1,
+    "range_pos": 82.3,
+    "rel_vol": 41.3,
+    "value": 72.7,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 63.38,
+   "eligible": true,
+   "rank": 9,
+   "sent": true,
+   "quote_0903": {
+    "price": 19700,
+    "chg": 0.66,
+    "open": 19580,
+    "high": 19730,
+    "low": 19560,
+    "vol": 6557,
+    "value": 128880570
+   },
+   "prev_close": 19570
+  },
+  {
+   "code": "005940",
+   "name": "NH투자증권",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.3984,
+    "vs_open": 0.6036,
+    "range_pos": 0.6667,
+    "rel_vol": 3.0874,
+    "value": 4.2425,
+    "gap": -0.996,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 86.7,
+    "vs_open": 73.4,
+    "range_pos": 66.7,
+    "rel_vol": 57.3,
+    "value": 84.6,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 63.2,
+   "eligible": true,
+   "rank": 10,
+   "sent": true,
+   "quote_0903": {
+    "price": 25000,
+    "chg": -0.4,
+    "open": 24850,
+    "high": 25100,
+    "low": 24800,
+    "vol": 17039,
+    "value": 424250500
+   },
+   "prev_close": 25100
+  },
+  {
+   "code": "004800",
+   "name": "효성",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 1.8679,
+    "vs_open": 1.6644,
+    "range_pos": 0.4545,
+    "rel_vol": 3.0699,
+    "value": 1.3547,
+    "gap": 0.2001,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 87.4,
+    "range_pos": 45.5,
+    "rel_vol": 56.6,
+    "value": 74.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 62.63,
+   "eligible": true,
+   "rank": 11,
+   "sent": true,
+   "quote_0903": {
+    "price": 152700,
+    "chg": 1.87,
+    "open": 150200,
+    "high": 155700,
+    "low": 150200,
+    "vol": 886,
+    "value": 135468800
+   },
+   "prev_close": 149900
+  },
+  {
+   "code": "195870",
+   "name": "해성디에스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": 2.0,
+    "range_pos": 0.72,
+    "rel_vol": 2.4672,
+    "value": 2.1937,
+    "gap": -1.9608,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 88.8,
+    "range_pos": 72.0,
+    "rel_vol": 51.7,
+    "value": 80.4,
+    "gap": 68.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 62.33,
+   "eligible": true,
+   "rank": 12,
+   "sent": false,
+   "quote_0903": {
+    "price": 45900,
+    "chg": 0.0,
+    "open": 45000,
+    "high": 46250,
+    "low": 45000,
+    "vol": 4832,
+    "value": 219367550
+   },
+   "prev_close": 45900
+  },
+  {
+   "code": "102970",
+   "name": "KODEX 증권",
+   "kind": "ETF",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.4175,
+    "vs_open": 0.8127,
+    "range_pos": 0.8333,
+    "rel_vol": 4.4527,
+    "value": 4.8305,
+    "gap": -1.2203,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 86.1,
+    "vs_open": 79.0,
+    "range_pos": 83.3,
+    "rel_vol": 66.4,
+    "value": 86.7,
+    "gap": 92.7,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 61.58,
+   "eligible": true,
+   "rank": 13,
+   "sent": false,
+   "quote_0903": {
+    "price": 15505,
+    "chg": -0.42,
+    "open": 15380,
+    "high": 15530,
+    "low": 15380,
+    "vol": 31206,
+    "value": 483054800
+   },
+   "prev_close": 15570
+  },
+  {
+   "code": "083450",
+   "name": "GST",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고",
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 13.253,
+    "vs_open": 4.6559,
+    "range_pos": 0.8095,
+    "rel_vol": 89.5939,
+    "value": 102.6906,
+    "gap": 8.2147,
+    "n_tabs": 2,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 95.8,
+    "range_pos": 81.0,
+    "rel_vol": 100.0,
+    "value": 100.0,
+    "gap": 0.0,
+    "n_tabs": 70,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 60.75,
+   "eligible": true,
+   "rank": 14,
+   "sent": false,
+   "quote_0903": {
+    "price": 51700,
+    "chg": 13.25,
+    "open": 49400,
+    "high": 52500,
+    "low": 48300,
+    "vol": 202449,
+    "value": 10269064600
+   },
+   "prev_close": 45650
+  },
+  {
+   "code": "070300",
+   "name": "퀀텀레일",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 9.9476,
+    "vs_open": 9.9476,
+    "range_pos": 1.0,
+    "rel_vol": 6.2525,
+    "value": 1.2512,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 98.6,
+    "range_pos": 100.0,
+    "rel_vol": 73.4,
+    "value": 72.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 60.45,
+   "eligible": true,
+   "rank": 15,
+   "sent": false,
+   "quote_0903": {
+    "price": 420,
+    "chg": 9.95,
+    "open": 382,
+    "high": 420,
+    "low": 382,
+    "vol": 308158,
+    "value": 125123761
+   },
+   "prev_close": 382
+  },
+  {
+   "code": "060230",
+   "name": "제이케이시냅스",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 11.6049,
+    "vs_open": 9.3108,
+    "range_pos": 0.6814,
+    "rel_vol": 49.979,
+    "value": 1.09,
+    "gap": 2.0988,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 97.9,
+    "range_pos": 68.1,
+    "rel_vol": 98.6,
+    "value": 70.6,
+    "gap": 97.5,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 59.2,
+   "eligible": true,
+   "rank": 16,
+   "sent": false,
+   "quote_0903": {
+    "price": 904,
+    "chg": 11.6,
+    "open": 827,
+    "high": 940,
+    "low": 827,
+    "vol": 119519,
+    "value": 108996180
+   },
+   "prev_close": 810
+  },
+  {
+   "code": "439960",
+   "name": "코스모로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 1.1401,
+    "vs_open": -0.321,
+    "range_pos": 0.069,
+    "rel_vol": 10.9505,
+    "value": 21.896,
+    "gap": 1.4658,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 40.6,
+    "range_pos": 6.9,
+    "rel_vol": 83.2,
+    "value": 97.9,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 58.73,
+   "eligible": true,
+   "rank": 17,
+   "sent": false,
+   "quote_0903": {
+    "price": 6210,
+    "chg": 1.14,
+    "open": 6230,
+    "high": 6480,
+    "low": 6190,
+    "vol": 345266,
+    "value": 2189600030
+   },
+   "prev_close": 6140
+  },
+  {
+   "code": "319400",
+   "name": "현대무벡스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.2611,
+    "vs_open": -0.3132,
+    "range_pos": 0.4737,
+    "rel_vol": 2.7055,
+    "value": 7.9153,
+    "gap": 0.0522,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 91.3,
+    "vs_open": 41.3,
+    "range_pos": 47.4,
+    "rel_vol": 53.8,
+    "value": 93.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 58.53,
+   "eligible": true,
+   "rank": 18,
+   "sent": false,
+   "quote_0903": {
+    "price": 19100,
+    "chg": -0.26,
+    "open": 19160,
+    "high": 19300,
+    "low": 18920,
+    "vol": 41414,
+    "value": 791531525
+   },
+   "prev_close": 19150
+  },
+  {
+   "code": "264850",
+   "name": "이랜시스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 7.4074,
+    "vs_open": 3.2203,
+    "range_pos": 0.7576,
+    "rel_vol": 48.066,
+    "value": 17.6042,
+    "gap": 4.0564,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 11.9,
+    "vs_open": 93.7,
+    "range_pos": 75.8,
+    "rel_vol": 97.2,
+    "value": 95.8,
+    "gap": 48.6,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 58.1,
+   "eligible": true,
+   "rank": 19,
+   "sent": false,
+   "quote_0903": {
+    "price": 6090,
+    "chg": 7.41,
+    "open": 5900,
+    "high": 6170,
+    "low": 5840,
+    "vol": 293564,
+    "value": 1760421805
+   },
+   "prev_close": 5670
+  },
+  {
+   "code": "451530",
+   "name": "TIGER 국고채30년스트립액티브",
+   "kind": "ETF",
+   "tabs": [
+    "윌리암오닐신고",
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.2573,
+    "vs_open": -0.1342,
+    "range_pos": 0.0833,
+    "rel_vol": 3.5303,
+    "value": 1.3266,
+    "gap": 0.3921,
+    "n_tabs": 2,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 46.2,
+    "range_pos": 8.3,
+    "rel_vol": 60.8,
+    "value": 73.4,
+    "gap": 100.0,
+    "n_tabs": 70,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 57.64,
+   "eligible": true,
+   "rank": 20,
+   "sent": false,
+   "quote_0903": {
+    "price": 40915,
+    "chg": 0.26,
+    "open": 40970,
+    "high": 40970,
+    "low": 40910,
+    "vol": 3242,
+    "value": 132657860
+   },
+   "prev_close": 40810
+  },
+  {
+   "code": "101170",
+   "name": "우림피티에스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.4859,
+    "vs_open": -0.3297,
+    "range_pos": 0.3714,
+    "rel_vol": 12.2591,
+    "value": 1.1072,
+    "gap": 2.8249,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 39.9,
+    "range_pos": 37.1,
+    "rel_vol": 85.3,
+    "value": 71.3,
+    "gap": 79.4,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 57.0,
+   "eligible": true,
+   "rank": 21,
+   "sent": false,
+   "quote_0903": {
+    "price": 9070,
+    "chg": 2.49,
+    "open": 9100,
+    "high": 9290,
+    "low": 8940,
+    "vol": 12136,
+    "value": 110721860
+   },
+   "prev_close": 8850
+  },
+  {
+   "code": "474390",
+   "name": "SOL 국고채30년액티브",
+   "kind": "ETF",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.1771,
+    "vs_open": -0.0773,
+    "range_pos": 0.0,
+    "rel_vol": 49.6013,
+    "value": 8.7567,
+    "gap": 0.2547,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 50.3,
+    "range_pos": 0,
+    "rel_vol": 97.9,
+    "value": 94.4,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 55.85,
+   "eligible": true,
+   "rank": 22,
+   "sent": false,
+   "quote_0903": {
+    "price": 45240,
+    "chg": 0.18,
+    "open": 45275,
+    "high": 45280,
+    "low": 45240,
+    "vol": 19350,
+    "value": 875665616
+   },
+   "prev_close": 45160
+  },
+  {
+   "code": "120110",
+   "name": "코오롱인더",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 1.4865,
+    "vs_open": -1.3141,
+    "range_pos": 0.3,
+    "rel_vol": 10.3296,
+    "value": 7.9528,
+    "gap": 2.8378,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 18.2,
+    "range_pos": 30.0,
+    "rel_vol": 81.1,
+    "value": 93.7,
+    "gap": 79.1,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 55.78,
+   "eligible": true,
+   "rank": 23,
+   "sent": false,
+   "quote_0903": {
+    "price": 37550,
+    "chg": 1.49,
+    "open": 38050,
+    "high": 38250,
+    "low": 37250,
+    "vol": 21108,
+    "value": 795281200
+   },
+   "prev_close": 37000
+  },
+  {
+   "code": "354200",
+   "name": "엔젠바이오",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 17.2764,
+    "vs_open": 12.5854,
+    "range_pos": 0.678,
+    "rel_vol": 46.4983,
+    "value": 6.7684,
+    "gap": 4.1667,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 100.0,
+    "range_pos": 67.8,
+    "rel_vol": 95.1,
+    "value": 90.9,
+    "gap": 45.8,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 55.52,
+   "eligible": true,
+   "rank": 24,
+   "sent": false,
+   "quote_0903": {
+    "price": 1154,
+    "chg": 17.28,
+    "open": 1025,
+    "high": 1220,
+    "low": 1015,
+    "vol": 595999,
+    "value": 676844644
+   },
+   "prev_close": 984
+  },
+  {
+   "code": "067170",
+   "name": "오텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 11.7096,
+    "vs_open": 6.7114,
+    "range_pos": 0.78,
+    "rel_vol": 44.1734,
+    "value": 7.0805,
+    "gap": 4.6838,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 96.5,
+    "range_pos": 78.0,
+    "rel_vol": 94.4,
+    "value": 91.6,
+    "gap": 32.9,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 54.82,
+   "eligible": true,
+   "rank": 25,
+   "sent": false,
+   "quote_0903": {
+    "price": 2385,
+    "chg": 11.71,
+    "open": 2235,
+    "high": 2440,
+    "low": 2190,
+    "vol": 304030,
+    "value": 708045648
+   },
+   "prev_close": 2135
+  },
+  {
+   "code": "381620",
+   "name": "제닉스로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.6748,
+    "vs_open": -1.1921,
+    "range_pos": 0.4,
+    "rel_vol": 2.1283,
+    "value": 1.5417,
+    "gap": 1.8893,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 21.0,
+    "range_pos": 40.0,
+    "rel_vol": 46.9,
+    "value": 76.2,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 53.78,
+   "eligible": true,
+   "rank": 26,
+   "sent": false,
+   "quote_0903": {
+    "price": 7460,
+    "chg": 0.67,
+    "open": 7550,
+    "high": 7580,
+    "low": 7380,
+    "vol": 20607,
+    "value": 154173630
+   },
+   "prev_close": 7410
+  },
+  {
+   "code": "059120",
+   "name": "아진엑스텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.8,
+    "vs_open": -1.457,
+    "range_pos": 0.4211,
+    "rel_vol": 4.9427,
+    "value": 1.8822,
+    "gap": 0.6667,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 73.3,
+    "vs_open": 16.1,
+    "range_pos": 42.1,
+    "rel_vol": 69.9,
+    "value": 79.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 53.39,
+   "eligible": true,
+   "rank": 27,
+   "sent": false,
+   "quote_0903": {
+    "price": 7440,
+    "chg": -0.8,
+    "open": 7550,
+    "high": 7550,
+    "low": 7360,
+    "vol": 25130,
+    "value": 188224885
+   },
+   "prev_close": 7500
+  },
+  {
+   "code": "336260",
+   "name": "두산퓨얼셀",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.1475,
+    "vs_open": -0.495,
+    "range_pos": 0.4118,
+    "rel_vol": 2.6534,
+    "value": 4.621,
+    "gap": -0.6557,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 61.8,
+    "vs_open": 36.4,
+    "range_pos": 41.2,
+    "rel_vol": 52.4,
+    "value": 86.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 53.08,
+   "eligible": true,
+   "rank": 28,
+   "sent": false,
+   "quote_0903": {
+    "price": 30150,
+    "chg": -1.15,
+    "open": 30300,
+    "high": 30650,
+    "low": 29800,
+    "vol": 15286,
+    "value": 462095100
+   },
+   "prev_close": 30500
+  },
+  {
+   "code": "348340",
+   "name": "뉴로메카",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.1653,
+    "vs_open": -2.4758,
+    "range_pos": 0.1786,
+    "rel_vol": 8.6356,
+    "value": 4.9201,
+    "gap": 2.3691,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 94.5,
+    "vs_open": 4.9,
+    "range_pos": 17.9,
+    "rel_vol": 80.4,
+    "value": 87.4,
+    "gap": 90.8,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 52.87,
+   "eligible": true,
+   "rank": 29,
+   "sent": false,
+   "quote_0903": {
+    "price": 18120,
+    "chg": -0.17,
+    "open": 18580,
+    "high": 18580,
+    "low": 18020,
+    "vol": 26863,
+    "value": 492009500
+   },
+   "prev_close": 18150
+  },
+  {
+   "code": "293490",
+   "name": "카카오게임즈",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.0526,
+    "vs_open": -0.8117,
+    "range_pos": 0.4737,
+    "rel_vol": 2.2931,
+    "value": 1.4819,
+    "gap": -0.2429,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 64.9,
+    "vs_open": 29.4,
+    "range_pos": 47.4,
+    "rel_vol": 51.0,
+    "value": 75.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 52.03,
+   "eligible": true,
+   "rank": 30,
+   "sent": false,
+   "quote_0903": {
+    "price": 12220,
+    "chg": -1.05,
+    "open": 12320,
+    "high": 12320,
+    "low": 12130,
+    "vol": 12127,
+    "value": 148190690
+   },
+   "prev_close": 12350
+  },
+  {
+   "code": "065450",
+   "name": "빅텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.708,
+    "vs_open": -0.8834,
+    "range_pos": 0.0,
+    "rel_vol": 10.34,
+    "value": 1.3588,
+    "gap": 0.177,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 76.4,
+    "vs_open": 27.3,
+    "range_pos": 0,
+    "rel_vol": 81.8,
+    "value": 74.8,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 51.15,
+   "eligible": true,
+   "rank": 31,
+   "sent": false,
+   "quote_0903": {
+    "price": 2805,
+    "chg": -0.71,
+    "open": 2830,
+    "high": 2880,
+    "low": 2805,
+    "vol": 48026,
+    "value": 135875600
+   },
+   "prev_close": 2825
+  },
+  {
+   "code": "030520",
+   "name": "한컴",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 4.6389,
+    "vs_open": -0.75,
+    "range_pos": 0.6,
+    "rel_vol": 19.5507,
+    "value": 20.4529,
+    "gap": 5.4296,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 67.2,
+    "vs_open": 32.2,
+    "range_pos": 60.0,
+    "rel_vol": 88.1,
+    "value": 96.5,
+    "gap": 14.3,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 50.92,
+   "eligible": true,
+   "rank": 32,
+   "sent": false,
+   "quote_0903": {
+    "price": 19850,
+    "chg": 4.64,
+    "open": 20000,
+    "high": 20050,
+    "low": 19550,
+    "vol": 103260,
+    "value": 2045292755
+   },
+   "prev_close": 18970
+  },
+  {
+   "code": "078600",
+   "name": "대주전자재료",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.434,
+    "vs_open": -0.77,
+    "range_pos": 0.2692,
+    "rel_vol": 2.1389,
+    "value": 6.0885,
+    "gap": -0.6692,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 52.2,
+    "vs_open": 31.5,
+    "range_pos": 26.9,
+    "rel_vol": 47.6,
+    "value": 89.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 49.74,
+   "eligible": true,
+   "rank": 33,
+   "sent": false,
+   "quote_0903": {
+    "price": 103100,
+    "chg": -1.43,
+    "open": 103900,
+    "high": 105000,
+    "low": 102400,
+    "vol": 5879,
+    "value": 608846000
+   },
+   "prev_close": 104600
+  },
+  {
+   "code": "460940",
+   "name": "피앤에스로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.487,
+    "vs_open": -1.92,
+    "range_pos": 0.1,
+    "rel_vol": 3.1185,
+    "value": 3.5471,
+    "gap": 1.461,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 83.8,
+    "vs_open": 9.1,
+    "range_pos": 10.0,
+    "rel_vol": 58.0,
+    "value": 83.2,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 49.35,
+   "eligible": true,
+   "rank": 34,
+   "sent": false,
+   "quote_0903": {
+    "price": 6130,
+    "chg": -0.49,
+    "open": 6250,
+    "high": 6310,
+    "low": 6110,
+    "vol": 57113,
+    "value": 354714510
+   },
+   "prev_close": 6160
+  },
+  {
+   "code": "032500",
+   "name": "케이엠더블유",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.6632,
+    "vs_open": -3.4694,
+    "range_pos": 0.15,
+    "rel_vol": 11.2789,
+    "value": 9.8774,
+    "gap": 1.8711,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 44.6,
+    "vs_open": 2.8,
+    "range_pos": 15.0,
+    "rel_vol": 83.9,
+    "value": 95.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 49.04,
+   "eligible": true,
+   "rank": 35,
+   "sent": false,
+   "quote_0903": {
+    "price": 23650,
+    "chg": -1.66,
+    "open": 24500,
+    "high": 24500,
+    "low": 23500,
+    "vol": 41136,
+    "value": 987739900
+   },
+   "prev_close": 24050
+  },
+  {
+   "code": "117730",
+   "name": "티로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.805,
+    "vs_open": -2.0053,
+    "range_pos": 0.1951,
+    "rel_vol": 24.5447,
+    "value": 6.1039,
+    "gap": 4.9088,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 8.4,
+    "range_pos": 19.5,
+    "rel_vol": 90.2,
+    "value": 90.2,
+    "gap": 27.3,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 48.4,
+   "eligible": true,
+   "rank": 36,
+   "sent": false,
+   "quote_0903": {
+    "price": 14660,
+    "chg": 2.81,
+    "open": 14960,
+    "high": 14990,
+    "low": 14580,
+    "vol": 41292,
+    "value": 610386445
+   },
+   "prev_close": 14260
+  },
+  {
+   "code": "466100",
+   "name": "클로봇",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고",
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 7.4534,
+    "vs_open": -1.3308,
+    "range_pos": 0.2667,
+    "rel_vol": 34.6373,
+    "value": 49.3286,
+    "gap": 8.9027,
+    "n_tabs": 2,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 10.9,
+    "vs_open": 17.5,
+    "range_pos": 26.7,
+    "rel_vol": 92.3,
+    "value": 99.3,
+    "gap": 0.0,
+    "n_tabs": 70,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 46.3,
+   "eligible": true,
+   "rank": 37,
+   "sent": false,
+   "quote_0903": {
+    "price": 25950,
+    "chg": 7.45,
+    "open": 26300,
+    "high": 26500,
+    "low": 25750,
+    "vol": 188993,
+    "value": 4932857000
+   },
+   "prev_close": 24150
+  },
+  {
+   "code": "486990",
+   "name": "노타",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.8109,
+    "vs_open": -2.8534,
+    "range_pos": 0.0833,
+    "rel_vol": 6.8554,
+    "value": 2.4879,
+    "gap": 1.0731,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 39.6,
+    "vs_open": 4.2,
+    "range_pos": 8.3,
+    "rel_vol": 76.2,
+    "value": 81.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 45.5,
+   "eligible": true,
+   "rank": 38,
+   "sent": false,
+   "quote_0903": {
+    "price": 14640,
+    "chg": -1.81,
+    "open": 15070,
+    "high": 15080,
+    "low": 14600,
+    "vol": 16755,
+    "value": 248792610
+   },
+   "prev_close": 14910
+  },
+  {
+   "code": "222080",
+   "name": "SFA넥셀",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -2.288,
+    "vs_open": -0.8197,
+    "range_pos": 0.1111,
+    "rel_vol": 5.5335,
+    "value": 1.613,
+    "gap": -1.4805,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 23.7,
+    "vs_open": 28.7,
+    "range_pos": 11.1,
+    "rel_vol": 71.3,
+    "value": 77.6,
+    "gap": 84.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 44.05,
+   "eligible": true,
+   "rank": 39,
+   "sent": false,
+   "quote_0903": {
+    "price": 7260,
+    "chg": -2.29,
+    "open": 7320,
+    "high": 7420,
+    "low": 7240,
+    "vol": 22033,
+    "value": 161302980
+   },
+   "prev_close": 7430
+  },
+  {
+   "code": "488900",
+   "name": "비츠로넥스텍",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 4.3133,
+    "vs_open": -1.5005,
+    "range_pos": 0.3462,
+    "rel_vol": 10.7691,
+    "value": 1.6032,
+    "gap": 5.9024,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 73.7,
+    "vs_open": 14.0,
+    "range_pos": 34.6,
+    "rel_vol": 82.5,
+    "value": 76.9,
+    "gap": 2.4,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 42.69,
+   "eligible": true,
+   "rank": 40,
+   "sent": false,
+   "quote_0903": {
+    "price": 9190,
+    "chg": 4.31,
+    "open": 9330,
+    "high": 9360,
+    "low": 9100,
+    "vol": 17356,
+    "value": 160321340
+   },
+   "prev_close": 8810
+  },
+  {
+   "code": "011070",
+   "name": "LG이노텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -3.4921,
+    "vs_open": -1.2987,
+    "range_pos": 0.2,
+    "rel_vol": 3.9678,
+    "value": 21.6667,
+    "gap": -2.2222,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 19.6,
+    "range_pos": 20.0,
+    "rel_vol": 65.0,
+    "value": 97.2,
+    "gap": 59.3,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 40.12,
+   "eligible": true,
+   "rank": 41,
+   "sent": false,
+   "quote_0903": {
+    "price": 304000,
+    "chg": -3.49,
+    "open": 308000,
+    "high": 308000,
+    "low": 303000,
+    "vol": 7090,
+    "value": 2166667500
+   },
+   "prev_close": 315000
+  },
+  {
+   "code": "475400",
+   "name": "씨메스로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 11.5839,
+    "vs_open": -2.0747,
+    "range_pos": 0.5833,
+    "rel_vol": 29.7136,
+    "value": 7.1103,
+    "gap": 13.948,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 7.0,
+    "range_pos": 58.3,
+    "rel_vol": 90.9,
+    "value": 92.3,
+    "gap": 0.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 38.73,
+   "eligible": true,
+   "rank": 42,
+   "sent": false,
+   "quote_0903": {
+    "price": 23600,
+    "chg": 11.58,
+    "open": 24100,
+    "high": 24100,
+    "low": 22900,
+    "vol": 30288,
+    "value": 711028150
+   },
+   "prev_close": 21150
+  },
+  {
+   "code": "002020",
+   "name": "코오롱",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 12.6492,
+    "vs_open": -1.6667,
+    "range_pos": 0.3846,
+    "rel_vol": 47.1215,
+    "value": 5.936,
+    "gap": 14.5585,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 11.9,
+    "range_pos": 38.5,
+    "rel_vol": 96.5,
+    "value": 88.1,
+    "gap": 0.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 37.22,
+   "eligible": true,
+   "rank": 43,
+   "sent": false,
+   "quote_0903": {
+    "price": 23600,
+    "chg": 12.65,
+    "open": 24000,
+    "high": 24000,
+    "low": 23350,
+    "vol": 25094,
+    "value": 593596450
+   },
+   "prev_close": 20950
+  },
+  {
+   "code": "015860",
+   "name": "일진홀딩스",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.8345,
+    "vs_open": 0.1381,
+    "range_pos": 0.0909,
+    "rel_vol": 4.9301,
+    "value": 0.6553,
+    "gap": 0.6954,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 65.0,
+    "range_pos": 9.1,
+    "rel_vol": 69.2,
+    "value": 65.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 56.49,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 7250,
+    "chg": 0.83,
+    "open": 7240,
+    "high": 7350,
+    "low": 7240,
+    "vol": 8995,
+    "value": 65526690
+   },
+   "prev_close": 7190
+  },
+  {
+   "code": "289220",
+   "name": "자이언트스텝",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고",
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.1186,
+    "vs_open": 2.1186,
+    "range_pos": 0.5682,
+    "rel_vol": 3.7244,
+    "value": 0.1506,
+    "gap": 0.0,
+    "n_tabs": 2,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 90.2,
+    "range_pos": 56.8,
+    "rel_vol": 62.9,
+    "value": 49.0,
+    "gap": 100.0,
+    "n_tabs": 70,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 69.88,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1205,
+    "chg": 2.12,
+    "open": 1180,
+    "high": 1224,
+    "low": 1180,
+    "vol": 12510,
+    "value": 15062035
+   },
+   "prev_close": 1180
+  },
+  {
+   "code": "052790",
+   "name": "액토즈소프트",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 1.1342,
+    "vs_open": 0.0,
+    "range_pos": 1.0,
+    "rel_vol": 7.7045,
+    "value": 0.2783,
+    "gap": 1.1342,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 100.0,
+    "rel_vol": 77.6,
+    "value": 56.6,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 65.77,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 5350,
+    "chg": 1.13,
+    "open": 5350,
+    "high": 5350,
+    "low": 5280,
+    "vol": 5207,
+    "value": 27833620
+   },
+   "prev_close": 5290
+  },
+  {
+   "code": "025750",
+   "name": "한솔홈데코",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.558,
+    "vs_open": 0.1111,
+    "range_pos": 1.0,
+    "rel_vol": 2.1401,
+    "value": 0.0404,
+    "gap": 0.4464,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 63.6,
+    "range_pos": 100.0,
+    "rel_vol": 48.3,
+    "value": 34.3,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 60.68,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 901,
+    "chg": 0.56,
+    "open": 900,
+    "high": 901,
+    "low": 899,
+    "vol": 4489,
+    "value": 4040231
+   },
+   "prev_close": 896
+  },
+  {
+   "code": "453450",
+   "name": "그리드위즈",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 9.8729,
+    "vs_open": -0.0889,
+    "range_pos": 0.9744,
+    "rel_vol": 42.9365,
+    "value": 0.622,
+    "gap": 9.9707,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 0.0,
+    "vs_open": 48.3,
+    "range_pos": 97.4,
+    "rel_vol": 93.7,
+    "value": 63.6,
+    "gap": 0.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 44.78,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 11240,
+    "chg": 9.87,
+    "open": 11250,
+    "high": 11250,
+    "low": 10860,
+    "vol": 5582,
+    "value": 62202220
+   },
+   "prev_close": 10230
+  },
+  {
+   "code": "445150",
+   "name": "KODEX 친환경조선해운액티브",
+   "kind": "ETF",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": -0.3359,
+    "vs_open": -0.4028,
+    "range_pos": 0.0,
+    "rel_vol": 70.8721,
+    "value": 0.8598,
+    "gap": 0.0672,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 88.8,
+    "vs_open": 37.8,
+    "range_pos": 0,
+    "rel_vol": 99.3,
+    "value": 68.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 50.49,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 22255,
+    "chg": -0.34,
+    "open": 22345,
+    "high": 22345,
+    "low": 22255,
+    "vol": 3848,
+    "value": 85979420
+   },
+   "prev_close": 22330
+  },
+  {
+   "code": "002025",
+   "name": "코오롱우",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 5.9662,
+    "vs_open": 1.0187,
+    "range_pos": 0.4423,
+    "rel_vol": 40.1714,
+    "value": 0.3512,
+    "gap": 4.8976,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 40.7,
+    "vs_open": 82.5,
+    "range_pos": 44.2,
+    "rel_vol": 93.0,
+    "value": 59.4,
+    "gap": 27.6,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 49.71,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 11900,
+    "chg": 5.97,
+    "open": 11780,
+    "high": 12190,
+    "low": 11670,
+    "vol": 2962,
+    "value": 35124850
+   },
+   "prev_close": 11230
+  },
+  {
+   "code": "282880",
+   "name": "코윈로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.3145,
+    "vs_open": 1.9169,
+    "range_pos": 0.9,
+    "rel_vol": 2.2796,
+    "value": 0.1342,
+    "gap": -1.5723,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 88.1,
+    "range_pos": 90.0,
+    "rel_vol": 50.3,
+    "value": 46.9,
+    "gap": 80.9,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 61.8,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 9570,
+    "chg": 0.31,
+    "open": 9390,
+    "high": 9590,
+    "low": 9390,
+    "vol": 1413,
+    "value": 13422630
+   },
+   "prev_close": 9540
+  },
+  {
+   "code": "007820",
+   "name": "엠엑스로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.4601,
+    "vs_open": -0.1524,
+    "range_pos": 0.84,
+    "rel_vol": 1.865,
+    "value": 0.0467,
+    "gap": 0.6135,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 45.5,
+    "range_pos": 84.0,
+    "rel_vol": 42.7,
+    "value": 37.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 56.57,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3275,
+    "chg": 0.46,
+    "open": 3280,
+    "high": 3295,
+    "low": 3170,
+    "vol": 1435,
+    "value": 4674885
+   },
+   "prev_close": 3260
+  },
+  {
+   "code": "084110",
+   "name": "휴온스글로벌",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고",
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.9756,
+    "vs_open": 0.9756,
+    "range_pos": 0.3636,
+    "rel_vol": 4.6943,
+    "value": 0.2496,
+    "gap": 0.0,
+    "n_tabs": 2,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 81.1,
+    "range_pos": 36.4,
+    "rel_vol": 68.5,
+    "value": 55.9,
+    "gap": 100.0,
+    "n_tabs": 70,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 67.99,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 20700,
+    "chg": 0.98,
+    "open": 20500,
+    "high": 21050,
+    "low": 20500,
+    "vol": 1199,
+    "value": 24961450
+   },
+   "prev_close": 20500
+  },
+  {
+   "code": "092040",
+   "name": "아미코젠",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": -0.6309,
+    "vs_open": -0.0793,
+    "range_pos": 0.0,
+    "rel_vol": 0.6187,
+    "value": 0.0351,
+    "gap": -0.5521,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 79.0,
+    "vs_open": 49.7,
+    "range_pos": 0,
+    "rel_vol": 21.7,
+    "value": 32.2,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 42.5,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1260,
+    "chg": -0.63,
+    "open": 1261,
+    "high": 1268,
+    "low": 1260,
+    "vol": 2785,
+    "value": 3511432
+   },
+   "prev_close": 1268
+  },
+  {
+   "code": "285130",
+   "name": "SK케미칼",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.8187,
+    "vs_open": 1.0551,
+    "range_pos": 0.9474,
+    "rel_vol": 1.8944,
+    "value": 0.469,
+    "gap": -0.2339,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 83.2,
+    "range_pos": 94.7,
+    "rel_vol": 43.4,
+    "value": 62.2,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 64.84,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 43100,
+    "chg": 0.82,
+    "open": 42650,
+    "high": 43150,
+    "low": 42200,
+    "vol": 1098,
+    "value": 46902500
+   },
+   "prev_close": 42750
+  },
+  {
+   "code": "016100",
+   "name": "리더스코스메틱",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": -7.3333,
+    "range_pos": 0.0,
+    "rel_vol": 1.9693,
+    "value": 0.0113,
+    "gap": 7.9137,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 0.0,
+    "range_pos": 0,
+    "rel_vol": 46.2,
+    "value": 21.7,
+    "gap": 0.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 29.76,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1112,
+    "chg": 0.0,
+    "open": 1200,
+    "high": 1200,
+    "low": 1112,
+    "vol": 964,
+    "value": 1128376
+   },
+   "prev_close": 1112
+  },
+  {
+   "code": "160550",
+   "name": "NEW",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": -1.0924,
+    "vs_open": -0.1696,
+    "range_pos": 0.3333,
+    "rel_vol": 3.2248,
+    "value": 0.0363,
+    "gap": -0.9244,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 63.6,
+    "vs_open": 44.8,
+    "range_pos": 33.3,
+    "rel_vol": 58.7,
+    "value": 32.9,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 48.14,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1177,
+    "chg": -1.09,
+    "open": 1179,
+    "high": 1183,
+    "low": 1174,
+    "vol": 3085,
+    "value": 3634662
+   },
+   "prev_close": 1190
+  },
+  {
+   "code": "238490",
+   "name": "힘스",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": -2.3715,
+    "vs_open": -3.1915,
+    "range_pos": 0.0,
+    "rel_vol": 3.0571,
+    "value": 0.0135,
+    "gap": 0.847,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 20.9,
+    "vs_open": 3.5,
+    "range_pos": 0,
+    "rel_vol": 55.9,
+    "value": 22.4,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 33.64,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1729,
+    "chg": -2.37,
+    "open": 1786,
+    "high": 1790,
+    "low": 1729,
+    "vol": 761,
+    "value": 1352011
+   },
+   "prev_close": 1771
+  },
+  {
+   "code": "009970",
+   "name": "영원무역홀딩스",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 1.0129,
+    "vs_open": 1.0129,
+    "range_pos": 0.439,
+    "rel_vol": 3.6619,
+    "value": 0.8574,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 81.8,
+    "range_pos": 43.9,
+    "rel_vol": 61.5,
+    "value": 67.8,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 61.68,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 179500,
+    "chg": 1.01,
+    "open": 177700,
+    "high": 181800,
+    "low": 177700,
+    "vol": 480,
+    "value": 85742300
+   },
+   "prev_close": 177700
+  },
+  {
+   "code": "215200",
+   "name": "메가스터디교육",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.2448,
+    "vs_open": 0.8621,
+    "range_pos": 0.875,
+    "rel_vol": 1.9056,
+    "value": 0.2191,
+    "gap": -0.612,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 79.7,
+    "range_pos": 87.5,
+    "rel_vol": 44.1,
+    "value": 53.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 62.71,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 40950,
+    "chg": 0.24,
+    "open": 40600,
+    "high": 41000,
+    "low": 40600,
+    "vol": 536,
+    "value": 21906200
+   },
+   "prev_close": 40850
+  },
+  {
+   "code": "439260",
+   "name": "대한조선",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": 0.5115,
+    "range_pos": 0.8182,
+    "rel_vol": 0.6891,
+    "value": 0.1156,
+    "gap": -0.5089,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 72.0,
+    "range_pos": 81.8,
+    "rel_vol": 23.8,
+    "value": 44.8,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 58.04,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 39300,
+    "chg": 0.0,
+    "open": 39100,
+    "high": 39400,
+    "low": 38850,
+    "vol": 295,
+    "value": 11562200
+   },
+   "prev_close": 39300
+  },
+  {
+   "code": "001290",
+   "name": "상상인증권",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고",
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": 0.0,
+    "range_pos": 1.0,
+    "rel_vol": 0.382,
+    "value": 0.0066,
+    "gap": 0.0,
+    "n_tabs": 2,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 100.0,
+    "rel_vol": 15.4,
+    "value": 13.3,
+    "gap": 100.0,
+    "n_tabs": 70,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 61.82,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 4115,
+    "chg": 0.0,
+    "open": 4115,
+    "high": 4115,
+    "low": 4095,
+    "vol": 160,
+    "value": 656475
+   },
+   "prev_close": 4115
+  },
+  {
+   "code": "215090",
+   "name": "솔디펜스",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 1.4695,
+    "vs_open": 4.2097,
+    "range_pos": 1.0,
+    "rel_vol": 0.2348,
+    "value": 0.0019,
+    "gap": -2.6295,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 95.1,
+    "range_pos": 100.0,
+    "rel_vol": 11.2,
+    "value": 8.4,
+    "gap": 45.7,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 51.15,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1312,
+    "chg": 1.47,
+    "open": 1259,
+    "high": 1312,
+    "low": 1259,
+    "vol": 144,
+    "value": 186463
+   },
+   "prev_close": 1293
+  },
+  {
+   "code": "130740",
+   "name": "티피씨글로벌",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 1.1053,
+    "vs_open": -1.7391,
+    "range_pos": 0.3818,
+    "rel_vol": 1.0467,
+    "value": 0.0075,
+    "gap": 2.8947,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 11.2,
+    "range_pos": 38.2,
+    "rel_vol": 33.6,
+    "value": 16.1,
+    "gap": 77.6,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 41.85,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1921,
+    "chg": 1.11,
+    "open": 1955,
+    "high": 1955,
+    "low": 1900,
+    "vol": 387,
+    "value": 746828
+   },
+   "prev_close": 1900
+  },
+  {
+   "code": "093240",
+   "name": "형지엘리트",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": -0.6279,
+    "vs_open": -2.191,
+    "range_pos": 0.0,
+    "rel_vol": 0.123,
+    "value": 0.0173,
+    "gap": 1.5982,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 79.1,
+    "vs_open": 5.6,
+    "range_pos": 0,
+    "rel_vol": 8.4,
+    "value": 26.6,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 35.51,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1741,
+    "chg": -0.63,
+    "open": 1780,
+    "high": 1786,
+    "low": 1741,
+    "vol": 987,
+    "value": 1731078
+   },
+   "prev_close": 1752
+  },
+  {
+   "code": "064850",
+   "name": "에프앤가이드",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.6098,
+    "vs_open": 0.2024,
+    "range_pos": 0.4286,
+    "rel_vol": 0.1741,
+    "value": 0.0106,
+    "gap": 0.4065,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 66.4,
+    "range_pos": 42.9,
+    "rel_vol": 9.1,
+    "value": 20.3,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 48.74,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 14850,
+    "chg": 0.61,
+    "open": 14820,
+    "high": 14890,
+    "low": 14820,
+    "vol": 71,
+    "value": 1055900
+   },
+   "prev_close": 14760
+  },
+  {
+   "code": "251120",
+   "name": "바이오에프디엔씨",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고",
+    "사께다삼천"
+   ],
+   "f": {
+    "chg": -2.0656,
+    "vs_open": -1.827,
+    "range_pos": 0.0,
+    "rel_vol": 0.5205,
+    "value": 0.0067,
+    "gap": -0.243,
+    "n_tabs": 2,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 31.1,
+    "vs_open": 9.8,
+    "range_pos": 0,
+    "rel_vol": 18.2,
+    "value": 14.0,
+    "gap": 100.0,
+    "n_tabs": 70,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 38.12,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 8060,
+    "chg": -2.07,
+    "open": 8210,
+    "high": 8210,
+    "low": 8060,
+    "vol": 82,
+    "value": 668530
+   },
+   "prev_close": 8230
+  },
+  {
+   "code": "065680",
+   "name": "우주일렉트로",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.3058,
+    "vs_open": -1.026,
+    "range_pos": 0.4688,
+    "rel_vol": 0.1132,
+    "value": 0.0015,
+    "gap": 1.3456,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 22.4,
+    "range_pos": 46.9,
+    "rel_vol": 7.7,
+    "value": 7.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 42.66,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 16400,
+    "chg": 0.31,
+    "open": 16570,
+    "high": 16570,
+    "low": 16250,
+    "vol": 9,
+    "value": 148320
+   },
+   "prev_close": 16350
+  },
+  {
+   "code": "464920",
+   "name": "PLUS 일본반도체소부장",
+   "kind": "ETF",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": -0.5084,
+    "vs_open": 0.0,
+    "range_pos": 0.0,
+    "rel_vol": 0.0331,
+    "value": 0.001,
+    "gap": -0.5084,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 83.1,
+    "vs_open": 57.7,
+    "range_pos": 0,
+    "rel_vol": 1.4,
+    "value": 4.9,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 34.12,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 19570,
+    "chg": -0.51,
+    "open": 19570,
+    "high": 19805,
+    "low": 19570,
+    "vol": 5,
+    "value": 98085
+   },
+   "prev_close": 19670
+  },
+  {
+   "code": "066620",
+   "name": "국보디자인",
+   "kind": "주식",
+   "tabs": [
+    "윌리암오닐신고"
+   ],
+   "f": {
+    "chg": 0.2336,
+    "vs_open": -0.9238,
+    "range_pos": 0.0,
+    "rel_vol": 0.2439,
+    "value": 0.0071,
+    "gap": 1.1682,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 25.9,
+    "range_pos": 0,
+    "rel_vol": 11.9,
+    "value": 15.4,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 39.24,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 21450,
+    "chg": 0.23,
+    "open": 21650,
+    "high": 21650,
+    "low": 21450,
+    "vol": 33,
+    "value": 708200
+   },
+   "prev_close": 21400
+  },
+  {
+   "code": "321370",
+   "name": "센서뷰",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -2.0849,
+    "vs_open": -2.0849,
+    "range_pos": 0.1081,
+    "rel_vol": 2.6737,
+    "value": 0.6417,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 30.5,
+    "vs_open": 6.3,
+    "range_pos": 10.8,
+    "rel_vol": 53.1,
+    "value": 64.3,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 40.57,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1315,
+    "chg": -2.08,
+    "open": 1343,
+    "high": 1348,
+    "low": 1311,
+    "vol": 48280,
+    "value": 64171363
+   },
+   "prev_close": 1343
+  },
+  {
+   "code": "005880",
+   "name": "대한해운",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.7143,
+    "vs_open": 0.7143,
+    "range_pos": 0.9,
+    "rel_vol": 1.9647,
+    "value": 0.4574,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 75.5,
+    "range_pos": 90.0,
+    "rel_vol": 45.5,
+    "value": 61.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 63.61,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 2115,
+    "chg": 0.71,
+    "open": 2100,
+    "high": 2120,
+    "low": 2070,
+    "vol": 21740,
+    "value": 45738530
+   },
+   "prev_close": 2100
+  },
+  {
+   "code": "085660",
+   "name": "차바이오텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -2.8325,
+    "vs_open": -1.4981,
+    "range_pos": 0.0,
+    "rel_vol": 3.6871,
+    "value": 0.8135,
+    "gap": -1.3547,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 5.6,
+    "vs_open": 14.7,
+    "range_pos": 0,
+    "rel_vol": 62.2,
+    "value": 66.4,
+    "gap": 88.2,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 37.46,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 7890,
+    "chg": -2.83,
+    "open": 8010,
+    "high": 8020,
+    "low": 7890,
+    "vol": 10230,
+    "value": 81346460
+   },
+   "prev_close": 8120
+  },
+  {
+   "code": "010640",
+   "name": "진양폴리",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.117,
+    "vs_open": 1.5421,
+    "range_pos": 0.6842,
+    "rel_vol": 1.9081,
+    "value": 0.4227,
+    "gap": -1.4035,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 86.7,
+    "range_pos": 68.4,
+    "rel_vol": 44.8,
+    "value": 60.8,
+    "gap": 86.5,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 60.81,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 4280,
+    "chg": 0.12,
+    "open": 4215,
+    "high": 4310,
+    "low": 4215,
+    "vol": 9908,
+    "value": 42268577
+   },
+   "prev_close": 4275
+  },
+  {
+   "code": "015590",
+   "name": "DKME",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.7194,
+    "vs_open": -0.7194,
+    "range_pos": 0.4118,
+    "rel_vol": 21.7451,
+    "value": 0.2073,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 76.0,
+    "vs_open": 33.6,
+    "range_pos": 41.2,
+    "rel_vol": 88.8,
+    "value": 52.4,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 54.67,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 2070,
+    "chg": -0.72,
+    "open": 2085,
+    "high": 2120,
+    "low": 2035,
+    "vol": 9938,
+    "value": 20726035
+   },
+   "prev_close": 2085
+  },
+  {
+   "code": "003530",
+   "name": "한화투자증권",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.0152,
+    "vs_open": -0.2558,
+    "range_pos": 0.3333,
+    "rel_vol": 1.1374,
+    "value": 0.3363,
+    "gap": -0.7614,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 66.2,
+    "vs_open": 42.7,
+    "range_pos": 33.3,
+    "rel_vol": 36.4,
+    "value": 58.7,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 48.58,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3900,
+    "chg": -1.02,
+    "open": 3910,
+    "high": 3920,
+    "low": 3890,
+    "vol": 8615,
+    "value": 33631140
+   },
+   "prev_close": 3940
+  },
+  {
+   "code": "459510",
+   "name": "나우로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.3026,
+    "vs_open": -1.6601,
+    "range_pos": 0.3,
+    "rel_vol": 14.1092,
+    "value": 0.9069,
+    "gap": 4.0296,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 12.6,
+    "range_pos": 30.0,
+    "rel_vol": 86.0,
+    "value": 69.9,
+    "gap": 49.3,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 49.75,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 12440,
+    "chg": 2.3,
+    "open": 12650,
+    "high": 12650,
+    "low": 12350,
+    "vol": 7267,
+    "value": 90687680
+   },
+   "prev_close": 12160
+  },
+  {
+   "code": "004830",
+   "name": "덕성",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.2628,
+    "vs_open": -0.2628,
+    "range_pos": 0.8182,
+    "rel_vol": 1.7178,
+    "value": 0.23,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 91.2,
+    "vs_open": 42.0,
+    "range_pos": 81.8,
+    "rel_vol": 42.0,
+    "value": 54.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 56.84,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3795,
+    "chg": -0.26,
+    "open": 3805,
+    "high": 3805,
+    "low": 3750,
+    "vol": 6093,
+    "value": 23003395
+   },
+   "prev_close": 3805
+  },
+  {
+   "code": "274090",
+   "name": "켄코아에어로스페이스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": -0.1054,
+    "range_pos": 0.4375,
+    "rel_vol": 4.3369,
+    "value": 0.8921,
+    "gap": 0.1055,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 47.6,
+    "range_pos": 43.8,
+    "rel_vol": 65.7,
+    "value": 69.2,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 58.47,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 9480,
+    "chg": 0.0,
+    "open": 9490,
+    "high": 9570,
+    "low": 9410,
+    "vol": 9406,
+    "value": 89210430
+   },
+   "prev_close": 9480
+  },
+  {
+   "code": "450520",
+   "name": "인스웨이브",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.6993,
+    "vs_open": 2.3697,
+    "range_pos": 0.4545,
+    "rel_vol": 5.1733,
+    "value": 0.104,
+    "gap": -1.6317,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 91.6,
+    "range_pos": 45.5,
+    "rel_vol": 70.6,
+    "value": 42.7,
+    "gap": 78.9,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 58.81,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 2160,
+    "chg": 0.7,
+    "open": 2110,
+    "high": 2220,
+    "low": 2110,
+    "vol": 4798,
+    "value": 10402130
+   },
+   "prev_close": 2145
+  },
+  {
+   "code": "452400",
+   "name": "이닉스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": -1.4607,
+    "range_pos": 0.0,
+    "rel_vol": 46.9664,
+    "value": 0.1541,
+    "gap": 1.4823,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 15.4,
+    "range_pos": 0,
+    "rel_vol": 95.8,
+    "value": 50.3,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 51.28,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 4385,
+    "chg": 0.0,
+    "open": 4450,
+    "high": 4490,
+    "low": 4385,
+    "vol": 3511,
+    "value": 15410490
+   },
+   "prev_close": 4385
+  },
+  {
+   "code": "455900",
+   "name": "엔젤로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.9804,
+    "vs_open": -1.4354,
+    "range_pos": 0.4545,
+    "rel_vol": 7.4006,
+    "value": 0.7998,
+    "gap": 2.451,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 16.8,
+    "range_pos": 45.5,
+    "rel_vol": 76.9,
+    "value": 65.7,
+    "gap": 88.7,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 54.85,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 20600,
+    "chg": 0.98,
+    "open": 20900,
+    "high": 20900,
+    "low": 20350,
+    "vol": 3881,
+    "value": 79977550
+   },
+   "prev_close": 20400
+  },
+  {
+   "code": "100090",
+   "name": "SK오션플랜트",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.5051,
+    "vs_open": -0.4044,
+    "range_pos": 0.7895,
+    "rel_vol": 1.1453,
+    "value": 0.3146,
+    "gap": -0.101,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 83.2,
+    "vs_open": 37.1,
+    "range_pos": 79.0,
+    "rel_vol": 37.1,
+    "value": 58.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 54.92,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 9850,
+    "chg": -0.51,
+    "open": 9890,
+    "high": 9890,
+    "low": 9700,
+    "vol": 3207,
+    "value": 31455010
+   },
+   "prev_close": 9900
+  },
+  {
+   "code": "119500",
+   "name": "포메탈",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.6483,
+    "vs_open": -0.8091,
+    "range_pos": 0.0,
+    "rel_vol": 1.0481,
+    "value": 0.095,
+    "gap": 0.1621,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 78.4,
+    "vs_open": 30.1,
+    "range_pos": 0,
+    "rel_vol": 34.3,
+    "value": 42.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 42.74,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3065,
+    "chg": -0.65,
+    "open": 3090,
+    "high": 3090,
+    "low": 3065,
+    "vol": 3076,
+    "value": 9498745
+   },
+   "prev_close": 3085
+  },
+  {
+   "code": "034830",
+   "name": "한국토지신탁",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.7921,
+    "vs_open": 0.3945,
+    "range_pos": 1.0,
+    "rel_vol": 4.5932,
+    "value": 0.1561,
+    "gap": 0.396,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 68.5,
+    "range_pos": 100.0,
+    "rel_vol": 67.1,
+    "value": 51.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 65.19,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1018,
+    "chg": 0.79,
+    "open": 1014,
+    "high": 1018,
+    "low": 1010,
+    "vol": 15375,
+    "value": 15607968
+   },
+   "prev_close": 1010
+  },
+  {
+   "code": "417970",
+   "name": "모델솔루션",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.7624,
+    "vs_open": 2.3102,
+    "range_pos": 0.4464,
+    "rel_vol": 19.5233,
+    "value": 0.2885,
+    "gap": 0.442,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 90.9,
+    "range_pos": 44.6,
+    "rel_vol": 87.4,
+    "value": 57.3,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 64.48,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 9300,
+    "chg": 2.76,
+    "open": 9090,
+    "high": 9610,
+    "low": 9050,
+    "vol": 3083,
+    "value": 28854090
+   },
+   "prev_close": 9050
+  },
+  {
+   "code": "001380",
+   "name": "SG글로벌",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.2347,
+    "vs_open": 0.2347,
+    "range_pos": 0.4,
+    "rel_vol": 0.8551,
+    "value": 0.0236,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 67.1,
+    "range_pos": 40.0,
+    "rel_vol": 28.0,
+    "value": 28.7,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 51.53,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 854,
+    "chg": 0.23,
+    "open": 852,
+    "high": 860,
+    "low": 850,
+    "vol": 2775,
+    "value": 2363322
+   },
+   "prev_close": 852
+  },
+  {
+   "code": "417010",
+   "name": "나노팀",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.5456,
+    "vs_open": -1.5456,
+    "range_pos": 0.0909,
+    "rel_vol": 0.6451,
+    "value": 0.2328,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 48.5,
+    "vs_open": 13.3,
+    "range_pos": 9.1,
+    "rel_vol": 22.4,
+    "value": 55.2,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 38.72,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 6370,
+    "chg": -1.55,
+    "open": 6470,
+    "high": 6470,
+    "low": 6360,
+    "vol": 3629,
+    "value": 23275300
+   },
+   "prev_close": 6470
+  },
+  {
+   "code": "043590",
+   "name": "웰킵스하이텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -2.472,
+    "vs_open": -4.6056,
+    "range_pos": 0.0,
+    "rel_vol": 12.256,
+    "value": 0.0706,
+    "gap": 2.2366,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 17.6,
+    "vs_open": 0.7,
+    "range_pos": 0,
+    "rel_vol": 84.6,
+    "value": 39.2,
+    "gap": 94.1,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 37.35,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1657,
+    "chg": -2.47,
+    "open": 1737,
+    "high": 1763,
+    "low": 1657,
+    "vol": 4111,
+    "value": 7060668
+   },
+   "prev_close": 1699
+  },
+  {
+   "code": "049630",
+   "name": "재영솔루텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.339,
+    "vs_open": 0.0,
+    "range_pos": 1.0,
+    "rel_vol": 1.2932,
+    "value": 0.1357,
+    "gap": 0.339,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 100.0,
+    "rel_vol": 38.5,
+    "value": 47.6,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 60.41,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 5920,
+    "chg": 0.34,
+    "open": 5920,
+    "high": 5920,
+    "low": 5830,
+    "vol": 2310,
+    "value": 13571925
+   },
+   "prev_close": 5900
+  },
+  {
+   "code": "148780",
+   "name": "비큐AI",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 3.0166,
+    "vs_open": 3.0166,
+    "range_pos": 1.0,
+    "rel_vol": 3.0471,
+    "value": 0.1319,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 1,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 99.7,
+    "vs_open": 93.0,
+    "range_pos": 100.0,
+    "rel_vol": 55.2,
+    "value": 46.2,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 100.0,
+    "kind": 100
+   },
+   "score": 77.12,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3415,
+    "chg": 3.02,
+    "open": 3315,
+    "high": 3415,
+    "low": 3290,
+    "vol": 3990,
+    "value": 13188025
+   },
+   "prev_close": 3315
+  },
+  {
+   "code": "019685",
+   "name": "대교우B",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.3009,
+    "vs_open": 0.3009,
+    "range_pos": 0.8333,
+    "rel_vol": 14.9227,
+    "value": 0.0171,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 67.8,
+    "range_pos": 83.3,
+    "rel_vol": 86.7,
+    "value": 25.9,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 62.64,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1000,
+    "chg": 0.3,
+    "open": 997,
+    "high": 1001,
+    "low": 995,
+    "vol": 1715,
+    "value": 1714955
+   },
+   "prev_close": 997
+  },
+  {
+   "code": "092300",
+   "name": "현우산업",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.1681,
+    "vs_open": 0.1681,
+    "range_pos": 1.0,
+    "rel_vol": 1.5562,
+    "value": 0.0459,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 65.7,
+    "range_pos": 100.0,
+    "rel_vol": 40.6,
+    "value": 36.4,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 60.3,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 2980,
+    "chg": 0.17,
+    "open": 2975,
+    "high": 2980,
+    "low": 2970,
+    "vol": 1542,
+    "value": 4586460
+   },
+   "prev_close": 2975
+  },
+  {
+   "code": "059270",
+   "name": "해성에어로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.3382,
+    "vs_open": 0.4515,
+    "range_pos": 0.5556,
+    "rel_vol": 2.2679,
+    "value": 0.0723,
+    "gap": -0.1127,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 69.9,
+    "range_pos": 55.6,
+    "rel_vol": 49.7,
+    "value": 39.9,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 57.22,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 4450,
+    "chg": 0.34,
+    "open": 4430,
+    "high": 4490,
+    "low": 4400,
+    "vol": 1634,
+    "value": 7233620
+   },
+   "prev_close": 4435
+  },
+  {
+   "code": "112040",
+   "name": "위메이드",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.3917,
+    "vs_open": -0.9321,
+    "range_pos": 0.25,
+    "rel_vol": 0.934,
+    "value": 0.2285,
+    "gap": -0.4639,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 53.6,
+    "vs_open": 25.2,
+    "range_pos": 25.0,
+    "rel_vol": 30.1,
+    "value": 53.8,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 43.08,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 14880,
+    "chg": -1.39,
+    "open": 15020,
+    "high": 15120,
+    "low": 14800,
+    "vol": 1526,
+    "value": 22845420
+   },
+   "prev_close": 15090
+  },
+  {
+   "code": "118990",
+   "name": "모트렉스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.9009,
+    "vs_open": 0.9009,
+    "range_pos": 0.7273,
+    "rel_vol": 4.6406,
+    "value": 0.0774,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 80.4,
+    "range_pos": 72.7,
+    "rel_vol": 67.8,
+    "value": 40.6,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 62.39,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 5600,
+    "chg": 0.9,
+    "open": 5550,
+    "high": 5630,
+    "low": 5520,
+    "vol": 1387,
+    "value": 7737630
+   },
+   "prev_close": 5550
+  },
+  {
+   "code": "330730",
+   "name": "스톤브릿지벤처스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 1.0227,
+    "vs_open": 0.1126,
+    "range_pos": 1.0,
+    "rel_vol": 6.8211,
+    "value": 0.0573,
+    "gap": 0.9091,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 64.3,
+    "range_pos": 100.0,
+    "rel_vol": 74.8,
+    "value": 37.8,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 64.1,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 4445,
+    "chg": 1.02,
+    "open": 4440,
+    "high": 4445,
+    "low": 4380,
+    "vol": 1294,
+    "value": 5733015
+   },
+   "prev_close": 4400
+  },
+  {
+   "code": "478340",
+   "name": "나라스페이스테크놀로지",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.1111,
+    "vs_open": -0.8801,
+    "range_pos": 0.4667,
+    "rel_vol": 0.8244,
+    "value": 0.153,
+    "gap": 1.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 28.0,
+    "range_pos": 46.7,
+    "rel_vol": 27.3,
+    "value": 49.7,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 50.17,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 9010,
+    "chg": 0.11,
+    "open": 9090,
+    "high": 9090,
+    "low": 8940,
+    "vol": 1696,
+    "value": 15301550
+   },
+   "prev_close": 9000
+  },
+  {
+   "code": "299170",
+   "name": "더블유에스아이",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.0864,
+    "vs_open": -0.0864,
+    "range_pos": 0.7778,
+    "rel_vol": 0.592,
+    "value": 0.0148,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 97.1,
+    "vs_open": 49.0,
+    "range_pos": 77.8,
+    "rel_vol": 19.6,
+    "value": 23.4,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 51.87,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1156,
+    "chg": -0.09,
+    "open": 1157,
+    "high": 1158,
+    "low": 1149,
+    "vol": 1279,
+    "value": 1478853
+   },
+   "prev_close": 1157
+  },
+  {
+   "code": "453810",
+   "name": "KODEX 인도Nifty50",
+   "kind": "ETF",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.9635,
+    "vs_open": -1.0032,
+    "range_pos": 0.1818,
+    "rel_vol": 0.7594,
+    "value": 0.1374,
+    "gap": 0.0401,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 67.9,
+    "vs_open": 23.8,
+    "range_pos": 18.2,
+    "rel_vol": 25.2,
+    "value": 48.3,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 38.14,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 12335,
+    "chg": -0.96,
+    "open": 12460,
+    "high": 12470,
+    "low": 12305,
+    "vol": 1105,
+    "value": 13744470
+   },
+   "prev_close": 12455
+  },
+  {
+   "code": "192440",
+   "name": "슈피겐코리아",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.1447,
+    "vs_open": 0.0,
+    "range_pos": 0.1429,
+    "rel_vol": 3.8549,
+    "value": 0.4724,
+    "gap": 0.1447,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 14.3,
+    "rel_vol": 63.6,
+    "value": 62.9,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 55.4,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 34600,
+    "chg": 0.14,
+    "open": 34600,
+    "high": 34900,
+    "low": 34550,
+    "vol": 1363,
+    "value": 47241250
+   },
+   "prev_close": 34550
+  },
+  {
+   "code": "003680",
+   "name": "한성기업",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.4,
+    "vs_open": -0.4,
+    "range_pos": 0.5,
+    "rel_vol": 0.94,
+    "value": 0.0386,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 86.7,
+    "vs_open": 38.5,
+    "range_pos": 50.0,
+    "rel_vol": 31.5,
+    "value": 33.6,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 48.91,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3735,
+    "chg": -0.4,
+    "open": 3750,
+    "high": 3760,
+    "low": 3710,
+    "vol": 1034,
+    "value": 3855640
+   },
+   "prev_close": 3750
+  },
+  {
+   "code": "001200",
+   "name": "유진투자증권",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.2646,
+    "vs_open": 0.0,
+    "range_pos": 0.8889,
+    "rel_vol": 0.7873,
+    "value": 0.1149,
+    "gap": 0.2646,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 88.9,
+    "rel_vol": 25.9,
+    "value": 44.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 57.39,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3790,
+    "chg": 0.26,
+    "open": 3790,
+    "high": 3795,
+    "low": 3750,
+    "vol": 3043,
+    "value": 11494880
+   },
+   "prev_close": 3780
+  },
+  {
+   "code": "377220",
+   "name": "프롬바이오",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 1.2026,
+    "vs_open": 1.2026,
+    "range_pos": 0.4878,
+    "rel_vol": 0.711,
+    "value": 0.0156,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 84.6,
+    "range_pos": 48.8,
+    "rel_vol": 24.5,
+    "value": 24.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 53.59,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1683,
+    "chg": 1.2,
+    "open": 1663,
+    "high": 1704,
+    "low": 1663,
+    "vol": 930,
+    "value": 1555519
+   },
+   "prev_close": 1663
+  },
+  {
+   "code": "029780",
+   "name": "삼성카드",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.344,
+    "vs_open": -0.7991,
+    "range_pos": 0.3636,
+    "rel_vol": 1.118,
+    "value": 0.4114,
+    "gap": 0.4587,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 88.5,
+    "vs_open": 30.8,
+    "range_pos": 36.4,
+    "rel_vol": 35.7,
+    "value": 60.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 50.16,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 43450,
+    "chg": -0.34,
+    "open": 43800,
+    "high": 43800,
+    "low": 43250,
+    "vol": 945,
+    "value": 41144850
+   },
+   "prev_close": 43600
+  },
+  {
+   "code": "371950",
+   "name": "풍원정밀",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 1.0622,
+    "vs_open": -0.597,
+    "range_pos": 0.1875,
+    "rel_vol": 0.6508,
+    "value": 0.0288,
+    "gap": 1.6692,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 35.0,
+    "range_pos": 18.8,
+    "rel_vol": 23.1,
+    "value": 30.8,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 45.28,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3330,
+    "chg": 1.06,
+    "open": 3350,
+    "high": 3395,
+    "low": 3315,
+    "vol": 858,
+    "value": 2881695
+   },
+   "prev_close": 3295
+  },
+  {
+   "code": "318000",
+   "name": "KBG",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 1.2097,
+    "vs_open": 0.4,
+    "range_pos": 0.4,
+    "rel_vol": 6.2161,
+    "value": 0.0164,
+    "gap": 0.8065,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 69.2,
+    "range_pos": 40.0,
+    "rel_vol": 72.7,
+    "value": 25.2,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 56.35,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 2510,
+    "chg": 1.21,
+    "open": 2500,
+    "high": 2555,
+    "low": 2480,
+    "vol": 646,
+    "value": 1644140
+   },
+   "prev_close": 2480
+  },
+  {
+   "code": "006050",
+   "name": "국영지앤엠",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -2.2346,
+    "vs_open": -2.0522,
+    "range_pos": 0.0769,
+    "rel_vol": 5.753,
+    "value": 0.0448,
+    "gap": -0.1862,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 25.5,
+    "vs_open": 7.7,
+    "range_pos": 7.7,
+    "rel_vol": 72.0,
+    "value": 35.7,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 38.73,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 2625,
+    "chg": -2.23,
+    "open": 2680,
+    "high": 2685,
+    "low": 2620,
+    "vol": 1683,
+    "value": 4477310
+   },
+   "prev_close": 2685
+  },
+  {
+   "code": "005945",
+   "name": "NH투자증권우",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.2392,
+    "vs_open": -0.2381,
+    "range_pos": 0.0,
+    "rel_vol": 1.4382,
+    "value": 0.1046,
+    "gap": 0.4785,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 44.1,
+    "range_pos": 0,
+    "rel_vol": 39.2,
+    "value": 43.4,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 47.4,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 20950,
+    "chg": 0.24,
+    "open": 21000,
+    "high": 21050,
+    "low": 20950,
+    "vol": 499,
+    "value": 10464650
+   },
+   "prev_close": 20900
+  },
+  {
+   "code": "315640",
+   "name": "딥노이드",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.2963,
+    "vs_open": 0.7561,
+    "range_pos": 1.0,
+    "rel_vol": 0.4922,
+    "value": 0.0063,
+    "gap": -2.037,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 56.8,
+    "vs_open": 76.9,
+    "range_pos": 100.0,
+    "rel_vol": 17.5,
+    "value": 12.6,
+    "gap": 65.4,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 47.69,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1599,
+    "chg": -1.3,
+    "open": 1587,
+    "high": 1599,
+    "low": 1587,
+    "vol": 397,
+    "value": 631150
+   },
+   "prev_close": 1620
+  },
+  {
+   "code": "052460",
+   "name": "아이크래프트",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.0217,
+    "vs_open": -1.0217,
+    "range_pos": 0.0,
+    "rel_vol": 0.3331,
+    "value": 0.0648,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 65.9,
+    "vs_open": 23.1,
+    "range_pos": 0,
+    "rel_vol": 14.7,
+    "value": 38.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 38.02,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 7750,
+    "chg": -1.02,
+    "open": 7830,
+    "high": 7850,
+    "low": 7750,
+    "vol": 832,
+    "value": 6477450
+   },
+   "prev_close": 7830
+  },
+  {
+   "code": "039130",
+   "name": "하나투어",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.626,
+    "vs_open": 0.4687,
+    "range_pos": 0.875,
+    "rel_vol": 0.2018,
+    "value": 0.0901,
+    "gap": 0.1565,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 70.6,
+    "range_pos": 87.5,
+    "rel_vol": 9.8,
+    "value": 41.3,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 56.58,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 32150,
+    "chg": 0.63,
+    "open": 32000,
+    "high": 32200,
+    "low": 31800,
+    "vol": 281,
+    "value": 9006000
+   },
+   "prev_close": 31950
+  },
+  {
+   "code": "474650",
+   "name": "링크솔루션",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 1.6393,
+    "vs_open": 1.2092,
+    "range_pos": 0.8636,
+    "rel_vol": 0.9355,
+    "value": 0.0433,
+    "gap": 0.425,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 85.3,
+    "range_pos": 86.4,
+    "rel_vol": 30.8,
+    "value": 35.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 59.71,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 16740,
+    "chg": 1.64,
+    "open": 16540,
+    "high": 16800,
+    "low": 16360,
+    "vol": 262,
+    "value": 4325260
+   },
+   "prev_close": 16470
+  },
+  {
+   "code": "263810",
+   "name": "상신전자",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": 0.0,
+    "range_pos": 0.5,
+    "rel_vol": 0.9196,
+    "value": 0.0099,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 50.0,
+    "rel_vol": 29.4,
+    "value": 19.6,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 50.74,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 2765,
+    "chg": 0.0,
+    "open": 2765,
+    "high": 2770,
+    "low": 2760,
+    "vol": 359,
+    "value": 992590
+   },
+   "prev_close": 2765
+  },
+  {
+   "code": "083930",
+   "name": "아바코",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.4822,
+    "vs_open": 0.4822,
+    "range_pos": 0.8333,
+    "rel_vol": 0.9682,
+    "value": 0.0296,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 71.3,
+    "range_pos": 83.3,
+    "rel_vol": 32.2,
+    "value": 31.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 57.59,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 10420,
+    "chg": 0.48,
+    "open": 10370,
+    "high": 10430,
+    "low": 10370,
+    "vol": 285,
+    "value": 2962650
+   },
+   "prev_close": 10370
+  },
+  {
+   "code": "385560",
+   "name": "RISE KIS국고채30년Enhanced",
+   "kind": "ETF",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.2058,
+    "vs_open": 0.0342,
+    "range_pos": 0.2857,
+    "rel_vol": 0.5968,
+    "value": 0.1892,
+    "gap": 0.1715,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 62.9,
+    "range_pos": 28.6,
+    "rel_vol": 20.3,
+    "value": 51.7,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 47.06,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 58415,
+    "chg": 0.21,
+    "open": 58395,
+    "high": 58465,
+    "low": 58395,
+    "vol": 324,
+    "value": 18921700
+   },
+   "prev_close": 58295
+  },
+  {
+   "code": "068290",
+   "name": "삼성출판사",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": -1.2945,
+    "range_pos": 0.0,
+    "rel_vol": 2.2244,
+    "value": 0.0109,
+    "gap": 1.3115,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 20.3,
+    "range_pos": 0,
+    "rel_vol": 49.0,
+    "value": 21.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 43.36,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 6100,
+    "chg": 0.0,
+    "open": 6180,
+    "high": 6180,
+    "low": 6100,
+    "vol": 176,
+    "value": 1087200
+   },
+   "prev_close": 6100
+  },
+  {
+   "code": "032280",
+   "name": "삼일",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": -0.6589,
+    "range_pos": 0.0,
+    "rel_vol": 1.0159,
+    "value": 0.004,
+    "gap": 0.6632,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 34.3,
+    "range_pos": 0,
+    "rel_vol": 32.9,
+    "value": 10.8,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 42.0,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1357,
+    "chg": 0.0,
+    "open": 1366,
+    "high": 1367,
+    "low": 1357,
+    "vol": 294,
+    "value": 400202
+   },
+   "prev_close": 1357
+  },
+  {
+   "code": "086710",
+   "name": "선진뷰티사이언스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 1.1382,
+    "vs_open": 0.8104,
+    "range_pos": 0.4167,
+    "rel_vol": 1.5297,
+    "value": 0.0095,
+    "gap": 0.3252,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 78.3,
+    "range_pos": 41.7,
+    "rel_vol": 39.9,
+    "value": 18.9,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 53.19,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 6220,
+    "chg": 1.14,
+    "open": 6170,
+    "high": 6290,
+    "low": 6170,
+    "vol": 153,
+    "value": 951050
+   },
+   "prev_close": 6150
+  },
+  {
+   "code": "453870",
+   "name": "TIGER 인도니프티50",
+   "kind": "ETF",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.1093,
+    "vs_open": -1.1093,
+    "range_pos": 0.1,
+    "rel_vol": 0.0956,
+    "value": 0.0148,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 63.0,
+    "vs_open": 21.7,
+    "range_pos": 10.0,
+    "rel_vol": 7.0,
+    "value": 23.4,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 31.68,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 12035,
+    "chg": -1.11,
+    "open": 12170,
+    "high": 12170,
+    "low": 12020,
+    "vol": 122,
+    "value": 1480440
+   },
+   "prev_close": 12170
+  },
+  {
+   "code": "137940",
+   "name": "넥스트아이",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.2066,
+    "vs_open": -3.7221,
+    "range_pos": 0.0,
+    "rel_vol": 0.4551,
+    "value": 0.002,
+    "gap": 4.0806,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 1.4,
+    "range_pos": 0,
+    "rel_vol": 16.8,
+    "value": 9.1,
+    "gap": 48.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 30.58,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1940,
+    "chg": 0.21,
+    "open": 2015,
+    "high": 2015,
+    "low": 1940,
+    "vol": 102,
+    "value": 197955
+   },
+   "prev_close": 1936
+  },
+  {
+   "code": "217500",
+   "name": "러셀",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.0576,
+    "vs_open": -0.9585,
+    "range_pos": 0.7143,
+    "rel_vol": 0.2497,
+    "value": 0.0012,
+    "gap": 3.0453,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 24.5,
+    "range_pos": 71.4,
+    "rel_vol": 12.6,
+    "value": 6.3,
+    "gap": 73.9,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 43.18,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1240,
+    "chg": 2.06,
+    "open": 1252,
+    "high": 1252,
+    "low": 1210,
+    "vol": 102,
+    "value": 123642
+   },
+   "prev_close": 1215
+  },
+  {
+   "code": "040420",
+   "name": "정상제이엘에스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.1718,
+    "vs_open": 0.5172,
+    "range_pos": 0.6,
+    "rel_vol": 0.4299,
+    "value": 0.006,
+    "gap": -0.3436,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 72.7,
+    "range_pos": 60.0,
+    "rel_vol": 16.1,
+    "value": 11.9,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 51.19,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 5830,
+    "chg": 0.17,
+    "open": 5800,
+    "high": 5850,
+    "low": 5800,
+    "vol": 103,
+    "value": 597770
+   },
+   "prev_close": 5820
+  },
+  {
+   "code": "006405",
+   "name": "삼성SDI우",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -1.5609,
+    "vs_open": -0.5089,
+    "range_pos": 0.2,
+    "rel_vol": 1.2463,
+    "value": 0.1274,
+    "gap": -1.0574,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 48.0,
+    "vs_open": 35.7,
+    "range_pos": 20.0,
+    "rel_vol": 37.8,
+    "value": 45.5,
+    "gap": 98.1,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 42.77,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 195500,
+    "chg": -1.56,
+    "open": 196500,
+    "high": 196700,
+    "low": 195200,
+    "vol": 65,
+    "value": 12742800
+   },
+   "prev_close": 198600
+  },
+  {
+   "code": "277410",
+   "name": "인산가",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": 1.3423,
+    "range_pos": 1.0,
+    "rel_vol": 0.8217,
+    "value": 0.0033,
+    "gap": -1.3245,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 86.0,
+    "range_pos": 100.0,
+    "rel_vol": 26.6,
+    "value": 9.8,
+    "gap": 89.2,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 56.84,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 6040,
+    "chg": 0.0,
+    "open": 5960,
+    "high": 6040,
+    "low": 5960,
+    "vol": 56,
+    "value": 334880
+   },
+   "prev_close": 6040
+  },
+  {
+   "code": "146060",
+   "name": "율촌",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": 0.0,
+    "range_pos": 0.5,
+    "rel_vol": 0.0748,
+    "value": 0.0003,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 50.0,
+    "rel_vol": 5.6,
+    "value": 3.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 46.27,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1004,
+    "chg": 0.0,
+    "open": 1004,
+    "high": 1004,
+    "low": 1004,
+    "vol": 29,
+    "value": 29116
+   },
+   "prev_close": 1004
+  },
+  {
+   "code": "143160",
+   "name": "아이디스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0,
+    "vs_open": 2.0573,
+    "range_pos": 1.0,
+    "rel_vol": 0.5767,
+    "value": 0.004,
+    "gap": -2.0158,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 89.5,
+    "range_pos": 100.0,
+    "rel_vol": 18.9,
+    "value": 10.8,
+    "gap": 66.1,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 53.93,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 13890,
+    "chg": 0.0,
+    "open": 13610,
+    "high": 13890,
+    "low": 13610,
+    "vol": 29,
+    "value": 401910
+   },
+   "prev_close": 13890
+  },
+  {
+   "code": "175250",
+   "name": "아이큐어",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 3.8897,
+    "vs_open": -0.068,
+    "range_pos": 0.9821,
+    "rel_vol": 0.0434,
+    "value": 0.0005,
+    "gap": 3.9604,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 82.2,
+    "vs_open": 51.0,
+    "range_pos": 98.2,
+    "rel_vol": 4.2,
+    "value": 4.2,
+    "gap": 51.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 43.43,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1469,
+    "chg": 3.89,
+    "open": 1470,
+    "high": 1470,
+    "low": 1414,
+    "vol": 32,
+    "value": 45918
+   },
+   "prev_close": 1414
+  },
+  {
+   "code": "273130",
+   "name": "KODEX 종합채권(AA-이상)액티브",
+   "kind": "ETF",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.0879,
+    "vs_open": -0.0044,
+    "range_pos": 0.2,
+    "rel_vol": 0.0753,
+    "value": 0.0285,
+    "gap": 0.0923,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 52.4,
+    "range_pos": 20.0,
+    "rel_vol": 6.3,
+    "value": 29.4,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 40.9,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 113885,
+    "chg": 0.09,
+    "open": 113890,
+    "high": 113905,
+    "low": 113880,
+    "vol": 25,
+    "value": 2847100
+   },
+   "prev_close": 113785
+  },
+  {
+   "code": "271830",
+   "name": "팸텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.8649,
+    "vs_open": -3.4737,
+    "range_pos": 0.0,
+    "rel_vol": 2.9073,
+    "value": 0.0212,
+    "gap": 2.7027,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 71.2,
+    "vs_open": 2.1,
+    "range_pos": 0,
+    "rel_vol": 54.5,
+    "value": 27.3,
+    "gap": 82.4,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 37.5,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 917,
+    "chg": -0.86,
+    "open": 950,
+    "high": 950,
+    "low": 917,
+    "vol": 2309,
+    "value": 2117850
+   },
+   "prev_close": 925
+  },
+  {
+   "code": "471460",
+   "name": "KIWOOM 국고채30년액티브",
+   "kind": "ETF",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.2082,
+    "vs_open": 0.0,
+    "range_pos": 0.5,
+    "rel_vol": 0.8712,
+    "value": 0.0081,
+    "gap": 0.2082,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 50.0,
+    "rel_vol": 28.7,
+    "value": 17.5,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 45.98,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 50545,
+    "chg": 0.21,
+    "open": 50545,
+    "high": 50545,
+    "low": 50545,
+    "vol": 16,
+    "value": 808720
+   },
+   "prev_close": 50440
+  },
+  {
+   "code": "065950",
+   "name": "웰크론",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.3861,
+    "vs_open": 0.0,
+    "range_pos": 0.5,
+    "rel_vol": 0.0371,
+    "value": 0.0001,
+    "gap": 0.3861,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 50.0,
+    "rel_vol": 2.8,
+    "value": 1.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 45.73,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 1040,
+    "chg": 0.39,
+    "open": 1040,
+    "high": 1040,
+    "low": 1040,
+    "vol": 11,
+    "value": 11440
+   },
+   "prev_close": 1036
+  },
+  {
+   "code": "088130",
+   "name": "동아엘텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.5556,
+    "vs_open": -0.9225,
+    "range_pos": 0.0,
+    "rel_vol": 0.0379,
+    "value": 0.0011,
+    "gap": 0.3704,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 81.5,
+    "vs_open": 26.6,
+    "range_pos": 0,
+    "rel_vol": 3.5,
+    "value": 5.6,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 35.24,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 5370,
+    "chg": -0.56,
+    "open": 5420,
+    "high": 5420,
+    "low": 5370,
+    "vol": 21,
+    "value": 113320
+   },
+   "prev_close": 5400
+  },
+  {
+   "code": "039570",
+   "name": "HDC랩스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.2825,
+    "vs_open": 0.0,
+    "range_pos": 0.0,
+    "rel_vol": 7.9874,
+    "value": 0.0286,
+    "gap": 0.2825,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 0,
+    "rel_vol": 78.3,
+    "value": 30.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 51.79,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 7100,
+    "chg": 0.28,
+    "open": 7100,
+    "high": 7120,
+    "low": 7100,
+    "vol": 402,
+    "value": 2862020
+   },
+   "prev_close": 7080
+  },
+  {
+   "code": "005610",
+   "name": "삼립",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.3686,
+    "vs_open": -1.816,
+    "range_pos": 0.0,
+    "rel_vol": 0.2661,
+    "value": 0.007,
+    "gap": 1.4742,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 87.7,
+    "vs_open": 10.5,
+    "range_pos": 0,
+    "rel_vol": 13.3,
+    "value": 14.7,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 36.24,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 40550,
+    "chg": -0.37,
+    "open": 41300,
+    "high": 41300,
+    "low": 40550,
+    "vol": 17,
+    "value": 696850
+   },
+   "prev_close": 40700
+  },
+  {
+   "code": "090470",
+   "name": "제이스로보틱스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.8721,
+    "vs_open": -0.2532,
+    "range_pos": 0.0,
+    "rel_vol": 0.0361,
+    "value": 0.0003,
+    "gap": 3.1332,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 43.4,
+    "range_pos": 0,
+    "rel_vol": 2.1,
+    "value": 3.1,
+    "gap": 71.7,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 35.59,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3940,
+    "chg": 2.87,
+    "open": 3950,
+    "high": 3950,
+    "low": 3940,
+    "vol": 7,
+    "value": 27620
+   },
+   "prev_close": 3830
+  },
+  {
+   "code": "385540",
+   "name": "RISE 종합채권(A-이상)액티브",
+   "kind": "ETF",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.089,
+    "vs_open": -0.0187,
+    "range_pos": 0.0,
+    "rel_vol": 0.2844,
+    "value": 0.0085,
+    "gap": 0.1077,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 51.7,
+    "range_pos": 0,
+    "rel_vol": 14.0,
+    "value": 18.2,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 38.21,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 106840,
+    "chg": 0.09,
+    "open": 106860,
+    "high": 106860,
+    "low": 106840,
+    "vol": 8,
+    "value": 854860
+   },
+   "prev_close": 106745
+  },
+  {
+   "code": "187270",
+   "name": "신화콘텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 2.7419,
+    "vs_open": 0.0,
+    "range_pos": 0.5,
+    "rel_vol": 0.0068,
+    "value": 0.0,
+    "gap": 2.7419,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 50.0,
+    "rel_vol": 0.0,
+    "value": 0.0,
+    "gap": 81.5,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 43.24,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3185,
+    "chg": 2.74,
+    "open": 3185,
+    "high": 3185,
+    "low": 3185,
+    "vol": 1,
+    "value": 3185
+   },
+   "prev_close": 3100
+  },
+  {
+   "code": "448280",
+   "name": "에코아이",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 0.355,
+    "vs_open": -0.3525,
+    "range_pos": 0.6923,
+    "rel_vol": 0.2222,
+    "value": 0.0016,
+    "gap": 0.7101,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 39.2,
+    "range_pos": 69.2,
+    "rel_vol": 10.5,
+    "value": 7.7,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 47.4,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 8480,
+    "chg": 0.36,
+    "open": 8510,
+    "high": 8520,
+    "low": 8390,
+    "vol": 19,
+    "value": 160530
+   },
+   "prev_close": 8450
+  },
+  {
+   "code": "009300",
+   "name": "삼아제약",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": 1.2242,
+    "vs_open": 0.0,
+    "range_pos": 0.5,
+    "rel_vol": 0.0648,
+    "value": 0.0001,
+    "gap": 1.2242,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 57.7,
+    "range_pos": 50.0,
+    "rel_vol": 4.9,
+    "value": 1.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 45.96,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 13230,
+    "chg": 1.22,
+    "open": 13230,
+    "high": 13230,
+    "low": 13230,
+    "vol": 1,
+    "value": 13230
+   },
+   "prev_close": 13070
+  },
+  {
+   "code": "200250",
+   "name": "KIWOOM 인도Nifty50(합성)",
+   "kind": "ETF",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.3725,
+    "vs_open": 0.0,
+    "range_pos": 0.5,
+    "rel_vol": 0.0095,
+    "value": 0.0002,
+    "gap": -0.3725,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "ETF"
+   },
+   "sub": {
+    "chg": 87.6,
+    "vs_open": 57.7,
+    "range_pos": 50.0,
+    "rel_vol": 0.7,
+    "value": 2.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 60
+   },
+   "score": 39.79,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 22735,
+    "chg": -0.37,
+    "open": 22735,
+    "high": 22735,
+    "low": 22735,
+    "vol": 1,
+    "value": 22735
+   },
+   "prev_close": 22820
+  },
+  {
+   "code": "099430",
+   "name": "바이오플러스",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.731,
+    "vs_open": -0.731,
+    "range_pos": 0.2857,
+    "rel_vol": 0.6136,
+    "value": 0.0226,
+    "gap": 0.0,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 75.6,
+    "vs_open": 32.9,
+    "range_pos": 28.6,
+    "rel_vol": 21.0,
+    "value": 28.0,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 42.89,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 3395,
+    "chg": -0.73,
+    "open": 3420,
+    "high": 3420,
+    "low": 3385,
+    "vol": 665,
+    "value": 2264075
+   },
+   "prev_close": 3420
+  },
+  {
+   "code": "137080",
+   "name": "나래나노텍",
+   "kind": "주식",
+   "tabs": [
+    "증권왕 로브단타"
+   ],
+   "f": {
+    "chg": -0.7299,
+    "vs_open": -1.3062,
+    "range_pos": 0.0,
+    "rel_vol": 1.0761,
+    "value": 0.0076,
+    "gap": 0.5839,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 75.7,
+    "vs_open": 18.9,
+    "range_pos": 0,
+    "rel_vol": 35.0,
+    "value": 16.8,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 38.48,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 6800,
+    "chg": -0.73,
+    "open": 6890,
+    "high": 6890,
+    "low": 6800,
+    "vol": 112,
+    "value": 762520
+   },
+   "prev_close": 6850
+  },
+  {
+   "code": "192650",
+   "name": "드림텍",
+   "kind": "주식",
+   "tabs": [
+    "사께다삼천"
+   ],
+   "f": {
+    "chg": 0.3656,
+    "vs_open": 0.7339,
+    "range_pos": 0.75,
+    "rel_vol": 3.8993,
+    "value": 0.8323,
+    "gap": -0.3656,
+    "n_tabs": 1,
+    "theme": 0,
+    "kind": "주식"
+   },
+   "sub": {
+    "chg": 100.0,
+    "vs_open": 76.2,
+    "range_pos": 75.0,
+    "rel_vol": 64.3,
+    "value": 67.1,
+    "gap": 100.0,
+    "n_tabs": 0,
+    "theme": 0.0,
+    "kind": 100
+   },
+   "score": 64.74,
+   "eligible": false,
+   "rank": null,
+   "sent": false,
+   "quote_0903": {
+    "price": 5490,
+    "chg": 0.37,
+    "open": 5450,
+    "high": 5520,
+    "low": 5400,
+    "vol": 15220,
+    "value": 83230320
+   },
+   "prev_close": 5470
+  }
+ ],
+ "timing": {
+  "capture_start": "09:03:00",
+  "capture_end": "09:03:54",
+  "scored_at": "09:04:14"
+ },
+ "ticks": [
+  {
+   "time": "09:05",
+   "quotes": {
+    "006400": {
+     "price": 460000,
+     "chg": -3.06,
+     "open": 465000
+    },
+    "373220": {
+     "price": 320000,
+     "chg": -1.84,
+     "open": 323000
+    },
+    "086520": {
+     "price": 73200,
+     "chg": -2.79,
+     "open": 74000
+    },
+    "009150": {
+     "price": 948000,
+     "chg": -2.07,
+     "open": 938000
+    },
+    "064400": {
+     "price": 88800,
+     "chg": -1.22,
+     "open": 89900
+    },
+    "035420": {
+     "price": 162100,
+     "chg": -0.49,
+     "open": 161500
+    },
+    "005490": {
+     "price": 286250,
+     "chg": -1.12,
+     "open": 287000
+    },
+    "051910": {
+     "price": 248250,
+     "chg": 0.3,
+     "open": 247500
+    },
+    "004020": {
+     "price": 32550,
+     "chg": 3.01,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2090,
+     "chg": 8.4,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3155,
+     "chg": 6.59,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5780,
+     "chg": 1.4,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8890,
+     "chg": 2.66,
+     "open": 8780
+    },
+    "005440": {
+     "price": 12930,
+     "chg": 1.89,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51400,
+     "chg": 0.78,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18590,
+     "chg": 2.42,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19730,
+     "chg": 0.82,
+     "open": 19580
+    },
+    "005940": {
+     "price": 25000,
+     "chg": -0.4,
+     "open": 24850
+    },
+    "004800": {
+     "price": 151100,
+     "chg": 0.8,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:10",
+   "quotes": {
+    "006400": {
+     "price": 458500,
+     "chg": -3.37,
+     "open": 465000
+    },
+    "373220": {
+     "price": 321000,
+     "chg": -1.53,
+     "open": 323000
+    },
+    "086520": {
+     "price": 73400,
+     "chg": -2.52,
+     "open": 74000
+    },
+    "009150": {
+     "price": 947000,
+     "chg": -2.17,
+     "open": 938000
+    },
+    "064400": {
+     "price": 90300,
+     "chg": 0.44,
+     "open": 89900
+    },
+    "035420": {
+     "price": 161100,
+     "chg": -1.1,
+     "open": 161500
+    },
+    "005490": {
+     "price": 288500,
+     "chg": -0.35,
+     "open": 287000
+    },
+    "051910": {
+     "price": 251000,
+     "chg": 1.41,
+     "open": 247500
+    },
+    "004020": {
+     "price": 32050,
+     "chg": 1.42,
+     "open": 31650
+    },
+    "304840": {
+     "price": 1978,
+     "chg": 2.59,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3180,
+     "chg": 7.43,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5680,
+     "chg": -0.35,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8590,
+     "chg": -0.81,
+     "open": 8780
+    },
+    "005440": {
+     "price": 12820,
+     "chg": 1.02,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51900,
+     "chg": 1.76,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18410,
+     "chg": 1.43,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19700,
+     "chg": 0.66,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24900,
+     "chg": -0.8,
+     "open": 24850
+    },
+    "004800": {
+     "price": 151600,
+     "chg": 1.13,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:15",
+   "quotes": {
+    "006400": {
+     "price": 463500,
+     "chg": -2.32,
+     "open": 465000
+    },
+    "373220": {
+     "price": 325000,
+     "chg": -0.31,
+     "open": 323000
+    },
+    "086520": {
+     "price": 73800,
+     "chg": -1.99,
+     "open": 74000
+    },
+    "009150": {
+     "price": 962000,
+     "chg": -0.62,
+     "open": 938000
+    },
+    "064400": {
+     "price": 90300,
+     "chg": 0.44,
+     "open": 89900
+    },
+    "035420": {
+     "price": 162400,
+     "chg": -0.31,
+     "open": 161500
+    },
+    "005490": {
+     "price": 288000,
+     "chg": -0.52,
+     "open": 287000
+    },
+    "051910": {
+     "price": 253000,
+     "chg": 2.22,
+     "open": 247500
+    },
+    "004020": {
+     "price": 32200,
+     "chg": 1.9,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2070,
+     "chg": 7.37,
+     "open": 1929
+    },
+    "340810": {
+     "price": 2945,
+     "chg": -0.51,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5700,
+     "chg": 0.0,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8660,
+     "chg": 0.0,
+     "open": 8780
+    },
+    "005440": {
+     "price": 13020,
+     "chg": 2.6,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51000,
+     "chg": 0.0,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18420,
+     "chg": 1.49,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19640,
+     "chg": 0.36,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24950,
+     "chg": -0.6,
+     "open": 24850
+    },
+    "004800": {
+     "price": 151600,
+     "chg": 1.13,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:20",
+   "quotes": {
+    "006400": {
+     "price": 465500,
+     "chg": -1.9,
+     "open": 465000
+    },
+    "373220": {
+     "price": 327500,
+     "chg": 0.46,
+     "open": 323000
+    },
+    "086520": {
+     "price": 74400,
+     "chg": -1.2,
+     "open": 74000
+    },
+    "009150": {
+     "price": 959000,
+     "chg": -0.93,
+     "open": 938000
+    },
+    "064400": {
+     "price": 92000,
+     "chg": 2.34,
+     "open": 89900
+    },
+    "035420": {
+     "price": 162900,
+     "chg": 0.0,
+     "open": 161500
+    },
+    "005490": {
+     "price": 289000,
+     "chg": -0.17,
+     "open": 287000
+    },
+    "051910": {
+     "price": 255000,
+     "chg": 3.03,
+     "open": 247500
+    },
+    "004020": {
+     "price": 32150,
+     "chg": 1.74,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2045,
+     "chg": 6.07,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3005,
+     "chg": 1.52,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5840,
+     "chg": 2.46,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8630,
+     "chg": -0.35,
+     "open": 8780
+    },
+    "005440": {
+     "price": 13140,
+     "chg": 3.55,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51600,
+     "chg": 1.18,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18710,
+     "chg": 3.09,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19630,
+     "chg": 0.31,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24900,
+     "chg": -0.8,
+     "open": 24850
+    },
+    "004800": {
+     "price": 152600,
+     "chg": 1.8,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:25",
+   "quotes": {
+    "006400": {
+     "price": 465500,
+     "chg": -1.9,
+     "open": 465000
+    },
+    "373220": {
+     "price": 328000,
+     "chg": 0.61,
+     "open": 323000
+    },
+    "086520": {
+     "price": 74400,
+     "chg": -1.2,
+     "open": 74000
+    },
+    "009150": {
+     "price": 967000,
+     "chg": -0.1,
+     "open": 938000
+    },
+    "064400": {
+     "price": 91900,
+     "chg": 2.22,
+     "open": 89900
+    },
+    "035420": {
+     "price": 163400,
+     "chg": 0.31,
+     "open": 161500
+    },
+    "005490": {
+     "price": 287500,
+     "chg": -0.69,
+     "open": 287000
+    },
+    "051910": {
+     "price": 256000,
+     "chg": 3.43,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31850,
+     "chg": 0.79,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2010,
+     "chg": 4.25,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3255,
+     "chg": 9.97,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5830,
+     "chg": 2.28,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8680,
+     "chg": 0.23,
+     "open": 8780
+    },
+    "005440": {
+     "price": 13210,
+     "chg": 4.1,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51900,
+     "chg": 1.76,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18670,
+     "chg": 2.87,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19600,
+     "chg": 0.15,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24850,
+     "chg": -1.0,
+     "open": 24850
+    },
+    "004800": {
+     "price": 154700,
+     "chg": 3.2,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:30",
+   "quotes": {
+    "006400": {
+     "price": 464000,
+     "chg": -2.21,
+     "open": 465000
+    },
+    "373220": {
+     "price": 327000,
+     "chg": 0.31,
+     "open": 323000
+    },
+    "086520": {
+     "price": 74300,
+     "chg": -1.33,
+     "open": 74000
+    },
+    "009150": {
+     "price": 964000,
+     "chg": -0.41,
+     "open": 938000
+    },
+    "064400": {
+     "price": 92100,
+     "chg": 2.45,
+     "open": 89900
+    },
+    "035420": {
+     "price": 163400,
+     "chg": 0.31,
+     "open": 161500
+    },
+    "005490": {
+     "price": 288000,
+     "chg": -0.52,
+     "open": 287000
+    },
+    "051910": {
+     "price": 257500,
+     "chg": 4.04,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31800,
+     "chg": 0.63,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2040,
+     "chg": 5.81,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3135,
+     "chg": 5.91,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5760,
+     "chg": 1.05,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8670,
+     "chg": 0.12,
+     "open": 8780
+    },
+    "005440": {
+     "price": 13150,
+     "chg": 3.62,
+     "open": 12850
+    },
+    "000210": {
+     "price": 52300,
+     "chg": 2.55,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18810,
+     "chg": 3.64,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19600,
+     "chg": 0.15,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24950,
+     "chg": -0.6,
+     "open": 24850
+    },
+    "004800": {
+     "price": 156400,
+     "chg": 4.34,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:35",
+   "quotes": {
+    "006400": {
+     "price": 465000,
+     "chg": -2.0,
+     "open": 465000
+    },
+    "373220": {
+     "price": 330000,
+     "chg": 1.23,
+     "open": 323000
+    },
+    "086520": {
+     "price": 74500,
+     "chg": -1.06,
+     "open": 74000
+    },
+    "009150": {
+     "price": 964000,
+     "chg": -0.41,
+     "open": 938000
+    },
+    "064400": {
+     "price": 92300,
+     "chg": 2.67,
+     "open": 89900
+    },
+    "035420": {
+     "price": 164000,
+     "chg": 0.68,
+     "open": 161500
+    },
+    "005490": {
+     "price": 289000,
+     "chg": -0.17,
+     "open": 287000
+    },
+    "051910": {
+     "price": 258500,
+     "chg": 4.44,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31850,
+     "chg": 0.79,
+     "open": 31650
+    },
+    "304840": {
+     "price": 1992,
+     "chg": 3.32,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3055,
+     "chg": 3.21,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5660,
+     "chg": -0.7,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8670,
+     "chg": 0.12,
+     "open": 8780
+    },
+    "005440": {
+     "price": 13030,
+     "chg": 2.68,
+     "open": 12850
+    },
+    "000210": {
+     "price": 52300,
+     "chg": 2.55,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18890,
+     "chg": 4.08,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19620,
+     "chg": 0.26,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24900,
+     "chg": -0.8,
+     "open": 24850
+    },
+    "004800": {
+     "price": 157200,
+     "chg": 4.87,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:40",
+   "quotes": {
+    "006400": {
+     "price": 467000,
+     "chg": -1.58,
+     "open": 465000
+    },
+    "373220": {
+     "price": 330500,
+     "chg": 1.38,
+     "open": 323000
+    },
+    "086520": {
+     "price": 74800,
+     "chg": -0.66,
+     "open": 74000
+    },
+    "009150": {
+     "price": 964000,
+     "chg": -0.41,
+     "open": 938000
+    },
+    "064400": {
+     "price": 91700,
+     "chg": 2.0,
+     "open": 89900
+    },
+    "035420": {
+     "price": 163800,
+     "chg": 0.55,
+     "open": 161500
+    },
+    "005490": {
+     "price": 288500,
+     "chg": -0.35,
+     "open": 287000
+    },
+    "051910": {
+     "price": 259000,
+     "chg": 4.65,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31650,
+     "chg": 0.16,
+     "open": 31650
+    },
+    "304840": {
+     "price": 1985,
+     "chg": 2.96,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3035,
+     "chg": 2.53,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5590,
+     "chg": -1.93,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8710,
+     "chg": 0.58,
+     "open": 8780
+    },
+    "005440": {
+     "price": 13010,
+     "chg": 2.52,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51800,
+     "chg": 1.57,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18890,
+     "chg": 4.08,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19570,
+     "chg": 0.0,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24850,
+     "chg": -1.0,
+     "open": 24850
+    },
+    "004800": {
+     "price": 156500,
+     "chg": 4.4,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:45",
+   "quotes": {
+    "006400": {
+     "price": 468000,
+     "chg": -1.37,
+     "open": 465000
+    },
+    "373220": {
+     "price": 331000,
+     "chg": 1.53,
+     "open": 323000
+    },
+    "086520": {
+     "price": 75200,
+     "chg": -0.13,
+     "open": 74000
+    },
+    "009150": {
+     "price": 968000,
+     "chg": 0.0,
+     "open": 938000
+    },
+    "064400": {
+     "price": 92200,
+     "chg": 2.56,
+     "open": 89900
+    },
+    "035420": {
+     "price": 164100,
+     "chg": 0.74,
+     "open": 161500
+    },
+    "005490": {
+     "price": 289000,
+     "chg": -0.17,
+     "open": 287000
+    },
+    "051910": {
+     "price": 260000,
+     "chg": 5.05,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31450,
+     "chg": -0.47,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2040,
+     "chg": 5.81,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3105,
+     "chg": 4.9,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5670,
+     "chg": -0.53,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8770,
+     "chg": 1.27,
+     "open": 8780
+    },
+    "005440": {
+     "price": 12880,
+     "chg": 1.5,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51300,
+     "chg": 0.59,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18810,
+     "chg": 3.64,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19620,
+     "chg": 0.26,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24800,
+     "chg": -1.2,
+     "open": 24850
+    },
+    "004800": {
+     "price": 156800,
+     "chg": 4.6,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:50",
+   "quotes": {
+    "006400": {
+     "price": 468500,
+     "chg": -1.26,
+     "open": 465000
+    },
+    "373220": {
+     "price": 330500,
+     "chg": 1.38,
+     "open": 323000
+    },
+    "086520": {
+     "price": 75200,
+     "chg": -0.13,
+     "open": 74000
+    },
+    "009150": {
+     "price": 966000,
+     "chg": -0.21,
+     "open": 938000
+    },
+    "064400": {
+     "price": 92900,
+     "chg": 3.34,
+     "open": 89900
+    },
+    "035420": {
+     "price": 164200,
+     "chg": 0.8,
+     "open": 161500
+    },
+    "005490": {
+     "price": 288500,
+     "chg": -0.35,
+     "open": 287000
+    },
+    "051910": {
+     "price": 259500,
+     "chg": 4.85,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31600,
+     "chg": 0.0,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2010,
+     "chg": 4.25,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3065,
+     "chg": 3.55,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5650,
+     "chg": -0.88,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8780,
+     "chg": 1.39,
+     "open": 8780
+    },
+    "005440": {
+     "price": 12890,
+     "chg": 1.58,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51300,
+     "chg": 0.59,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18850,
+     "chg": 3.86,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19610,
+     "chg": 0.2,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24800,
+     "chg": -1.2,
+     "open": 24850
+    },
+    "004800": {
+     "price": 155500,
+     "chg": 3.74,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "09:55",
+   "quotes": {
+    "006400": {
+     "price": 467500,
+     "chg": -1.48,
+     "open": 465000
+    },
+    "373220": {
+     "price": 331000,
+     "chg": 1.53,
+     "open": 323000
+    },
+    "086520": {
+     "price": 74700,
+     "chg": -0.8,
+     "open": 74000
+    },
+    "009150": {
+     "price": 962000,
+     "chg": -0.62,
+     "open": 938000
+    },
+    "064400": {
+     "price": 92200,
+     "chg": 2.56,
+     "open": 89900
+    },
+    "035420": {
+     "price": 164000,
+     "chg": 0.68,
+     "open": 161500
+    },
+    "005490": {
+     "price": 287500,
+     "chg": -0.69,
+     "open": 287000
+    },
+    "051910": {
+     "price": 260000,
+     "chg": 5.05,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31550,
+     "chg": -0.16,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2010,
+     "chg": 4.25,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3050,
+     "chg": 3.04,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5670,
+     "chg": -0.53,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8750,
+     "chg": 1.04,
+     "open": 8780
+    },
+    "005440": {
+     "price": 12990,
+     "chg": 2.36,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51400,
+     "chg": 0.78,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18795,
+     "chg": 3.55,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19590,
+     "chg": 0.1,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24750,
+     "chg": -1.39,
+     "open": 24850
+    },
+    "004800": {
+     "price": 155200,
+     "chg": 3.54,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "10:00",
+   "quotes": {
+    "006400": {
+     "price": 467000,
+     "chg": -1.58,
+     "open": 465000
+    },
+    "373220": {
+     "price": 332000,
+     "chg": 1.84,
+     "open": 323000
+    },
+    "086520": {
+     "price": 74800,
+     "chg": -0.66,
+     "open": 74000
+    },
+    "009150": {
+     "price": 959000,
+     "chg": -0.93,
+     "open": 938000
+    },
+    "064400": {
+     "price": 92300,
+     "chg": 2.67,
+     "open": 89900
+    },
+    "035420": {
+     "price": 163600,
+     "chg": 0.43,
+     "open": 161500
+    },
+    "005490": {
+     "price": 287500,
+     "chg": -0.69,
+     "open": 287000
+    },
+    "051910": {
+     "price": 259500,
+     "chg": 4.85,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31500,
+     "chg": -0.32,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2210,
+     "chg": 14.63,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3030,
+     "chg": 2.36,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5660,
+     "chg": -0.7,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8630,
+     "chg": -0.35,
+     "open": 8780
+    },
+    "005440": {
+     "price": 13010,
+     "chg": 2.52,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51000,
+     "chg": 0.0,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18850,
+     "chg": 3.86,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19590,
+     "chg": 0.1,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24875,
+     "chg": -0.9,
+     "open": 24850
+    },
+    "004800": {
+     "price": 155400,
+     "chg": 3.67,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "10:05",
+   "quotes": {
+    "006400": {
+     "price": 471500,
+     "chg": -0.63,
+     "open": 465000
+    },
+    "373220": {
+     "price": 333500,
+     "chg": 2.3,
+     "open": 323000
+    },
+    "086520": {
+     "price": 75300,
+     "chg": 0.0,
+     "open": 74000
+    },
+    "009150": {
+     "price": 957000,
+     "chg": -1.14,
+     "open": 938000
+    },
+    "064400": {
+     "price": 92400,
+     "chg": 2.78,
+     "open": 89900
+    },
+    "035420": {
+     "price": 164000,
+     "chg": 0.68,
+     "open": 161500
+    },
+    "005490": {
+     "price": 288500,
+     "chg": -0.35,
+     "open": 287000
+    },
+    "051910": {
+     "price": 259500,
+     "chg": 4.85,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31550,
+     "chg": -0.16,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2250,
+     "chg": 16.7,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3025,
+     "chg": 2.2,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5660,
+     "chg": -0.7,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8720,
+     "chg": 0.69,
+     "open": 8780
+    },
+    "005440": {
+     "price": 12960,
+     "chg": 2.13,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51400,
+     "chg": 0.78,
+     "open": 51000
+    },
+    "190510": {
+     "price": 18970,
+     "chg": 4.52,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19600,
+     "chg": 0.15,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24750,
+     "chg": -1.39,
+     "open": 24850
+    },
+    "004800": {
+     "price": 156500,
+     "chg": 4.4,
+     "open": 150200
+    }
+   }
+  },
+  {
+   "time": "10:10",
+   "quotes": {
+    "006400": {
+     "price": 470500,
+     "chg": -0.84,
+     "open": 465000
+    },
+    "373220": {
+     "price": 333000,
+     "chg": 2.15,
+     "open": 323000
+    },
+    "086520": {
+     "price": 75000,
+     "chg": -0.4,
+     "open": 74000
+    },
+    "009150": {
+     "price": 956000,
+     "chg": -1.24,
+     "open": 938000
+    },
+    "064400": {
+     "price": 91900,
+     "chg": 2.22,
+     "open": 89900
+    },
+    "035420": {
+     "price": 163300,
+     "chg": 0.25,
+     "open": 161500
+    },
+    "005490": {
+     "price": 287500,
+     "chg": -0.69,
+     "open": 287000
+    },
+    "051910": {
+     "price": 259000,
+     "chg": 4.65,
+     "open": 247500
+    },
+    "004020": {
+     "price": 31400,
+     "chg": -0.63,
+     "open": 31650
+    },
+    "304840": {
+     "price": 2250,
+     "chg": 16.7,
+     "open": 1929
+    },
+    "340810": {
+     "price": 3010,
+     "chg": 1.69,
+     "open": 2960
+    },
+    "051630": {
+     "price": 5600,
+     "chg": -1.75,
+     "open": 5650
+    },
+    "036200": {
+     "price": 8710,
+     "chg": 0.58,
+     "open": 8780
+    },
+    "005440": {
+     "price": 12920,
+     "chg": 1.81,
+     "open": 12850
+    },
+    "000210": {
+     "price": 51200,
+     "chg": 0.39,
+     "open": 51000
+    },
+    "190510": {
+     "price": 19060,
+     "chg": 5.01,
+     "open": 18650
+    },
+    "030000": {
+     "price": 19600,
+     "chg": 0.15,
+     "open": 19580
+    },
+    "005940": {
+     "price": 24650,
+     "chg": -1.79,
+     "open": 24850
+    },
+    "004800": {
+     "price": 156300,
+     "chg": 4.27,
+     "open": 150200
+    }
+   }
+  }
+ ],
+ "telegram_ok": 16,
+ "telegram_fail": 0,
+ "errors": [],
+ "notes": [],
+ "wowtv_raw": {
+  "해외고수기법/니콜라스 이론": [],
+  "해외고수기법/윌리암오닐신고": [
+   [
+    "한국전자인증",
+    "041460",
+    "4,845",
+    "410",
+    "9.24%",
+    "4,455",
+    "4,880\n4,400",
+    "643,908"
+   ],
+   [
+    "퀀텀레일",
+    "070300",
+    "420",
+    "38",
+    "9.95%",
+    "382",
+    "420\n382",
+    "296,681"
+   ],
+   [
+    "엔젠바이오",
+    "354200",
+    "1,127",
+    "143",
+    "14.53%",
+    "1,025",
+    "1,127\n1,015",
+    "209,061"
+   ],
+   [
+    "클로봇",
+    "466100",
+    "26,100",
+    "1,950",
+    "8.07%",
+    "26,300",
+    "26,500\n25,750",
+    "151,458"
+   ],
+   [
+    "GST",
+    "083450",
+    "50,800",
+    "5,150",
+    "11.28%",
+    "49,400",
+    "51,500\n48,300",
+    "124,348"
+   ],
+   [
+    "한컴",
+    "030520",
+    "19,780",
+    "810",
+    "4.27%",
+    "20,000",
+    "20,050\n19,550",
+    "95,768"
+   ],
+   [
+    "시선AI",
+    "340810",
+    "3,155",
+    "195",
+    "6.59%",
+    "2,960",
+    "3,180\n2,900",
+    "76,045"
+   ],
+   [
+    "제이케이시냅스",
+    "060230",
+    "901",
+    "91",
+    "11.23%",
+    "827",
+    "901\n827",
+    "50,824"
+   ],
+   [
+    "진양화학",
+    "051630",
+    "5,715",
+    "15",
+    "0.26%",
+    "5,650",
+    "5,790\n5,590",
+    "30,279"
+   ],
+   [
+    "나무가",
+    "190510",
+    "18,670",
+    "520",
+    "2.87%",
+    "18,650",
+    "18,920\n18,530",
+    "29,686"
+   ],
+   [
+    "코오롱인더",
+    "120110",
+    "37,550",
+    "550",
+    "1.49%",
+    "38,050",
+    "38,250\n37,250",
+    "20,032"
+   ],
+   [
+    "비츠로넥스텍",
+    "488900",
+    "9,200",
+    "390",
+    "4.43%",
+    "9,330",
+    "9,360\n9,100",
+    "16,135"
+   ],
+   [
+    "코오롱",
+    "002020",
+    "23,500",
+    "2,550",
+    "12.17%",
+    "24,000",
+    "24,000\n23,350",
+    "13,490"
+   ],
+   [
+    "현대지에프홀딩스",
+    "005440",
+    "12,970",
+    "280",
+    "2.21%",
+    "12,850",
+    "12,980\n12,850",
+    "9,036"
+   ],
+   [
+    "일진홀딩스",
+    "015860",
+    "7,260",
+    "70",
+    "0.97%",
+    "7,240",
+    "7,350\n7,240",
+    "8,814"
+   ],
+   [
+    "자이언트스텝",
+    "289220",
+    "1,218",
+    "38",
+    "3.22%",
+    "1,180",
+    "1,222\n1,180",
+    "7,296"
+   ],
+   [
+    "DL",
+    "000210",
+    "51,200",
+    "200",
+    "0.39%",
+    "51,000",
+    "51,900\n50,800",
+    "6,042"
+   ],
+   [
+    "액토즈소프트",
+    "052790",
+    "5,350",
+    "60",
+    "1.13%",
+    "5,350",
+    "5,350\n5,280",
+    "5,157"
+   ],
+   [
+    "한솔홈데코",
+    "025750",
+    "901",
+    "5",
+    "0.56%",
+    "900",
+    "901\n899",
+    "4,489"
+   ],
+   [
+    "그리드위즈",
+    "453450",
+    "11,110",
+    "880",
+    "8.6%",
+    "11,250",
+    "11,250\n10,860",
+    "3,886"
+   ],
+   [
+    "KODEX친환경조선",
+    "445150",
+    "22,345",
+    "15",
+    "0.07%",
+    "22,345",
+    "22,345\n22,345",
+    "3,800"
+   ],
+   [
+    "코오롱우",
+    "002025",
+    "11,920",
+    "690",
+    "6.14%",
+    "11,780",
+    "12,190\n11,670",
+    "2,365"
+   ],
+   [
+    "코윈로보틱스",
+    "282880",
+    "9,580",
+    "40",
+    "0.42%",
+    "9,390",
+    "9,590\n9,390",
+    "1,378"
+   ],
+   [
+    "엠엑스로보틱스",
+    "007820",
+    "3,275",
+    "15",
+    "0.46%",
+    "3,280",
+    "3,295\n3,170",
+    "1,342"
+   ],
+   [
+    "휴온스글로벌",
+    "084110",
+    "20,700",
+    "200",
+    "0.98%",
+    "20,500",
+    "21,050\n20,500",
+    "1,199"
+   ],
+   [
+    "아미코젠",
+    "092040",
+    "1,267",
+    "1",
+    "-0.08%",
+    "1,261",
+    "1,268\n1,261",
+    "1,102"
+   ],
+   [
+    "SK케미칼",
+    "285130",
+    "42,950",
+    "200",
+    "0.47%",
+    "42,650",
+    "42,950\n42,200",
+    "1,017"
+   ],
+   [
+    "리더스코스메틱",
+    "016100",
+    "1,112",
+    "0",
+    "0.00",
+    "1,200",
+    "1,200\n1,112",
+    "964"
+   ],
+   [
+    "효성",
+    "004800",
+    "154,600",
+    "4,700",
+    "3.14%",
+    "150,200",
+    "155,700\n150,200",
+    "793"
+   ],
+   [
+    "NEW",
+    "160550",
+    "1,177",
+    "13",
+    "-1.09%",
+    "1,179",
+    "1,183\n1,174",
+    "769"
+   ],
+   [
+    "힘스",
+    "238490",
+    "1,741",
+    "30",
+    "-1.69%",
+    "1,786",
+    "1,790\n1,741",
+    "696"
+   ],
+   [
+    "영원무역홀딩스",
+    "009970",
+    "180,000",
+    "2,300",
+    "1.29%",
+    "177,700",
+    "181,800\n177,700",
+    "403"
+   ],
+   [
+    "메가스터디교육",
+    "215200",
+    "40,900",
+    "50",
+    "0.12%",
+    "40,600",
+    "41,000\n40,600",
+    "350"
+   ],
+   [
+    "TIGER국고채30년",
+    "451530",
+    "40,910",
+    "100",
+    "0.25%",
+    "40,970",
+    "40,970\n40,910",
+    "262"
+   ],
+   [
+    "대한조선",
+    "439260",
+    "39,400",
+    "100",
+    "0.25%",
+    "39,100",
+    "39,400\n38,850",
+    "253"
+   ],
+   [
+    "상상인증권",
+    "001290",
+    "4,115",
+    "0",
+    "0.00",
+    "4,115",
+    "4,115\n4,095",
+    "160"
+   ],
+   [
+    "솔디펜스",
+    "215090",
+    "1,312",
+    "19",
+    "1.47%",
+    "1,259",
+    "1,312\n1,259",
+    "144"
+   ],
+   [
+    "티피씨글로벌",
+    "130740",
+    "1,955",
+    "55",
+    "2.89%",
+    "1,955",
+    "1,955\n1,955",
+    "100"
+   ],
+   [
+    "형지엘리트",
+    "093240",
+    "1,781",
+    "29",
+    "1.66%",
+    "1,780",
+    "1,786\n1,780",
+    "69"
+   ],
+   [
+    "에프앤가이드",
+    "064850",
+    "14,850",
+    "90",
+    "0.61%",
+    "14,820",
+    "14,890\n14,820",
+    "63"
+   ],
+   [
+    "바이오에프디엔씨",
+    "251120",
+    "8,210",
+    "20",
+    "-0.24%",
+    "8,210",
+    "8,210\n8,210",
+    "42"
+   ],
+   [
+    "우주일렉트로",
+    "065680",
+    "16,570",
+    "220",
+    "1.35%",
+    "16,570",
+    "16,570\n16,570",
+    "6"
+   ],
+   [
+    "PLUS일본반도체소",
+    "464920",
+    "19,805",
+    "135",
+    "0.69%",
+    "19,570",
+    "19,805\n19,570",
+    "3"
+   ],
+   [
+    "국보디자인",
+    "066620",
+    "21,650",
+    "250",
+    "1.17%",
+    "21,650",
+    "21,650\n21,650",
+    "1"
+   ]
+  ],
+  "해외고수기법/증권왕 로브단타": [
+   [
+    "코스모로보틱스",
+    "439960",
+    "6,300",
+    "160",
+    "2.61%",
+    "6,230",
+    "6,480\n6,230",
+    "307,282"
+   ],
+   [
+    "이랜시스",
+    "264850",
+    "6,060",
+    "390",
+    "6.88%",
+    "5,900",
+    "6,170\n5,840",
+    "233,171"
+   ],
+   [
+    "클로봇",
+    "466100",
+    "26,250",
+    "2,100",
+    "8.7%",
+    "26,300",
+    "26,500\n25,750",
+    "154,616"
+   ],
+   [
+    "오텍",
+    "067170",
+    "2,280",
+    "145",
+    "6.79%",
+    "2,235",
+    "2,340\n2,190",
+    "140,517"
+   ],
+   [
+    "GST",
+    "083450",
+    "51,300",
+    "5,650",
+    "12.38%",
+    "49,400",
+    "51,500\n48,300",
+    "128,159"
+   ],
+   [
+    "타임XAI",
+    "304840",
+    "2,005",
+    "77",
+    "3.99%",
+    "1,929",
+    "2,065\n1,928",
+    "105,978"
+   ],
+   [
+    "피앤에스로보틱스",
+    "460940",
+    "6,190",
+    "30",
+    "0.49%",
+    "6,250",
+    "6,310\n6,140",
+    "52,427"
+   ],
+   [
+    "빅텍",
+    "065450",
+    "2,815",
+    "10",
+    "-0.35%",
+    "2,830",
+    "2,880\n2,805",
+    "46,087"
+   ],
+   [
+    "센서뷰",
+    "321370",
+    "1,320",
+    "23",
+    "-1.71%",
+    "1,343",
+    "1,348\n1,317",
+    "40,254"
+   ],
+   [
+    "현대무벡스",
+    "319400",
+    "19,060",
+    "90",
+    "-0.47%",
+    "19,160",
+    "19,300\n18,920",
+    "39,042"
+   ],
+   [
+    "케이엠더블유",
+    "032500",
+    "23,600",
+    "450",
+    "-1.87%",
+    "24,500",
+    "24,500\n23,500",
+    "38,496"
+   ],
+   [
+    "티로보틱스",
+    "117730",
+    "14,700",
+    "440",
+    "3.09%",
+    "14,960",
+    "14,990\n14,580",
+    "36,403"
+   ],
+   [
+    "유니셈",
+    "036200",
+    "8,900",
+    "240",
+    "2.77%",
+    "8,780",
+    "8,940\n8,660",
+    "30,118"
+   ],
+   [
+    "나무가",
+    "190510",
+    "18,680",
+    "530",
+    "2.92%",
+    "18,650",
+    "18,920\n18,530",
+    "29,793"
+   ],
+   [
+    "KODEX증권",
+    "102970",
+    "15,480",
+    "90",
+    "-0.58%",
+    "15,380",
+    "15,530\n15,380",
+    "25,727"
+   ],
+   [
+    "뉴로메카",
+    "348340",
+    "18,150",
+    "0",
+    "0.00",
+    "18,580",
+    "18,580\n18,020",
+    "24,342"
+   ],
+   [
+    "아진엑스텍",
+    "059120",
+    "7,450",
+    "50",
+    "-0.67%",
+    "7,550",
+    "7,550\n7,360",
+    "23,260"
+   ],
+   [
+    "씨메스로보틱스",
+    "475400",
+    "23,200",
+    "2,050",
+    "9.69%",
+    "24,100",
+    "24,100\n22,900",
+    "20,495"
+   ],
+   [
+    "SFA넥셀",
+    "222080",
+    "7,300",
+    "130",
+    "-1.75%",
+    "7,320",
+    "7,420\n7,250",
+    "18,422"
+   ],
+   [
+    "대한해운",
+    "005880",
+    "2,120",
+    "20",
+    "0.95%",
+    "2,100",
+    "2,120\n2,070",
+    "18,391"
+   ],
+   [
+    "제닉스로보틱스",
+    "381620",
+    "7,460",
+    "50",
+    "0.67%",
+    "7,550",
+    "7,580\n7,380",
+    "18,303"
+   ],
+   [
+    "SOL국고채30년액P",
+    "474390",
+    "45,240",
+    "80",
+    "0.18%",
+    "45,275",
+    "45,280\n45,240",
+    "17,362"
+   ],
+   [
+    "NH투자증권",
+    "005940",
+    "25,050",
+    "50",
+    "-0.2%",
+    "24,850",
+    "25,050\n24,800",
+    "14,704"
+   ],
+   [
+    "두산퓨얼셀",
+    "336260",
+    "30,400",
+    "100",
+    "-0.33%",
+    "30,300",
+    "30,650\n29,800",
+    "13,747"
+   ],
+   [
+    "노타",
+    "486990",
+    "14,660",
+    "250",
+    "-1.68%",
+    "15,070",
+    "15,080\n14,600",
+    "13,514"
+   ],
+   [
+    "우림피티에스",
+    "101170",
+    "9,040",
+    "190",
+    "2.15%",
+    "9,100",
+    "9,290\n8,940",
+    "11,267"
+   ],
+   [
+    "카카오게임즈",
+    "293490",
+    "12,210",
+    "140",
+    "-1.13%",
+    "12,320",
+    "12,320\n12,170",
+    "10,946"
+   ],
+   [
+    "차바이오텍",
+    "085660",
+    "7,910",
+    "210",
+    "-2.59%",
+    "8,010",
+    "8,020\n7,890",
+    "9,520"
+   ],
+   [
+    "진양폴리",
+    "010640",
+    "4,280",
+    "5",
+    "0.12%",
+    "4,215",
+    "4,310\n4,215",
+    "8,821"
+   ],
+   [
+    "자이언트스텝",
+    "289220",
+    "1,218",
+    "38",
+    "3.22%",
+    "1,180",
+    "1,222\n1,180",
+    "7,296"
+   ],
+   [
+    "DKME",
+    "015590",
+    "2,105",
+    "20",
+    "0.96%",
+    "2,085",
+    "2,120\n2,050",
+    "7,260"
+   ],
+   [
+    "한화투자증권",
+    "003530",
+    "3,920",
+    "20",
+    "-0.51%",
+    "3,910",
+    "3,920\n3,890",
+    "7,005"
+   ],
+   [
+    "나우로보틱스",
+    "459510",
+    "12,430",
+    "270",
+    "2.22%",
+    "12,650",
+    "12,650\n12,350",
+    "6,868"
+   ],
+   [
+    "덕성",
+    "004830",
+    "3,795",
+    "10",
+    "-0.26%",
+    "3,805",
+    "3,805\n3,750",
+    "6,093"
+   ],
+   [
+    "LG이노텍",
+    "011070",
+    "305,500",
+    "9,500",
+    "-3.02%",
+    "308,000",
+    "308,000\n303,000",
+    "6,082"
+   ],
+   [
+    "제일기획",
+    "030000",
+    "19,700",
+    "130",
+    "0.66%",
+    "19,580",
+    "19,700\n19,560",
+    "5,734"
+   ],
+   [
+    "켄코아에어로스페",
+    "274090",
+    "9,490",
+    "10",
+    "0.11%",
+    "9,490",
+    "9,570\n9,460",
+    "5,624"
+   ],
+   [
+    "대주전자재료",
+    "078600",
+    "102,800",
+    "1,800",
+    "-1.72%",
+    "103,900",
+    "105,000\n102,400",
+    "5,389"
+   ],
+   [
+    "인스웨이브",
+    "450520",
+    "2,170",
+    "25",
+    "1.17%",
+    "2,110",
+    "2,220\n2,110",
+    "4,505"
+   ],
+   [
+    "해성디에스",
+    "195870",
+    "46,200",
+    "300",
+    "0.65%",
+    "45,000",
+    "46,250\n45,000",
+    "4,415"
+   ],
+   [
+    "이닉스",
+    "452400",
+    "4,385",
+    "0",
+    "0.00",
+    "4,450",
+    "4,490\n4,385",
+    "3,511"
+   ],
+   [
+    "엔젤로보틱스",
+    "455900",
+    "20,600",
+    "200",
+    "0.98%",
+    "20,900",
+    "20,900\n20,350",
+    "3,442"
+   ],
+   [
+    "SK오션플랜트",
+    "100090",
+    "9,860",
+    "40",
+    "-0.4%",
+    "9,890",
+    "9,890\n9,700",
+    "3,100"
+   ],
+   [
+    "포메탈",
+    "119500",
+    "3,075",
+    "10",
+    "-0.32%",
+    "3,090",
+    "3,090\n3,075",
+    "3,040"
+   ],
+   [
+    "한국토지신탁",
+    "034830",
+    "1,018",
+    "8",
+    "0.79%",
+    "1,014",
+    "1,018\n1,010",
+    "2,975"
+   ],
+   [
+    "모델솔루션",
+    "417970",
+    "9,290",
+    "240",
+    "2.65%",
+    "9,090",
+    "9,610\n9,050",
+    "2,863"
+   ],
+   [
+    "SG글로벌",
+    "001380",
+    "854",
+    "2",
+    "0.23%",
+    "852",
+    "860\n850",
+    "2,774"
+   ],
+   [
+    "나노팀",
+    "417010",
+    "6,400",
+    "70",
+    "-1.08%",
+    "6,470",
+    "6,470\n6,390",
+    "2,718"
+   ],
+   [
+    "웰킵스하이텍",
+    "043590",
+    "1,746",
+    "47",
+    "2.77%",
+    "1,737",
+    "1,763\n1,737",
+    "2,037"
+   ],
+   [
+    "재영솔루텍",
+    "049630",
+    "5,870",
+    "30",
+    "-0.51%",
+    "5,920",
+    "5,920\n5,830",
+    "2,005"
+   ],
+   [
+    "비큐AI",
+    "148780",
+    "3,290",
+    "25",
+    "-0.75%",
+    "3,315",
+    "3,315\n3,290",
+    "1,861"
+   ],
+   [
+    "대교우B",
+    "019685",
+    "1,000",
+    "3",
+    "0.3%",
+    "997",
+    "1,001\n995",
+    "1,715"
+   ],
+   [
+    "현우산업",
+    "092300",
+    "2,975",
+    "0",
+    "0.00",
+    "2,975",
+    "2,980\n2,970",
+    "1,533"
+   ],
+   [
+    "해성에어로보틱스",
+    "059270",
+    "4,475",
+    "40",
+    "0.9%",
+    "4,430",
+    "4,475\n4,400",
+    "1,445"
+   ],
+   [
+    "위메이드",
+    "112040",
+    "14,870",
+    "220",
+    "-1.46%",
+    "15,020",
+    "15,120\n14,800",
+    "1,411"
+   ],
+   [
+    "모트렉스",
+    "118990",
+    "5,600",
+    "50",
+    "0.9%",
+    "5,550",
+    "5,630\n5,520",
+    "1,387"
+   ],
+   [
+    "스톤브릿지벤처스",
+    "330730",
+    "4,445",
+    "45",
+    "1.02%",
+    "4,440",
+    "4,445\n4,380",
+    "1,294"
+   ],
+   [
+    "나라스페이스테크",
+    "478340",
+    "9,090",
+    "90",
+    "1%",
+    "9,090",
+    "9,090\n8,940",
+    "1,230"
+   ],
+   [
+    "휴온스글로벌",
+    "084110",
+    "20,700",
+    "200",
+    "0.98%",
+    "20,500",
+    "21,050\n20,500",
+    "1,199"
+   ],
+   [
+    "더블유에스아이",
+    "299170",
+    "1,157",
+    "0",
+    "0.00",
+    "1,157",
+    "1,157\n1,157",
+    "1,147"
+   ],
+   [
+    "KODEX인도Nifty",
+    "453810",
+    "12,305",
+    "150",
+    "-1.2%",
+    "12,460",
+    "12,470\n12,305",
+    "1,070"
+   ],
+   [
+    "슈피겐코리아",
+    "192440",
+    "34,750",
+    "200",
+    "0.58%",
+    "34,600",
+    "34,900\n34,550",
+    "1,057"
+   ],
+   [
+    "한성기업",
+    "003680",
+    "3,750",
+    "0",
+    "0.00",
+    "3,750",
+    "3,760\n3,710",
+    "995"
+   ],
+   [
+    "유진투자증권",
+    "001200",
+    "3,750",
+    "30",
+    "-0.79%",
+    "3,790",
+    "3,790\n3,750",
+    "994"
+   ],
+   [
+    "프롬바이오",
+    "377220",
+    "1,702",
+    "39",
+    "2.35%",
+    "1,663",
+    "1,704\n1,663",
+    "886"
+   ],
+   [
+    "삼성카드",
+    "029780",
+    "43,650",
+    "50",
+    "0.11%",
+    "43,800",
+    "43,800\n43,250",
+    "866"
+   ],
+   [
+    "풍원정밀",
+    "371950",
+    "3,330",
+    "35",
+    "1.06%",
+    "3,350",
+    "3,395\n3,315",
+    "780"
+   ],
+   [
+    "KBG",
+    "318000",
+    "2,550",
+    "70",
+    "2.82%",
+    "2,500",
+    "2,555\n2,480",
+    "643"
+   ],
+   [
+    "국영지앤엠",
+    "006050",
+    "2,685",
+    "0",
+    "0.00",
+    "2,680",
+    "2,685\n2,680",
+    "459"
+   ],
+   [
+    "NH투자증권우",
+    "005945",
+    "20,950",
+    "50",
+    "0.24%",
+    "21,000",
+    "21,050\n20,950",
+    "404"
+   ],
+   [
+    "딥노이드",
+    "315640",
+    "1,599",
+    "21",
+    "-1.3%",
+    "1,587",
+    "1,599\n1,587",
+    "397"
+   ],
+   [
+    "아이크래프트",
+    "052460",
+    "7,750",
+    "80",
+    "-1.02%",
+    "7,830",
+    "7,850\n7,750",
+    "382"
+   ],
+   [
+    "하나투어",
+    "039130",
+    "32,200",
+    "250",
+    "0.78%",
+    "32,000",
+    "32,200\n31,800",
+    "264"
+   ],
+   [
+    "TIGER국고채30년",
+    "451530",
+    "40,910",
+    "100",
+    "0.25%",
+    "40,970",
+    "40,970\n40,910",
+    "262"
+   ],
+   [
+    "링크솔루션",
+    "474650",
+    "16,740",
+    "270",
+    "1.64%",
+    "16,540",
+    "16,800\n16,360",
+    "261"
+   ],
+   [
+    "상신전자",
+    "263810",
+    "2,765",
+    "0",
+    "0.00",
+    "2,765",
+    "2,770\n2,760",
+    "244"
+   ],
+   [
+    "아바코",
+    "083930",
+    "10,400",
+    "30",
+    "0.29%",
+    "10,370",
+    "10,430\n10,370",
+    "237"
+   ],
+   [
+    "RISEKIS국고채30",
+    "385560",
+    "58,465",
+    "170",
+    "0.29%",
+    "58,395",
+    "58,465\n58,395",
+    "223"
+   ],
+   [
+    "삼성출판사",
+    "068290",
+    "6,100",
+    "0",
+    "0.00",
+    "6,180",
+    "6,180\n6,100",
+    "176"
+   ],
+   [
+    "상상인증권",
+    "001290",
+    "4,115",
+    "0",
+    "0.00",
+    "4,115",
+    "4,115\n4,095",
+    "160"
+   ],
+   [
+    "삼일",
+    "032280",
+    "1,367",
+    "10",
+    "0.74%",
+    "1,366",
+    "1,367\n1,366",
+    "119"
+   ],
+   [
+    "선진뷰티사이언스",
+    "086710",
+    "6,200",
+    "50",
+    "0.81%",
+    "6,170",
+    "6,290\n6,170",
+    "115"
+   ],
+   [
+    "TIGER인도니프티5",
+    "453870",
+    "12,020",
+    "150",
+    "-1.23%",
+    "12,170",
+    "12,170\n12,020",
+    "110"
+   ],
+   [
+    "넥스트아이",
+    "137940",
+    "1,940",
+    "4",
+    "0.21%",
+    "2,015",
+    "2,015\n1,940",
+    "102"
+   ],
+   [
+    "러셀",
+    "217500",
+    "1,240",
+    "25",
+    "2.06%",
+    "1,252",
+    "1,252\n1,210",
+    "101"
+   ],
+   [
+    "정상제이엘에스",
+    "040420",
+    "5,820",
+    "0",
+    "0.00",
+    "5,800",
+    "5,850\n5,800",
+    "100"
+   ],
+   [
+    "삼성SDI우",
+    "006405",
+    "196,500",
+    "2,100",
+    "-1.06%",
+    "196,500",
+    "196,700\n195,200",
+    "59"
+   ],
+   [
+    "인산가",
+    "277410",
+    "5,960",
+    "80",
+    "-1.32%",
+    "5,960",
+    "5,960\n5,960",
+    "41"
+   ],
+   [
+    "율촌",
+    "146060",
+    "1,004",
+    "0",
+    "0.00",
+    "1,004",
+    "1,004\n1,004",
+    "29"
+   ],
+   [
+    "아이디스",
+    "143160",
+    "13,890",
+    "0",
+    "0.00",
+    "13,610",
+    "13,890\n13,610",
+    "29"
+   ],
+   [
+    "아이큐어",
+    "175250",
+    "1,414",
+    "0",
+    "0.00",
+    "1,470",
+    "1,470\n1,414",
+    "28"
+   ],
+   [
+    "KODEX종합채권(AA",
+    "273130",
+    "113,885",
+    "100",
+    "0.09%",
+    "113,890",
+    "113,905\n113,880",
+    "21"
+   ],
+   [
+    "팸텍",
+    "271830",
+    "925",
+    "0",
+    "0.00",
+    "950",
+    "950\n925",
+    "16"
+   ],
+   [
+    "KIWOOM국고채30년",
+    "471460",
+    "50,545",
+    "105",
+    "0.21%",
+    "50,545",
+    "50,545\n50,545",
+    "16"
+   ],
+   [
+    "웰크론",
+    "065950",
+    "1,040",
+    "4",
+    "0.39%",
+    "1,040",
+    "1,040\n1,040",
+    "11"
+   ],
+   [
+    "동아엘텍",
+    "088130",
+    "5,420",
+    "20",
+    "0.37%",
+    "5,420",
+    "5,420\n5,420",
+    "11"
+   ],
+   [
+    "HDC랩스",
+    "039570",
+    "7,100",
+    "20",
+    "0.28%",
+    "7,100",
+    "7,100\n7,100",
+    "10"
+   ],
+   [
+    "삼립",
+    "005610",
+    "41,300",
+    "600",
+    "1.47%",
+    "41,300",
+    "41,300\n41,300",
+    "10"
+   ],
+   [
+    "제이스로보틱스",
+    "090470",
+    "3,940",
+    "110",
+    "2.87%",
+    "3,950",
+    "3,950\n3,940",
+    "7"
+   ],
+   [
+    "RISE종합채권(A-",
+    "385540",
+    "106,860",
+    "115",
+    "0.11%",
+    "106,860",
+    "106,860\n106,860",
+    "7"
+   ],
+   [
+    "신화콘텍",
+    "187270",
+    "3,185",
+    "85",
+    "2.74%",
+    "3,185",
+    "3,185\n3,185",
+    "1"
+   ],
+   [
+    "에코아이",
+    "448280",
+    "8,510",
+    "60",
+    "0.71%",
+    "8,510",
+    "8,510\n8,510",
+    "1"
+   ],
+   [
+    "삼아제약",
+    "009300",
+    "13,230",
+    "160",
+    "1.22%",
+    "13,230",
+    "13,230\n13,230",
+    "1"
+   ],
+   [
+    "KIWOOM인도Nift",
+    "200250",
+    "22,735",
+    "85",
+    "-0.37%",
+    "22,735",
+    "22,735\n22,735",
+    "1"
+   ],
+   [
+    "바이오플러스",
+    "099430",
+    "3,420",
+    "0",
+    "0.00",
+    "3,420",
+    "3,420\n3,420",
+    "1"
+   ],
+   [
+    "나래나노텍",
+    "137080",
+    "6,890",
+    "40",
+    "0.58%",
+    "6,890",
+    "6,890\n6,890",
+    "1"
+   ]
+  ],
+  "해외고수기법/사께다삼천": [
+   [
+    "드림텍",
+    "192650",
+    "5,510",
+    "40",
+    "0.73%",
+    "5,450",
+    "5,520\n5,400",
+    "12,952"
+   ],
+   [
+    "바이오에프디엔씨",
+    "251120",
+    "8,210",
+    "20",
+    "-0.24%",
+    "8,210",
+    "8,210\n8,210",
+    "42"
+   ]
+  ],
+  "매수유망패턴/급등패턴/세력개입 급등 초기 종목 포착(중기:1주일 이상)": [],
+  "매수유망패턴/급등패턴/횡보 바닥 탈출 종목 포착(중기:1주일 이상)": [],
+  "매수유망패턴/상승초기형/이중바닥후 상승시도 종목 포착(중기:1주일 이상)": [],
+  "매수유망패턴/상승초기형/조정후 2차 급등 가능 종목 포착(중기:1주일 이상)": [],
+  "매수유망패턴/바닥탈출 후 상승패턴/상승추세선상의 일시조정 종목 포착(단기, 중기 : 1주": [],
+  "매수유망패턴/바닥탈출 후 상승패턴/V자 패턴 후 재상승 종목 포착(단기 : 1주일 이내)": []
+ },
+ "analysis": {
+  "basis": "매수 hh:mm:00 가격(직전 1분봉 종가) → 10:10:00 가격, 수수료·세금 미반영",
+  "n_candidates": 144,
+  "n_with_bars": 144,
+  "avg_ret_all": 0.7173,
+  "win_rate_all": 52.08,
+  "avg_ret_top10": 0.4012,
+  "win_rate_top10": 40.0,
+  "top10": [
+   {
+    "code": "304840",
+    "name": "타임X AI",
+    "score": 75.77,
+    "ret0903": 11.358
+   },
+   {
+    "code": "340810",
+    "name": "시선AI",
+    "score": 74.87,
+    "ret0903": -4.4444
+   },
+   {
+    "code": "051630",
+    "name": "진양화학",
+    "score": 68.34,
+    "ret0903": -2.7778
+   },
+   {
+    "code": "036200",
+    "name": "유니셈",
+    "score": 70.93,
+    "ret0903": -2.0247
+   },
+   {
+    "code": "005440",
+    "name": "현대지에프홀딩스",
+    "score": 62.47,
+    "ret0903": 0.0775
+   },
+   {
+    "code": "000210",
+    "name": "DL",
+    "score": 61.31,
+    "ret0903": 0.0
+   },
+   {
+    "code": "190510",
+    "name": "나무가",
+    "score": 67.76,
+    "ret0903": 2.0343
+   },
+   {
+    "code": "030000",
+    "name": "제일기획",
+    "score": 64.41,
+    "ret0903": -0.5076
+   },
+   {
+    "code": "005940",
+    "name": "NH투자증권",
+    "score": 59.33,
+    "ret0903": -0.8032
+   },
+   {
+    "code": "004800",
+    "name": "효성",
+    "score": 67.1,
+    "ret0903": 1.0996
+   }
+  ],
+  "entry_timing": [
+   {
+    "date": "20261209",
+    "group": "포착 전체",
+    "entry": "09:03",
+    "n": 144,
+    "avg_ret": 0.7173,
+    "median_ret": 0.1747,
+    "win_rate": 52.08
+   },
+   {
+    "date": "20261209",
+    "group": "포착 전체",
+    "entry": "09:05",
+    "n": 144,
+    "avg_ret": 0.8223,
+    "median_ret": 0.363,
+    "win_rate": 56.94
+   },
+   {
+    "date": "20261209",
+    "group": "포착 전체",
+    "entry": "09:08",
+    "n": 144,
+    "avg_ret": 0.82,
+    "median_ret": 0.2359,
+    "win_rate": 56.25
+   },
+   {
+    "date": "20261209",
+    "group": "포착 전체",
+    "entry": "09:10",
+    "n": 144,
+    "avg_ret": 1.0221,
+    "median_ret": 0.2636,
+    "win_rate": 54.17
+   },
+   {
+    "date": "20261209",
+    "group": "포착 전체",
+    "entry": "09:08 확인진입",
+    "n": 44,
+    "avg_ret": 1.398,
+    "median_ret": 0.2767,
+    "win_rate": 59.09
+   },
+   {
+    "date": "20261209",
+    "group": "점수 상위10",
+    "entry": "09:03",
+    "n": 10,
+    "avg_ret": 0.4012,
+    "median_ret": -0.2538,
+    "win_rate": 40.0
+   },
+   {
+    "date": "20261209",
+    "group": "점수 상위10",
+    "entry": "09:05",
+    "n": 10,
+    "avg_ret": 0.2123,
+    "median_ret": -0.6213,
+    "win_rate": 40.0
+   },
+   {
+    "date": "20261209",
+    "group": "점수 상위10",
+    "entry": "09:08",
+    "n": 10,
+    "avg_ret": 1.0387,
+    "median_ret": -0.1458,
+    "win_rate": 50.0
+   },
+   {
+    "date": "20261209",
+    "group": "점수 상위10",
+    "entry": "09:10",
+    "n": 10,
+    "avg_ret": 1.3205,
+    "median_ret": 0.1362,
+    "win_rate": 50.0
+   },
+   {
+    "date": "20261209",
+    "group": "점수 상위10",
+    "entry": "09:08 확인진입",
+    "n": 3,
+    "avg_ret": -2.0676,
+    "median_ret": -1.9194,
+    "win_rate": 0.0
+   },
+   {
+    "date": "20261209",
+    "group": "섹터",
+    "entry": "09:03",
+    "n": 9,
+    "avg_ret": 1.5411,
+    "median_ret": 1.626,
+    "win_rate": 66.67
+   },
+   {
+    "date": "20261209",
+    "group": "섹터",
+    "entry": "09:05",
+    "n": 9,
+    "avg_ret": 1.645,
+    "median_ret": 2.3913,
+    "win_rate": 88.89
+   },
+   {
+    "date": "20261209",
+    "group": "섹터",
+    "entry": "09:08",
+    "n": 9,
+    "avg_ret": 1.5045,
+    "median_ret": 2.3192,
+    "win_rate": 77.78
+   },
+   {
+    "date": "20261209",
+    "group": "섹터",
+    "entry": "09:10",
+    "n": 9,
+    "avg_ret": 1.4585,
+    "median_ret": 1.6611,
+    "win_rate": 77.78
+   },
+   {
+    "date": "20261209",
+    "group": "섹터",
+    "entry": "09:08 확인진입",
+    "n": 4,
+    "avg_ret": 0.6757,
+    "median_ret": 0.9969,
+    "win_rate": 50.0
+   }
+  ],
+  "indicator_returns": [
+   {
+    "date": "20261209",
+    "indicator": "전체",
+    "bucket": "포착 전체",
+    "n": 144,
+    "avg_ret": 0.7173,
+    "median_ret": 0.1747,
+    "win_rate": 52.08,
+    "avg_max_up": 2.5858,
+    "avg_max_down": -1.7838
+   },
+   {
+    "date": "20261209",
+    "indicator": "chg",
+    "bucket": "<0",
+    "n": 41,
+    "avg_ret": 0.9048,
+    "median_ret": 0.4923,
+    "win_rate": 68.29,
+    "avg_max_up": 2.051,
+    "avg_max_down": -1.0764
+   },
+   {
+    "date": "20261209",
+    "indicator": "chg",
+    "bucket": "0~2",
+    "n": 73,
+    "avg_ret": 0.267,
+    "median_ret": 0.0,
+    "win_rate": 45.21,
+    "avg_max_up": 1.6034,
+    "avg_max_down": -1.4875
+   },
+   {
+    "date": "20261209",
+    "indicator": "chg",
+    "bucket": "2~4",
+    "n": 15,
+    "avg_ret": 1.6091,
+    "median_ret": 0.0,
+    "win_rate": 46.67,
+    "avg_max_up": 3.6599,
+    "avg_max_down": -2.7687
+   },
+   {
+    "date": "20261209",
+    "indicator": "chg",
+    "bucket": "4~7",
+    "n": 4,
+    "avg_ret": 1.1595,
+    "median_ret": -1.1378,
+    "win_rate": 50.0,
+    "avg_max_up": 6.3894,
+    "avg_max_down": -3.7315
+   },
+   {
+    "date": "20261209",
+    "indicator": "chg",
+    "bucket": "7+",
+    "n": 11,
+    "avg_ret": 1.6292,
+    "median_ret": -1.3319,
+    "win_rate": 45.45,
+    "avg_max_up": 8.2514,
+    "avg_max_down": -4.3355
+   },
+   {
+    "date": "20261209",
+    "indicator": "vs_open",
+    "bucket": "<-1",
+    "n": 32,
+    "avg_ret": 1.6734,
+    "median_ret": 0.8967,
+    "win_rate": 81.25,
+    "avg_max_up": 3.3952,
+    "avg_max_down": -1.3478
+   },
+   {
+    "date": "20261209",
+    "indicator": "vs_open",
+    "bucket": "-1~0",
+    "n": 30,
+    "avg_ret": 0.2767,
+    "median_ret": 0.0,
+    "win_rate": 46.67,
+    "avg_max_up": 1.7614,
+    "avg_max_down": -1.4293
+   },
+   {
+    "date": "20261209",
+    "indicator": "vs_open",
+    "bucket": "0~1",
+    "n": 50,
+    "avg_ret": 0.0556,
+    "median_ret": -0.0784,
+    "win_rate": 44.0,
+    "avg_max_up": 1.0138,
+    "avg_max_down": -1.2764
+   },
+   {
+    "date": "20261209",
+    "indicator": "vs_open",
+    "bucket": "1~3",
+    "n": 20,
+    "avg_ret": -0.0599,
+    "median_ret": 0.0,
+    "win_rate": 45.0,
+    "avg_max_up": 2.4363,
+    "avg_max_down": -2.5078
+   },
+   {
+    "date": "20261209",
+    "indicator": "vs_open",
+    "bucket": "3+",
+    "n": 12,
+    "avg_ret": 3.3213,
+    "median_ret": -1.9647,
+    "win_rate": 33.33,
+    "avg_max_up": 9.2881,
+    "avg_max_down": -4.7401
+   },
+   {
+    "date": "20261209",
+    "indicator": "range_pos",
+    "bucket": "0~0.25",
+    "n": 42,
+    "avg_ret": 0.7881,
+    "median_ret": 0.6799,
+    "win_rate": 69.05,
+    "avg_max_up": 2.1668,
+    "avg_max_down": -1.223
+   },
+   {
+    "date": "20261209",
+    "indicator": "range_pos",
+    "bucket": "0.25~0.5",
+    "n": 26,
+    "avg_ret": 1.3825,
+    "median_ret": 0.3678,
+    "win_rate": 65.38,
+    "avg_max_up": 3.2664,
+    "avg_max_down": -1.2247
+   },
+   {
+    "date": "20261209",
+    "indicator": "range_pos",
+    "bucket": "0.5~0.75",
+    "n": 28,
+    "avg_ret": -0.1519,
+    "median_ret": -0.3637,
+    "win_rate": 35.71,
+    "avg_max_up": 1.5395,
+    "avg_max_down": -1.8974
+   },
+   {
+    "date": "20261209",
+    "indicator": "range_pos",
+    "bucket": "0.75~1",
+    "n": 48,
+    "avg_ret": 0.802,
+    "median_ret": -0.4785,
+    "win_rate": 39.58,
+    "avg_max_up": 3.1942,
+    "avg_max_down": -2.5111
+   },
+   {
+    "date": "20261209",
+    "indicator": "rel_vol",
+    "bucket": "<1",
+    "n": 55,
+    "avg_ret": -0.31,
+    "median_ret": -0.0659,
+    "win_rate": 43.64,
+    "avg_max_up": 0.7974,
+    "avg_max_down": -1.5931
+   },
+   {
+    "date": "20261209",
+    "indicator": "rel_vol",
+    "bucket": "1~3",
+    "n": 37,
+    "avg_ret": 1.5753,
+    "median_ret": 0.4071,
+    "win_rate": 54.05,
+    "avg_max_up": 2.9695,
+    "avg_max_down": -1.42
+   },
+   {
+    "date": "20261209",
+    "indicator": "rel_vol",
+    "bucket": "3~10",
+    "n": 28,
+    "avg_ret": 1.1729,
+    "median_ret": 0.7823,
+    "win_rate": 67.86,
+    "avg_max_up": 3.4768,
+    "avg_max_down": -1.7797
+   },
+   {
+    "date": "20261209",
+    "indicator": "rel_vol",
+    "bucket": "10+",
+    "n": 24,
+    "avg_ret": 1.217,
+    "median_ret": -0.0526,
+    "win_rate": 50.0,
+    "avg_max_up": 5.0533,
+    "avg_max_down": -2.7865
+   },
+   {
+    "date": "20261209",
+    "indicator": "value",
+    "bucket": "<1억",
+    "n": 104,
+    "avg_ret": 0.394,
+    "median_ret": 0.0,
+    "win_rate": 49.04,
+    "avg_max_up": 1.6576,
+    "avg_max_down": -1.5787
+   },
+   {
+    "date": "20261209",
+    "indicator": "value",
+    "bucket": "1~5억",
+    "n": 28,
+    "avg_ret": 0.8462,
+    "median_ret": 0.1275,
+    "win_rate": 53.57,
+    "avg_max_up": 4.3571,
+    "avg_max_down": -2.3871
+   },
+   {
+    "date": "20261209",
+    "indicator": "value",
+    "bucket": "5~20억",
+    "n": 9,
+    "avg_ret": 2.9613,
+    "median_ret": 1.4127,
+    "win_rate": 77.78,
+    "avg_max_up": 6.109,
+    "avg_max_down": -1.888
+   },
+   {
+    "date": "20261209",
+    "indicator": "value",
+    "bucket": "20억+",
+    "n": 3,
+    "avg_ret": 3.9904,
+    "median_ret": 0.1931,
+    "win_rate": 66.67,
+    "avg_max_up": 7.6645,
+    "avg_max_down": -2.9488
+   },
+   {
+    "date": "20261209",
+    "indicator": "gap",
+    "bucket": "<-1",
+    "n": 13,
+    "avg_ret": -0.0582,
+    "median_ret": 0.2334,
+    "win_rate": 53.85,
+    "avg_max_up": 1.0955,
+    "avg_max_down": -1.3579
+   },
+   {
+    "date": "20261209",
+    "indicator": "gap",
+    "bucket": "-1~1",
+    "n": 86,
+    "avg_ret": 1.0469,
+    "median_ret": 0.1747,
+    "win_rate": 52.33,
+    "avg_max_up": 2.3958,
+    "avg_max_down": -1.365
+   },
+   {
+    "date": "20261209",
+    "indicator": "gap",
+    "bucket": "1~3",
+    "n": 27,
+    "avg_ret": 0.2311,
+    "median_ret": -0.1211,
+    "win_rate": 48.15,
+    "avg_max_up": 2.4473,
+    "avg_max_down": -2.5655
+   },
+   {
+    "date": "20261209",
+    "indicator": "gap",
+    "bucket": "3~6",
+    "n": 12,
+    "avg_ret": 0.4146,
+    "median_ret": -0.0212,
+    "win_rate": 50.0,
+    "avg_max_up": 4.5217,
+    "avg_max_down": -2.8973
+   },
+   {
+    "date": "20261209",
+    "indicator": "gap",
+    "bucket": "6+",
+    "n": 6,
+    "avg_ret": 0.4659,
+    "median_ret": 0.8609,
+    "win_rate": 66.67,
+    "avg_max_up": 5.291,
+    "avg_max_down": -2.9642
+   },
+   {
+    "date": "20261209",
+    "indicator": "n_tabs",
+    "bucket": "1",
+    "n": 136,
+    "avg_ret": 0.6102,
+    "median_ret": 0.1747,
+    "win_rate": 52.21,
+    "avg_max_up": 2.4768,
+    "avg_max_down": -1.7542
+   },
+   {
+    "date": "20261209",
+    "indicator": "n_tabs",
+    "bucket": "2",
+    "n": 8,
+    "avg_ret": 2.5373,
+    "median_ret": -0.1601,
+    "win_rate": 50.0,
+    "avg_max_up": 4.44,
+    "avg_max_down": -2.2864
+   },
+   {
+    "date": "20261209",
+    "indicator": "theme",
+    "bucket": "0",
+    "n": 141,
+    "avg_ret": 0.677,
+    "median_ret": 0.1718,
+    "win_rate": 51.77,
+    "avg_max_up": 2.494,
+    "avg_max_down": -1.7316
+   },
+   {
+    "date": "20261209",
+    "indicator": "theme",
+    "bucket": "1",
+    "n": 3,
+    "avg_ret": 2.6085,
+    "median_ret": 0.9119,
+    "win_rate": 66.67,
+    "avg_max_up": 6.9043,
+    "avg_max_down": -4.2366
+   },
+   {
+    "date": "20261209",
+    "indicator": "kind",
+    "bucket": "주식",
+    "n": 132,
+    "avg_ret": 0.8196,
+    "median_ret": 0.2319,
+    "win_rate": 55.3,
+    "avg_max_up": 2.7999,
+    "avg_max_down": -1.8687
+   },
+   {
+    "date": "20261209",
+    "indicator": "kind",
+    "bucket": "ETF",
+    "n": 12,
+    "avg_ret": -0.4085,
+    "median_ret": -0.269,
+    "win_rate": 16.67,
+    "avg_max_up": 0.2313,
+    "avg_max_down": -0.8499
+   },
+   {
+    "date": "20261209",
+    "indicator": "score",
+    "bucket": "상위10",
+    "n": 10,
+    "avg_ret": 2.3855,
+    "median_ret": 0.1633,
+    "win_rate": 50.0,
+    "avg_max_up": 5.5375,
+    "avg_max_down": -3.0398
+   },
+   {
+    "date": "20261209",
+    "indicator": "score",
+    "bucket": "11~30위",
+    "n": 20,
+    "avg_ret": 1.3866,
+    "median_ret": 0.0387,
+    "win_rate": 50.0,
+    "avg_max_up": 5.4885,
+    "avg_max_down": -2.5082
+   },
+   {
+    "date": "20261209",
+    "indicator": "score",
+    "bucket": "31위 이하",
+    "n": 10,
+    "avg_ret": 1.0727,
+    "median_ret": 0.8835,
+    "win_rate": 90.0,
+    "avg_max_up": 3.4828,
+    "avg_max_down": -1.2116
+   }
+  ],
+  "generated_at": "2026-12-09 10:11:12"
+ }
+}
