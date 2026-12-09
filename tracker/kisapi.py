@@ -88,9 +88,9 @@ class KIS:
             time.sleep(1)   # EGW00201(초당 제한) 등 → 쉬고 재시도
         raise RuntimeError(f"{tr_id} {params.get('FID_INPUT_ISCD')}: {j.get('msg_cd', '')} {j.get('msg1', 'KIS 오류')}")
 
-    def quote(self, code):
+    def quote(self, code, tries=3):
         o = self._get("/uapi/domestic-stock/v1/quotations/inquire-price", "FHKST01010100",
-                      {"FID_COND_MRKT_DIV_CODE": "J", "FID_INPUT_ISCD": code})["output"]
+                      {"FID_COND_MRKT_DIV_CODE": "J", "FID_INPUT_ISCD": code}, tries)["output"]
         return {"price": _i(o.get("stck_prpr")), "chg": _f(o.get("prdy_ctrt")), "open": _i(o.get("stck_oprc")),
                 "high": _i(o.get("stck_hgpr")), "low": _i(o.get("stck_lwpr")), "vol": _i(o.get("acml_vol")),
                 "value": _i(o.get("acml_tr_pbmn")), "prev_close": _i(o.get("stck_sdpr")),
