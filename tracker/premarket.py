@@ -7,6 +7,7 @@
                      조건을 넘는 종목이 2개 미만이면 usual_leaders를 비워 섹터 3 후보에서 빠지게 한다
        전일 주도주 = 상승 종목 중 전일 거래대금 상위 2 + 전일 상승률 1위(전일 거래대금 10억원 이상)
      테마 등락률은 구성종목 단순평균으로 KIS 기준 재계산해 부호·값을 검증한다.
+     메인테마(온도계, v3.1) = 상승 테마 중 '전일 테마 거래대금(구성종목 합계) × 상승 종목 비율' 1위
   3) 코스피·코스닥 지수(종가·등락률·60거래일 종가 고점), 핀테크 피어 5종 전일 시세
   4) 매크로 무료 시험 조회(KIS 해외 기간별 시세, 코드 미검증 — 응답 있는 항목만 사용)
   5) 더즌 DART 공시(OpenDART, DART_API_KEY Secret이 있을 때만)
@@ -30,7 +31,7 @@ from scoring import kind_of                                                    #
 KST = dt.timezone(dt.timedelta(hours=9))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 THEME_URL = "https://www.wowtv.co.kr/Finance/DomesticStock/ThemaPart?menuSeq=471"
-N_UP, N_DOWN = 8, 4                 # 구성종목까지 펼칠 상승·하락 테마 수
+N_UP, N_DOWN = 12, 4                # 구성종목까지 펼칠 상승·하락 테마 수(v3.1: 메인테마 후보 확대 8→12)
 N_USUAL, MIN_PREV_VALUE_EOK = 3, 10.0
 MIN_USUAL_VALUE_EOK, MIN_USUAL_COUNT = 10.0, 2   # 평소 대장 최소 20일 평균 거래대금(억원)·최소 종목 수
 EXCLUDE = re.compile(r"레버리지|인버스|우선주|ETF|ETN|스팩|그룹주")
@@ -233,11 +234,12 @@ def enrich_theme(name, codes, kis, meta, cache, base_date, today):
         if s["code"] not in {x["code"] for x in prev}:
             prev.append(s)
     avg = round(st.mean(s["chg"] for s in valid), 2) if valid else None
+    theme_value = round(sum(s.get("value_prev_eok") or 0 for s in valid), 2)
     pick = lambda s, keys: {k: s.get(k) for k in keys}
     return {
         "n_members": len(codes), "n_valid": len(valid),
         "n_up_kis": sum(1 for s in valid if s["chg"] > 0), "n_down_kis": sum(1 for s in valid if s["chg"] < 0),
-        "chg_kis_avg": avg,
+        "chg_kis_avg": avg, "theme_value_eok": theme_value,
         "usual_leaders": [pick(s, ("code", "name", "avg_value20_eok", "mktcap_eok", "chg")) for s in usual],
         "usual_note": usual_note,
         "prev_leaders": [dict(pick(s, ("code", "name", "chg", "value_prev_eok")),
@@ -245,6 +247,26 @@ def enrich_theme(name, codes, kis, meta, cache, base_date, today):
         "members": sorted([pick(s, ("code", "name", "kind", "prev_close", "chg", "value_prev_eok", "avg_value20_eok", "note"))
                            for s in stocks], key=lambda s: -(s.get("value_prev_eok") or 0)),
     }
+
+
+def main_theme(selected, notes):
+    """메인테마 온도계(v3.1): 상승 테마 중 score = 전일 테마 거래대금(억원) × 상승 종목 비율(KIS) 1위.
+    부호 불일치 테마·유효 종목 0개 테마는 제외. 동점이면 한국경제TV 등락률이 큰 쪽."""
+    bad = {n.split(":")[1].split(" 한국경제TV")[0].strip() for n in notes if n.startswith("부호 불일치")}
+    rows = []
+    for t in selected:
+        if t["direction"] != "up" or t["name"] in bad or not t.get("n_valid"):
+            continue
+        ratio = t["n_up_kis"] / t["n_valid"]
+        rows.append({"name": t["name"], "chg": t["chg"], "chg_kis_avg": t["chg_kis_avg"],
+                     "n_members": t["n_members"], "n_up": t["n_up_kis"], "n_valid": t["n_valid"],
+                     "theme_value_eok": t["theme_value_eok"], "up_ratio": round(ratio, 4),
+                     "score": round(t["theme_value_eok"] * ratio, 2),
+                     "top_stocks": [{k: m.get(k) for k in ("code", "name", "chg", "value_prev_eok")}
+                                    for m in t["members"][:3]]})   # members는 전일 거래대금 내림차순
+    rows.sort(key=lambda r: (-r["score"], -(r["chg"] or 0)))
+    return {"basis": "한국경제TV 상승 테마(등락률 상위 %d, 제외 규칙 적용) 중 전일 테마 거래대금(구성종목 합계, KIS) × 상승 종목 비율 1위" % N_UP,
+            "pick": rows[0] if rows else None, "ranking": rows[:5]}
 
 
 # ---------------- 3) 지수·피어 ----------------
@@ -346,7 +368,7 @@ def main():
                              direction="up" if t["sign"] > 0 else "down", **info))
     out["themes"] = {"source": THEME_URL, "count": len(themes),
                      "list": [{k: t[k] for k in ("name", "chg", "up", "down", "sign_basis")} for t in themes],
-                     "selected": selected, "raw_members": raw}
+                     "selected": selected, "main_theme": main_theme(selected, LOG["notes"]), "raw_members": raw}
     out["macro_probe"] = macro_probe(kis, today)
     out["dart_dozen"] = dart_recent(today)
     out.update(LOG)
