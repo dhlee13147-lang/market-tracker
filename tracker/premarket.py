@@ -18,9 +18,11 @@ import datetime as dt
 import json
 import os
 import re
+import io
 import statistics as st
 import sys
 import time
+import zipfile
 
 import requests
 
@@ -39,10 +41,18 @@ PEERS = [("462860", "더즌"), ("234340", "헥토파이낸셜"), ("294570", "쿠
 DOZEN_CORP_CODE = "01563667"
 # 매크로 시험 조회 후보(KIS 해외 기간별 시세). 코드는 문서·예제 기준 추정 → 첫 실행 로그(macro_probe)로 확정 후 정리
 # 2026-11-30 시험 실행에서 응답이 확인된 코드만 유지(달러인덱스·금은 응답 없음 → 장전 리포트가 웹 고정 출처로 채움)
+# v3.2(2026-12-14): 금·WTI 추가. 근거 = KIS 해외지수 마스터(frgn_code.mst) C(상품선물) 분류 심볼
+#   NYGOLD(금), WTIF(CRUDE OIL, LIGHT SWEET NYMEX / WTI 근월) — 공개 프로젝트 2곳이 N 시장코드로 사용.
+#   같은 항목을 여러 번 적으면 앞 후보가 응답한 경우 뒤 후보는 건너뛴다(N 실패 시 S 금선물 재시도).
+#   달러인덱스는 해외지수 마스터에 없어(외부 조사 2026-11-07) 아래 FUTURE_PROBES(ICE 달러인덱스 선물 DX)로 받는다.
 MACRO_PROBES = [
     ("미 10년물(%)", "I", "Y0202"),
     ("VIX", "N", "VIX"),
-    ("원/달러", "X", "FX@KRW"),   # 서울 현물환율(참고용, NDF 아님)
+    ("원/달러", "X", "FX@KRW"),   # 서울외국환중개 고시 매매기준율 계열(참고용, NDF·15:30 종가 아님)
+    ("금", "N", "NYGOLD"),
+    ("금", "S", "NYGOLD"),
+    ("WTI", "N", "WTIF"),
+    ("WTI", "S", "WTIF"),
 ]
 LOG = {"errors": [], "notes": []}
 now = lambda: dt.datetime.now(KST)
@@ -313,7 +323,113 @@ def macro_probe(kis, today):
                 out.setdefault(label, {"tried": []})["tried"] = out.get(label, {}).get("tried", []) + [f"{mkt}/{sym}: 응답 {len(d)}건"]
         except Exception as e:
             out.setdefault(label, {"tried": []})["tried"] = out.get(label, {}).get("tried", []) + [f"{mkt}/{sym}: {str(e)[:80]}"]
+    for label, prod, rng in FUTURE_PROBES:
+        if label in out and out[label].get("close") is not None:
+            continue
+        r = future_probe(kis, label, prod, rng)
+        if r.get("close") is not None:
+            out[label] = r
+        else:
+            out.setdefault(label, {"tried": []})["tried"] = out.get(label, {}).get("tried", []) + r.get("tried", [])
     return out
+
+
+# ---------------- 4-1) 해외선물 시세(무료 거래소만) ----------------
+# KIS 문서: "CME, SGX 거래소 API시세는 유료시세" → 그 외 거래소(ICE 등)만 쓴다. 유료 거래소 종목은 조회하지 않는다.
+# 달러인덱스 = ICE US 달러인덱스 선물(DX) 최다월물 정산가. ICE 현물 DXY와는 기준이 다르다(선물-현물 차이).
+FFCODE_URL = "https://new.real.download.dws.co.kr/common/master/ffcode.mst.zip"
+PAID_EXCH = ("CME", "SGX", "CBOT", "NYMEX", "COMEX")
+FUTURE_PROBES = [
+    ("달러인덱스", "DX", (70.0, 150.0)),
+]
+_FF_CACHE = {}
+
+
+def ffcode_rows():
+    """해외선물 종목마스터(ffcode.mst) — 공식 overseas_future_code.py와 같은 자르기 규칙(행 끝 줄바꿈 포함 기준)"""
+    if "rows" in _FF_CACHE:
+        return _FF_CACHE["rows"]
+    r = requests.get(FFCODE_URL, timeout=60)
+    r.raise_for_status()
+    zf = zipfile.ZipFile(io.BytesIO(r.content))
+    text = zf.read([n for n in zf.namelist() if n.lower().endswith(".mst")][0]).decode("cp949", errors="replace")
+    rows = []
+    for line in text.splitlines():
+        row = line.rstrip("\r\n") + "\n"
+        if len(row) < 120:
+            continue
+        rows.append({"srs": row[:32].strip(), "name": row[82:107].strip(), "exch": row[-92:-82].strip(),
+                     "prod": row[-82:-72].strip(), "calc": row[-64:-59].strip(),
+                     "most_active": row[-7:-6].strip() == "1", "nearest": row[-6:-5].strip() == "1",
+                     "spread": row[-5:-4].strip()})
+    _FF_CACHE["rows"] = rows
+    return rows
+
+
+def _scale(raw, calc, rng):
+    """원값이 범위 안이면 그대로, 아니면 마스터 계산 소수점(예: -1 → ×0.1)을 적용"""
+    if raw is None:
+        return None
+    lo, hi = rng
+    if lo <= raw <= hi:
+        return raw
+    try:
+        v = raw * (10 ** int(calc))
+        return v if lo <= v <= hi else None
+    except Exception:
+        return None
+
+
+def _prev_settle(label, contract, sttl_date):
+    """이전 장전 데이터 파일에서 같은 계약의 직전 정산가(정산일이 더 이른 것)를 찾는다"""
+    d = os.path.join(ROOT, "data", "premarket")
+    try:
+        files = sorted(f for f in os.listdir(d) if re.fullmatch(r"\d{8}\.json", f))[::-1]
+    except Exception:
+        return None
+    for f in files[:10]:
+        try:
+            with open(os.path.join(d, f), encoding="utf-8") as fh:
+                m = (json.load(fh).get("macro_probe") or {}).get(label) or {}
+        except Exception:
+            continue
+        if m.get("contract") == contract and m.get("date") and m["date"] < sttl_date and m.get("close"):
+            return m["date"], m["close"]
+    return None
+
+
+def future_probe(kis, label, prod, rng):
+    """해외선물 상품기본정보(HHDFC55200000)의 정산가·정산일. 변화율은 이전 파일의 같은 계약 정산가 대비."""
+    tried = []
+    try:
+        cands = [x for x in ffcode_rows() if x["prod"] == prod and x["spread"] != "Y"]
+    except Exception as e:
+        return {"tried": [f"ffcode.mst 실패: {str(e)[:80]}"]}
+    cands = [x for x in cands if not any(p in x["exch"].upper() for p in PAID_EXCH)]
+    cands.sort(key=lambda x: (not x["most_active"], not x["nearest"]))
+    if not cands:
+        return {"tried": [f"{prod}: 무료 거래소 종목 없음(마스터)"]}
+    for c in cands[:3]:
+        try:
+            j = kis._get("/uapi/overseas-futureoption/v1/quotations/search-contract-detail", "HHDFC55200000",
+                         {"QRY_CNT": "1", "SRS_CD_01": c["srs"]}, tries=2)
+            o = (j.get("output2") or [{}])[0]
+            sttl = _scale(_f(o.get("sttl_price")), c["calc"], rng)
+            sdate = (o.get("sttl_date") or "").strip()
+            if sttl is None or not sdate:
+                tried.append(f"{c['srs']}({c['exch']}): 정산가 없음/범위 밖 raw={(o.get('sttl_price') or '').strip()}")
+                continue
+            prev = _prev_settle(label, c["srs"], sdate)
+            return {"source": f"KIS 해외선물 상품기본정보 {c['srs']} {c['exch']} 정산가 ({c['name'] or prod} 선물, 현물지수 아님)",
+                    "date": sdate, "close": round(sttl, 4),
+                    "prev_date": prev[0] if prev else None, "prev_close": prev[1] if prev else None,
+                    "chg_pct": _pct(sttl, prev[1]) if prev else None,
+                    "contract": c["srs"], "exch": c["exch"], "basis": "정산가",
+                    "note": None if prev else "전일 정산가 없음(이전 파일에 같은 계약 기록 없음) → 변화율 공란",
+                    "raw": {k: (o.get(k) or "").strip() for k in ("sttl_price", "sttl_date", "exch_cd", "expr_date", "sub_exch_nm")}}
+        except Exception as e:
+            tried.append(f"{c['srs']}({c['exch']}): {str(e)[:80]}")
+    return {"tried": tried}
 
 
 # ---------------- 5) DART ----------------
