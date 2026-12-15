@@ -425,7 +425,7 @@ def main():
             if old is None:
                 fast["hit"].add(t["code"])   # 이미 매수로 기록한 종목은 3초 감시에서 제외
                 e, qty = t["entry"], t["qty"]
-                buy = f"20만원 한도 {qty}주({qty * e:,}원)"
+                buy = f"20만원 한도 {qty}주({qty * e:,}원)" if qty * e <= strategy.BUDGET else f"1주 {e:,}원(20만원 초과, 1주만 매수)"
                 send(f"📝 [모의 매수 {len(live['trades'])}/{strategy.MAX_POS}] {t['name']}\n"
                      f"전일 종가 -2% 이하 매수 · 점수 {t['score']:.0f} · {t['tabs']}\n"
                      f"매수가 {e:,}원 ({t['entry_t'][:2]}:{t['entry_t'][2:]}) → {buy}\n"
