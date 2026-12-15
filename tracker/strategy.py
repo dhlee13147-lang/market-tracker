@@ -27,9 +27,9 @@ DIP, TP, SL, MAX_CHG = 2.0, 3.0, 2.0, 8.0
 BUY_FROM, BUY_UNTIL, EXIT = "0905", "0950", "1010"
 MAIN, ALT = "-2% 매수(주 전략)", "신호 즉시 매수(비교)"   # 두 방식을 나란히 기록해 비교한다
 BASE, RANGE5 = "09:05 전부 매수(비교)", "09:05 변동폭 상위 5(비교)"
-TRADE_COLS = ["date", "strategy", "code", "name", "tabs", "score", "prev_close", "entry_t", "entry", "qty", "exit_t",
+TRADE_COLS = ["date", "strategy", "code", "name", "tabs", "score", "prev_close", "entry_t", "entry", "qty", "cost", "exit_t",
               "exit", "result", "ret", "pnl", "max_up", "max_up_t", "max_down", "hit3", "ret1010"]
-DAILY_COLS = ["date", "strategy", "n", "win", "tp", "plus", "minus", "sl", "hit3", "avg_ret", "pnl"]
+DAILY_COLS = ["date", "strategy", "n", "win", "tp", "plus", "minus", "sl", "hit3", "avg_ret", "cost", "pnl"]
 
 
 def tick(p):
@@ -68,27 +68,31 @@ def trade_from(c, bars, i, entry, strategy, cutoff, midbar=False):
     """bars[i]부터 보유. cutoff(HHMM) 이전에 끝난 봉까지만 판정한다.
     midbar=True: bars[i] 도중에 체결 → 그 봉의 고가는 체결 전일 수 있어 체결가·종가 중 높은 값으로 본다."""
     e, held = entry, [b for b in bars[i:] if b["t"] < min(cutoff, EXIT)]
+    qty = int(BUDGET // e)   # 20만원 한도 안에서 살 수 있는 주식 수. 0주면 매수하지 않는다(None)
+    if qty < 1:
+        return None
     if midbar and held:
         held[0] = dict(held[0], h=max(e, held[0]["c"]))
     t = {"strategy": strategy, "code": c["code"], "name": c["name"], "tabs": "·".join(c.get("tabs") or []),
          "score": c.get("score"), "prev_close": c["prev_close"], "entry_t": bars[i]["t"], "entry": e,
-         "qty": int(BUDGET // e), "result": "보유", "exit_t": None, "exit": None, "ret": None}
+         "qty": qty, "cost": qty * e, "result": "보유", "exit_t": None, "exit": None, "ret": None, "pnl": None}
+    sl, tp = sl_price(e), tp_price(e)
     for k, b in enumerate(held):
         if b["l"] <= e * (1 - SL / 100):
-            r = -SL if k == 0 else min((b["o"] / e - 1) * 100, -SL)
-            t.update(result="손절", exit_t=b["t"], ret=r)
+            # 손절가(호가 단위 내림)에 매도. 봉 시가가 이미 손절가보다 낮으면(갭 하락) 시가에 매도
+            px = sl if k == 0 else min(b["o"], sl)
+            t.update(result="손절", exit_t=b["t"], exit=px)
             break
         if b["h"] >= e * (1 + TP / 100):
-            t.update(result="익절", exit_t=b["t"], ret=TP)
+            t.update(result="익절", exit_t=b["t"], exit=tp)
             break
     last = held[-1]["c"] if held else e
     if t["result"] == "보유" and cutoff >= EXIT:
-        t.update(result="정리", exit_t=EXIT, ret=(last / e - 1) * 100)
-    if t["ret"] is not None:
-        t["ret"] = round(t["ret"], 4)
-        t["exit"] = (tp_price(e) if t["result"] == "익절" else sl_price(e) if t["ret"] == -SL
-                     else round(e * (1 + t["ret"] / 100)))
-        t["pnl"] = round(BUDGET * t["ret"] / 100)
+        t.update(result="정리", exit_t=EXIT, exit=last)
+    if t["exit"] is not None:
+        # 수익률·손익은 실제 매도가와 실제 주식 수로 계산한다
+        t["ret"] = round((t["exit"] / e - 1) * 100, 4)
+        t["pnl"] = int(round(qty * (t["exit"] - e)))
     hi = max(held, key=lambda b: b["h"]) if held else None
     t["max_up"] = round((hi["h"] / e - 1) * 100, 4) if hi else 0.0
     t["max_up_t"] = hi["t"] if hi else None
@@ -101,7 +105,8 @@ def trade_from(c, bars, i, entry, strategy, cutoff, midbar=False):
 
 def simulate(cands, bars_by_code, cutoff="1010"):
     """주 전략 매매 목록. cutoff = 현재 진행 중인 분(HHMM). 그 이전에 끝난 봉으로만 체결을 판정한다.
-    신호(-2% 도달) 다음 봉부터 전일 종가 -2% 이하에서만 매수한다(시가가 그 이하면 시가, 높으면 지정가). 1주 가격이 20만원을 넘는 종목도 포함한다(손익은 20만원 × 수익률)."""
+    신호(-2% 도달) 다음 봉부터 전일 종가 -2% 이하에서만 매수한다(시가가 그 이하면 시가, 높으면 지정가).
+    20만원 한도 안에서 1주 단위로 산다(수량 = 20만원 ÷ 매수가, 내림). 1주 가격이 20만원을 넘으면 매수하지 않는다."""
     out = []
     for c in cands:
         bars = [b for b in bars_by_code.get(c["code"], []) if b["t"] < EXIT and b["c"]]
@@ -115,7 +120,9 @@ def simulate(cands, bars_by_code, cutoff="1010"):
                 signal = True
                 continue
             if b["t"] < min(cutoff, BUY_UNTIL):
-                out.append(trade_from(c, bars, i, min(b["o"], limit), MAIN, cutoff, midbar=b["o"] > limit))
+                t = trade_from(c, bars, i, min(b["o"], limit), MAIN, cutoff, midbar=b["o"] > limit)
+                if t:
+                    out.append(t)
             break
     out.sort(key=lambda t: (t["entry_t"], -(t["score"] or 0)))
     return out[:MAX_POS]
@@ -133,7 +140,9 @@ def simulate_now(cands, bars_by_code):
             if b["t"] < BUY_FROM or b["l"] > line:
                 continue
             if i + 1 < len(bars) and bars[i + 1]["t"] < BUY_UNTIL:
-                out.append(trade_from(c, bars, i + 1, bars[i + 1]["o"], ALT, EXIT))
+                t = trade_from(c, bars, i + 1, bars[i + 1]["o"], ALT, EXIT)
+                if t:
+                    out.append(t)
             break
     out.sort(key=lambda t: (t["entry_t"], -(t["score"] or 0)))
     return out[:MAX_POS]
@@ -148,7 +157,10 @@ def compare(cands, bars_by_code):
         if not watchable(c, bars) or i is None:
             continue
         b5 = bars[:i]
-        base.append(trade_from(c, bars, i, b5[-1]["c"], BASE, EXIT))
+        t = trade_from(c, bars, i, b5[-1]["c"], BASE, EXIT)
+        if not t:
+            continue
+        base.append(t)
         rng[c["code"]] = max(b["h"] for b in b5) / min(b["l"] for b in b5)
     top = sorted(base, key=lambda t: -rng[t["code"]])[:MAX_POS]
     return base + [dict(t, strategy=RANGE5) for t in top]
@@ -160,7 +172,7 @@ def stats(ts):
          "plus": sum(t["result"] == "정리" and t["ret"] > 0 for t in ts),
          "minus": sum(t["result"] == "정리" and t["ret"] <= 0 for t in ts), "sl": sum(t["result"] == "손절" for t in ts),
          "hit3": sum(bool(t["hit3"]) for t in ts), "avg_ret": round(sum(t["ret"] for t in ts) / n, 4) if n else None,
-         "pnl": sum(t["pnl"] for t in ts)}
+         "pnl": sum(t["pnl"] for t in ts), "cost": sum(t.get("cost") or t["qty"] * t["entry"] for t in ts)}
     return d
 
 
@@ -231,21 +243,22 @@ def report(date, trades, days, day_data):
     alt = [t for t in trades if t["strategy"] == ALT]
     alt_today = [t for t in alt if t["date"] == date]
     st, cum, ast, acum = stats(today), stats(main), stats(alt_today), stats(alt)
-    head = (f"오늘 {st['n']}종목 매수, 익절 {st['tp']} · 10:10 정리 {st['plus'] + st['minus']} · 손절 {st['sl']} → "
+    head = (f"오늘 {st['n']}종목 {st['cost']:,.0f}원 매수, 익절 {st['tp']} · 10:10 정리 {st['plus'] + st['minus']} · 손절 {st['sl']} → "
             f"손익 <b>{_w(st['pnl'])}원</b>") if today else "오늘은 -2% 이하로 매수한 종목이 없어 <b>관망</b>했습니다"
-    L = ["### 09 모의매매 결과 (전일 종가 -2% 매수, 종목당 20만원)", "", '<callout icon="📌">',
+    L = ["### 09 모의매매 결과 (전일 종가 -2% 매수, 종목당 20만원 한도)", "", '<callout icon="📌">',
          f"{head}<br />누적 {len(days)}거래일 {cum['n']}건, 승률 <b>{_pct(cum['win'], cum['n']) or '-'}%</b>, "
          f"건당 평균 {_s(cum['avg_ret']) or '-'}%, 누적 손익 <b>{_w(cum['pnl'])}원</b><br />비교(신호 즉시 매수): 오늘 {ast['n']}건 {_w(ast['pnl'])}원, "
          f"누적 {acum['n']}건, 승률 {_pct(acum['win'], acum['n']) or '-'}%, 건당 평균 {_s(acum['avg_ret']) or '-'}%, "
          f"누적 손익 {_w(acum['pnl'])}원", "</callout>", ""]
     if today or alt_today:
         L += ["#### 오늘 매매", "",
-              "| 종목 | 방식 | 기법 | 점수 | 매수 | 매수가(원) | 전일 대비(%) | 매도 | 결과 | 수익률(%) | 손익(원) | 최고 상승(%) | 최저 하락(%) |",
-              "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+              "| 종목 | 방식 | 기법 | 점수 | 매수 | 매수가(원) | 전일 대비(%) | 수량(주) | 매수 금액(원) | 익절가(원) | 손절가(원) | 매도 | 매도가(원) | 결과 | 수익률(%) | 손익(원) | 최고 상승(%) | 최저 하락(%) |",
+              "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
         for t in sorted(today + alt_today, key=lambda t: (t["code"], t["strategy"] != MAIN)):
             L.append(f"| {t['name']} | {'-2% 이하 매수' if t['strategy'] == MAIN else '즉시 매수'} | {t['tabs']} | {t['score']:.2f} | "
                      f"{_hm(t['entry_t'])} | {t['entry']:,.0f} | {_s((t['entry'] / t['prev_close'] - 1) * 100)} | "
-                     f"{_hm(t['exit_t'])} | {_result(t)} | {_s(t['ret'])} | {_w(t['pnl'])} | "
+                     f"{t['qty']:,} | {t['qty'] * t['entry']:,.0f} | {tp_price(t['entry']):,} | {sl_price(t['entry']):,} | "
+                     f"{_hm(t['exit_t'])} | {t['exit']:,.0f} | {_result(t)} | {_s(t['ret'])} | {_w(t['pnl'])} | "
                      f"{_s(t['max_up'])} ({_hm(t['max_up_t'])}) | {_s(t['max_down'])} |")
         L.append("")
     L += ["#### 방식별 비교", "", STAT_HEAD[0].format("방식"), STAT_HEAD[1]]
@@ -304,10 +317,12 @@ def report(date, trades, days, day_data):
             else:
                 L.append(f"| {x['name']} |  |  | 시세 없음 |  |")
     L += ["", "<b>각주</b>", "",
-          "- 규칙: 점수 상위 10종목(주식, 전일 대비 8% 미만)이 09:05\\~09:50에 전일 종가 -2%에 닿으면 신호, 다음 1분부터 -2% 이하에서만 20만원 매수(비싸면 사지 않음), "
+          "- 규칙: 점수 상위 10종목(주식, 전일 대비 8% 미만)이 09:05\\~09:50에 전일 종가 -2%에 닿으면 신호, 다음 1분부터 -2% 이하에서만 종목당 20만원 한도로 매수(비싸면 사지 않음), "
           "하루 최대 5종목. +3% 익절, -2% 손절, 10:10 정리.",
           "- 비교(신호 즉시 매수): 같은 신호에서 다음 1분 시가에 -2%보다 비싸도 매수합니다. 매도 규칙은 같으며, 30건이 쌓일 때까지 두 방식을 함께 기록합니다.",
-          "- 손익(원) = 20만원 × 수익률. 같은 1분에 익절가와 손절가가 모두 닿으면 손절로 계산합니다. -2% 가격에 닿으면 전량 체결된 것으로 보며, 체결된 1분의 고가는 익절 판정에서 뺍니다. 1주가 20만원을 넘는 종목도 같은 방식으로 기록하며, 실제로는 1주 단위로 사므로 금액이 다를 수 있습니다.",
+          "- 수량(주) = 20만원 ÷ 매수가(내림), 1주가 20만원을 넘는 종목은 사지 않습니다. 손익(원) = 수량 × (매도가 - 매수가), 수익률 = 매도가 ÷ 매수가 - 1. "
+          "익절가는 매수가 +3%를 호가 단위로 올림, 손절가는 -2%를 호가 단위로 내림한 값이며 갭 하락이면 그 1분 시가에 매도합니다. "
+          "같은 1분에 익절가와 손절가가 모두 닿으면 손절로 계산합니다. -2% 가격에 닿으면 전량 체결된 것으로 보며, 체결된 1분의 고가는 익절 판정에서 뺍니다.",
           f"- 누적은 {_md(days[0])}\\~{_md(date)} {len(days)}거래일입니다. 최고 상승과 최저 하락은 매도 뒤에도 10:10까지의 값입니다.",
           f"- 출처: [추적 결과](https://github.com/dhlee13147-lang/market-tracker/blob/main/results/{date}.json), "
           "[누적 데이터](https://github.com/dhlee13147-lang/market-tracker/tree/main/data) (KIS 1분봉, 한국경제TV 포착)",
