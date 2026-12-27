@@ -1,0 +1,10940 @@
+{
+ "date": "20261228",
+ "generated_at": "2026-12-28 06:06:56",
+ "base_date": "20261224",
+ "basis": {
+  "usual_leaders": "구성종목 중 20거래일 평균 거래대금 상위 3(동률 시 시가총액), 보통주만, 평균 10억원 미만 제외, 2종목 미만이면 비움(섹터 3 후보 제외)",
+  "prev_leaders": "상승 종목 중 전일 거래대금 상위 2 + 전일 상승률 1위(전일 거래대금 10억원 이상)",
+  "theme_chg_kis": "구성종목 전일 등락률 단순평균(KIS 일봉)"
+ },
+ "indices": {
+  "kospi": {
+   "date": "20261224",
+   "close": 5246.43,
+   "chg": 0.44,
+   "high60": {
+    "date": "20261002",
+    "close": 7003.74,
+    "n": 60
+   },
+   "vs_high60": -25.09
+  },
+  "kosdaq": {
+   "date": "20261224",
+   "close": 737.23,
+   "chg": -0.45,
+   "high60": {
+    "date": "20261006",
+    "close": 919.92,
+    "n": 60
+   },
+   "vs_high60": -19.86
+  }
+ },
+ "peers": [
+  {
+   "code": "462860",
+   "name": "더즌",
+   "date": "20261224",
+   "close": 3150,
+   "chg": -4.83,
+   "volume": 1958434,
+   "value_eok": 61.21
+  },
+  {
+   "code": "234340",
+   "name": "헥토파이낸셜",
+   "date": "20261224",
+   "close": 21500,
+   "chg": 0.0,
+   "volume": 150130,
+   "value_eok": 32.05
+  },
+  {
+   "code": "294570",
+   "name": "쿠콘",
+   "date": "20261224",
+   "close": 31800,
+   "chg": 2.91,
+   "volume": 141811,
+   "value_eok": 44.76
+  },
+  {
+   "code": "060250",
+   "name": "NHN KCP",
+   "date": "20261224",
+   "close": 14910,
+   "chg": 1.08,
+   "volume": 444453,
+   "value_eok": 66.47
+  },
+  {
+   "code": "064260",
+   "name": "다날",
+   "date": "20261224",
+   "close": 3990,
+   "chg": -1.12,
+   "volume": 387294,
+   "value_eok": 15.52
+  }
+ ],
+ "themes": {
+  "source": "https://www.wowtv.co.kr/Finance/DomesticStock/ThemaPart?menuSeq=471",
+  "count": 906,
+  "list": [
+   {
+    "name": "지능형로봇관련주",
+    "chg": 12.55,
+    "up": 11,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "휴머니젠관련주",
+    "chg": 11.5,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "피지컬 AI/휴머노이드 로봇",
+    "chg": 6.95,
+    "up": 32,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자파차단수혜주",
+    "chg": 6.68,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "야놀자 관련주",
+    "chg": 5.91,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스페이스X",
+    "chg": 5.23,
+    "up": 8,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전통기판",
+    "chg": 5.0,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오가스",
+    "chg": 4.84,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "그랩관련주",
+    "chg": 4.72,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "창업투자사",
+    "chg": 4.55,
+    "up": 16,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "위치정보보호법관련주",
+    "chg": 3.95,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "텔레매틱스관련주",
+    "chg": 3.94,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스토리지(저장장치)",
+    "chg": 3.83,
+    "up": 1,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "마리화나",
+    "chg": 3.79,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "PMP관련주",
+    "chg": 3.61,
+    "up": 4,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "무선충전기술 관련주",
+    "chg": 3.4,
+    "up": 10,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "폴더블폰 관련주",
+    "chg": 3.27,
+    "up": 8,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "젠슨황 관련주",
+    "chg": 3.15,
+    "up": 9,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "퓨리오사AI",
+    "chg": 3.14,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "방직주",
+    "chg": 3.07,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LED조명 관련주",
+    "chg": 3.07,
+    "up": 4,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT 서비스주",
+    "chg": 2.85,
+    "up": 7,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼성미래성장",
+    "chg": 2.76,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "네이버-두나무",
+    "chg": 2.62,
+    "up": 7,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "국가대표AI 선정실패 관련주",
+    "chg": 2.61,
+    "up": 7,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소방기기관련주",
+    "chg": 2.55,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "건설 중소형",
+    "chg": 2.53,
+    "up": 7,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "데이터센터 관련주",
+    "chg": 2.49,
+    "up": 5,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "국가대표AI 관련주",
+    "chg": 2.4,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "키오스크(무인서비스)",
+    "chg": 2.35,
+    "up": 6,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "수입육관련주",
+    "chg": 2.32,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "위치기반서비스(LBS)관련주",
+    "chg": 2.28,
+    "up": 9,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LED디스플레이 관련주",
+    "chg": 2.13,
+    "up": 5,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "딥페이크",
+    "chg": 2.11,
+    "up": 6,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "위메이드그룹주",
+    "chg": 2.08,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "SI(시스템통합) 관련주",
+    "chg": 2.07,
+    "up": 15,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "타이어주",
+    "chg": 2.06,
+    "up": 4,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "벤처캐피탈사",
+    "chg": 2.04,
+    "up": 4,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "오픈AI-삼성&#12539;SK 협력",
+    "chg": 2.01,
+    "up": 6,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "OSAT",
+    "chg": 2.0,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "완성차 및 판매업체",
+    "chg": 2.0,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT대표주",
+    "chg": 1.97,
+    "up": 7,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "내비게이션 관련주",
+    "chg": 1.95,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "현대차그룹주",
+    "chg": 1.9,
+    "up": 8,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IPV6관련주",
+    "chg": 1.85,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "마켓컬리",
+    "chg": 1.84,
+    "up": 5,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "진양그룹주",
+    "chg": 1.79,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소버린AI",
+    "chg": 1.76,
+    "up": 6,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자동차대표주",
+    "chg": 1.74,
+    "up": 9,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "효성그룹주",
+    "chg": 1.73,
+    "up": 5,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "외국국적상장주",
+    "chg": 1.73,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LG그룹주",
+    "chg": 1.7,
+    "up": 10,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코리아 밸류업(정보기술)",
+    "chg": 1.68,
+    "up": 14,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "단일종목 레버리지",
+    "chg": 1.62,
+    "up": 12,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "당뇨/비만 치료 관련주",
+    "chg": 1.6,
+    "up": 4,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "세아그룹",
+    "chg": 1.58,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(통신)",
+    "chg": 1.54,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "통신3사",
+    "chg": 1.54,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "SK 로봇",
+    "chg": 1.53,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자원개발(중소형)",
+    "chg": 1.51,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "저축은행",
+    "chg": 1.5,
+    "up": 1,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "SNT그룹주",
+    "chg": 1.5,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "FTA관련주",
+    "chg": 1.48,
+    "up": 8,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "해리스 수혜주",
+    "chg": 1.47,
+    "up": 3,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "두나무 관련주",
+    "chg": 1.46,
+    "up": 8,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "PCB(FPCB)주",
+    "chg": 1.43,
+    "up": 17,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "DB 그룹주",
+    "chg": 1.41,
+    "up": 3,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코오롱그룹주",
+    "chg": 1.41,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "현대계열사",
+    "chg": 1.4,
+    "up": 5,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자제품",
+    "chg": 1.38,
+    "up": 6,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스마트카 관련주",
+    "chg": 1.38,
+    "up": 9,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오에너지 관련주",
+    "chg": 1.38,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "돼지고기관련주",
+    "chg": 1.34,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대형기술주",
+    "chg": 1.29,
+    "up": 8,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "연성인쇄회로기판(FPCB)",
+    "chg": 1.28,
+    "up": 1,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(증권)",
+    "chg": 1.28,
+    "up": 11,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비마약성 진통제",
+    "chg": 1.23,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "금리하락 수혜주",
+    "chg": 1.23,
+    "up": 15,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "CXL 관련주",
+    "chg": 1.22,
+    "up": 7,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "에어컨 관련주",
+    "chg": 1.21,
+    "up": 9,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "갤럭시 부품주",
+    "chg": 1.2,
+    "up": 19,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "S&T그룹주",
+    "chg": 1.2,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "위성통신",
+    "chg": 1.2,
+    "up": 4,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IFRS 관련주",
+    "chg": 1.19,
+    "up": 4,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체 증착 4사",
+    "chg": 1.19,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "CCUS",
+    "chg": 1.17,
+    "up": 4,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "데이터 관련주",
+    "chg": 1.17,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "테슬라 관련주",
+    "chg": 1.17,
+    "up": 9,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "가상화폐 관련주",
+    "chg": 1.16,
+    "up": 29,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "갤럭시 링 관련주",
+    "chg": 1.15,
+    "up": 9,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LCD BLU 제조",
+    "chg": 1.13,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AM-OLED관련주",
+    "chg": 1.1,
+    "up": 6,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "운하관련주",
+    "chg": 1.1,
+    "up": 9,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "포장용기",
+    "chg": 1.09,
+    "up": 4,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "증권주",
+    "chg": 1.07,
+    "up": 23,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT(부품)관련주",
+    "chg": 1.07,
+    "up": 22,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대만 ETF",
+    "chg": 1.05,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인터넷보안",
+    "chg": 1.04,
+    "up": 7,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대성그룹주",
+    "chg": 1.04,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코스닥 150 편출 종목",
+    "chg": 1.03,
+    "up": 9,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "현대차 부품",
+    "chg": 1.03,
+    "up": 5,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "골판지 업종",
+    "chg": 1.03,
+    "up": 5,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 전략",
+    "chg": 1.03,
+    "up": 8,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "산업용가스 관련주",
+    "chg": 1.03,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "쿠팡 관련주",
+    "chg": 1.03,
+    "up": 7,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "차량용 블랙박스 관련주",
+    "chg": 1.02,
+    "up": 6,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "S7",
+    "chg": 1.01,
+    "up": 6,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "STB업체",
+    "chg": 0.99,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "로봇 관련주",
+    "chg": 0.99,
+    "up": 41,
+    "down": 32,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "사물인터넷 관련주",
+    "chg": 0.99,
+    "up": 17,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(건설)",
+    "chg": 0.98,
+    "up": 12,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "탈플라스틱 관련주",
+    "chg": 0.96,
+    "up": 3,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "휴대폰케이스관련주",
+    "chg": 0.95,
+    "up": 7,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "HDC그룹주",
+    "chg": 0.95,
+    "up": 4,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스팩 종목",
+    "chg": 0.95,
+    "up": 4,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "조지아공장관련주",
+    "chg": 0.95,
+    "up": 5,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "통신서비스 관련주",
+    "chg": 0.93,
+    "up": 10,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "도서/출판",
+    "chg": 0.92,
+    "up": 6,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "한경KR프리미어지수",
+    "chg": 0.92,
+    "up": 11,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "우주태양광",
+    "chg": 0.91,
+    "up": 6,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "배터리 화재",
+    "chg": 0.89,
+    "up": 6,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "블루투스관련주",
+    "chg": 0.89,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "U-class(디지털교실)",
+    "chg": 0.88,
+    "up": 7,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "갤럭시(무선충전)관련주",
+    "chg": 0.87,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "화재",
+    "chg": 0.86,
+    "up": 4,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "이동통신단말기 관련주",
+    "chg": 0.85,
+    "up": 4,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "플렉서블 디스플레이 관련주",
+    "chg": 0.85,
+    "up": 12,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비트코인 관련주",
+    "chg": 0.85,
+    "up": 8,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체 대표주",
+    "chg": 0.84,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 부동산",
+    "chg": 0.84,
+    "up": 4,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "우선주(대형)",
+    "chg": 0.84,
+    "up": 11,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "알뜰폰 관련주",
+    "chg": 0.84,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 해외",
+    "chg": 0.84,
+    "up": 13,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "산업폐기물관련주",
+    "chg": 0.83,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "도서 관련주",
+    "chg": 0.82,
+    "up": 4,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "XR 관련주",
+    "chg": 0.82,
+    "up": 5,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "NFC 관련주",
+    "chg": 0.82,
+    "up": 10,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "애플관련주",
+    "chg": 0.82,
+    "up": 12,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "아이폰 관련주",
+    "chg": 0.82,
+    "up": 12,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소셜커머스 관련주",
+    "chg": 0.81,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "간편식",
+    "chg": 0.8,
+    "up": 4,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "농기계",
+    "chg": 0.79,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "의료폐기물",
+    "chg": 0.79,
+    "up": 4,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인터넷은행 관련주",
+    "chg": 0.78,
+    "up": 12,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "K뉴딜 인터넷",
+    "chg": 0.77,
+    "up": 7,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "온디바이스AI/CXL",
+    "chg": 0.77,
+    "up": 15,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "KG그룹",
+    "chg": 0.77,
+    "up": 3,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "아이폰/갤러시 관련주",
+    "chg": 0.76,
+    "up": 29,
+    "down": 19,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자원개발 관련주",
+    "chg": 0.76,
+    "up": 3,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IPTV콘텐츠제공",
+    "chg": 0.75,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "지능형 홈 시스템 관련주",
+    "chg": 0.75,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오디젤 관련주",
+    "chg": 0.75,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "갤럭시(반도체)관련주",
+    "chg": 0.75,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "빅데이터 관련주",
+    "chg": 0.74,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유가하락 수혜주",
+    "chg": 0.74,
+    "up": 7,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "애그플레이션 관련주",
+    "chg": 0.74,
+    "up": 8,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "경비보안 관련주",
+    "chg": 0.73,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "산소호흡기 관련주",
+    "chg": 0.73,
+    "up": 4,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "종근당그룹주",
+    "chg": 0.73,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 원자재",
+    "chg": 0.72,
+    "up": 8,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "웹툰관련주",
+    "chg": 0.72,
+    "up": 9,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "제습기",
+    "chg": 0.71,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "건설 대형주",
+    "chg": 0.71,
+    "up": 4,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "RFID(전자테그)시스템관련",
+    "chg": 0.7,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "엔화 약세 피해주",
+    "chg": 0.69,
+    "up": 7,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "금융주",
+    "chg": 0.68,
+    "up": 33,
+    "down": 17,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "설탕",
+    "chg": 0.68,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "사료 관련주",
+    "chg": 0.68,
+    "up": 13,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "데이터거래소 관련주",
+    "chg": 0.68,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환율(유로화 강세) 관련주",
+    "chg": 0.68,
+    "up": 12,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "기아차 협력사",
+    "chg": 0.67,
+    "up": 8,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "화웨이 쇼크 관련주",
+    "chg": 0.66,
+    "up": 13,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "우주항공",
+    "chg": 0.65,
+    "up": 15,
+    "down": 20,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "풍력(설치시공) 관련주",
+    "chg": 0.65,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체패키징 관련주",
+    "chg": 0.65,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "부동산정책",
+    "chg": 0.65,
+    "up": 14,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "현대산업개발그룹주",
+    "chg": 0.64,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자율주행 관련주",
+    "chg": 0.64,
+    "up": 30,
+    "down": 18,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체품귀현상",
+    "chg": 0.64,
+    "up": 8,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태광산업그룹주",
+    "chg": 0.64,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중국 ETF",
+    "chg": 0.63,
+    "up": 34,
+    "down": 17,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "운송장비 관련주",
+    "chg": 0.63,
+    "up": 32,
+    "down": 22,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자산주",
+    "chg": 0.62,
+    "up": 12,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT 소재 및 재료",
+    "chg": 0.61,
+    "up": 12,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 시장대표",
+    "chg": 0.61,
+    "up": 8,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "OLED주",
+    "chg": 0.61,
+    "up": 34,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비료/사료 관련주",
+    "chg": 0.61,
+    "up": 13,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "미세먼지 관련주",
+    "chg": 0.6,
+    "up": 7,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "편의점주",
+    "chg": 0.6,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기차 충전 관련",
+    "chg": 0.59,
+    "up": 13,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(화학)",
+    "chg": 0.59,
+    "up": 5,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LPDDR5",
+    "chg": 0.59,
+    "up": 3,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AM-OLED장비 관련주",
+    "chg": 0.59,
+    "up": 5,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LED관련주",
+    "chg": 0.59,
+    "up": 21,
+    "down": 19,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "은행주",
+    "chg": 0.58,
+    "up": 9,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "이베이코리아",
+    "chg": 0.58,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환율(원화 약세) 관련주",
+    "chg": 0.57,
+    "up": 16,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대형인터넷",
+    "chg": 0.57,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "클로로퀸관련주",
+    "chg": 0.56,
+    "up": 5,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대형 게임주",
+    "chg": 0.55,
+    "up": 3,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "밸류업 관련주",
+    "chg": 0.54,
+    "up": 33,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "출판 관련주",
+    "chg": 0.54,
+    "up": 4,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자책(e-book)관련주",
+    "chg": 0.53,
+    "up": 9,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체전공정장비",
+    "chg": 0.53,
+    "up": 8,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "4대 금융지주",
+    "chg": 0.53,
+    "up": 4,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "DDR5 관련주",
+    "chg": 0.53,
+    "up": 7,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자세금계산서 관련주",
+    "chg": 0.53,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "3D 낸드 관련주",
+    "chg": 0.53,
+    "up": 11,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "디스플레이 관련주",
+    "chg": 0.53,
+    "up": 36,
+    "down": 26,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체인텔밸류체인",
+    "chg": 0.53,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "RFID(전자테그)칩 관련주",
+    "chg": 0.53,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기가스 관련주",
+    "chg": 0.52,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "천연가스 관련주",
+    "chg": 0.52,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자결제 관련주",
+    "chg": 0.51,
+    "up": 9,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "지배구조 관련주",
+    "chg": 0.51,
+    "up": 10,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "섬유/의복 관련주",
+    "chg": 0.51,
+    "up": 18,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "TFT-LCD BLU 관련주",
+    "chg": 0.5,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "수소에너지관련주",
+    "chg": 0.5,
+    "up": 10,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "제4이동통신관련주",
+    "chg": 0.49,
+    "up": 6,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비료/농약 관련주",
+    "chg": 0.49,
+    "up": 12,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "통신장비",
+    "chg": 0.49,
+    "up": 18,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT하드웨어(부품)관련주",
+    "chg": 0.49,
+    "up": 42,
+    "down": 31,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "테스트 소켓",
+    "chg": 0.48,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "농업관련주",
+    "chg": 0.48,
+    "up": 15,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼양그룹주",
+    "chg": 0.47,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LCD/PDP 관련주",
+    "chg": 0.47,
+    "up": 22,
+    "down": 18,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "광고 관련주",
+    "chg": 0.47,
+    "up": 11,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "구글 TPU",
+    "chg": 0.47,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "종합물류업",
+    "chg": 0.46,
+    "up": 5,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "토스관련주",
+    "chg": 0.46,
+    "up": 6,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오에탄올",
+    "chg": 0.46,
+    "up": 4,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인터넷",
+    "chg": 0.45,
+    "up": 8,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "언택트 관련주",
+    "chg": 0.45,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자동차부품",
+    "chg": 0.45,
+    "up": 36,
+    "down": 30,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "차량용반도체",
+    "chg": 0.45,
+    "up": 5,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "방송서비스 관련주",
+    "chg": 0.45,
+    "up": 9,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 레버리지/인버스",
+    "chg": 0.45,
+    "up": 5,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "KRX 고배당 50",
+    "chg": 0.44,
+    "up": 28,
+    "down": 17,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼성페이 관련주",
+    "chg": 0.44,
+    "up": 14,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "홍콩 ETF",
+    "chg": 0.44,
+    "up": 8,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "클라우드 컴퓨팅 관련주",
+    "chg": 0.44,
+    "up": 20,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "빈대관련주",
+    "chg": 0.43,
+    "up": 8,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AI소라",
+    "chg": 0.43,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AR/VR관련주",
+    "chg": 0.42,
+    "up": 19,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "日 수출규제 (국산화 수혜)",
+    "chg": 0.42,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "드론 관련주",
+    "chg": 0.41,
+    "up": 12,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT하드웨어(정보기기)관련주",
+    "chg": 0.41,
+    "up": 8,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자동차전장화 관련주",
+    "chg": 0.41,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "보안주(정보)",
+    "chg": 0.41,
+    "up": 25,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(전기가스)",
+    "chg": 0.4,
+    "up": 4,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "SNS관련주",
+    "chg": 0.39,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "영상 플랫폼",
+    "chg": 0.39,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "저PBR주(2026)",
+    "chg": 0.39,
+    "up": 53,
+    "down": 34,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코리아 밸류업(금융·부동산)",
+    "chg": 0.39,
+    "up": 6,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자전거(모터/전지)관련주",
+    "chg": 0.39,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환율(엔화 강세) 관련주",
+    "chg": 0.39,
+    "up": 6,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "셋톱박스 관련주",
+    "chg": 0.38,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스텔스 물질 관련주",
+    "chg": 0.37,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "항생제관련주",
+    "chg": 0.37,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "철강금속(대형)",
+    "chg": 0.37,
+    "up": 2,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 규모",
+    "chg": 0.37,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT하드웨어(반도체)관련주",
+    "chg": 0.37,
+    "up": 50,
+    "down": 37,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "아시아 ETF",
+    "chg": 0.36,
+    "up": 5,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자화폐스마트카드업체",
+    "chg": 0.36,
+    "up": 6,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(방송서비스)",
+    "chg": 0.36,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "메타버스 관련주",
+    "chg": 0.36,
+    "up": 24,
+    "down": 21,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스마트TV관련주",
+    "chg": 0.36,
+    "up": 11,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "지하도로 건설 관련주",
+    "chg": 0.36,
+    "up": 3,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "신세계그룹주",
+    "chg": 0.35,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT하드웨어(통신장비)관련주",
+    "chg": 0.35,
+    "up": 21,
+    "down": 19,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "KEDI혁신기업ESG30",
+    "chg": 0.35,
+    "up": 12,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "일본 ETF",
+    "chg": 0.35,
+    "up": 9,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "애그플레이션(비료)",
+    "chg": 0.35,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "증권/보험주",
+    "chg": 0.35,
+    "up": 21,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "선박용접피팅",
+    "chg": 0.34,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "아이오닉5 관련주",
+    "chg": 0.34,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "갤럭시(FPCB)관련주",
+    "chg": 0.34,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코스닥 벤처기업",
+    "chg": 0.34,
+    "up": 111,
+    "down": 108,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "샤오미 관련주",
+    "chg": 0.34,
+    "up": 7,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "탄소중립",
+    "chg": 0.33,
+    "up": 10,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "신약개발",
+    "chg": 0.33,
+    "up": 5,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "모바일디스플레이 관련주",
+    "chg": 0.33,
+    "up": 3,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT하드웨어 관련주",
+    "chg": 0.33,
+    "up": 88,
+    "down": 64,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자화폐 관련주",
+    "chg": 0.32,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "SK그룹주",
+    "chg": 0.32,
+    "up": 8,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AI/클라우드컴퓨팅",
+    "chg": 0.32,
+    "up": 15,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "폴라리스 그룹주",
+    "chg": 0.32,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "현대백화점그룹주",
+    "chg": 0.31,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AI소프트웨어",
+    "chg": 0.31,
+    "up": 8,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "단조업체",
+    "chg": 0.3,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "애그플레이션(종자, 곡물)",
+    "chg": 0.29,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인테리어",
+    "chg": 0.29,
+    "up": 5,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "현대그룹주",
+    "chg": 0.29,
+    "up": 22,
+    "down": 17,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "차량경량화 관련주",
+    "chg": 0.29,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체 관련주",
+    "chg": 0.29,
+    "up": 11,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "뉴로모픽 반도체 관련주",
+    "chg": 0.29,
+    "up": 3,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "철도관련주",
+    "chg": 0.28,
+    "up": 11,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "항공사(저가)",
+    "chg": 0.28,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AI반도체 관련주",
+    "chg": 0.28,
+    "up": 5,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "아프리카 돼지열병 (ASF)",
+    "chg": 0.27,
+    "up": 8,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "터치스크린관련주",
+    "chg": 0.27,
+    "up": 4,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태양광발전관련주",
+    "chg": 0.27,
+    "up": 15,
+    "down": 18,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "지주사",
+    "chg": 0.27,
+    "up": 26,
+    "down": 25,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자회로기판업체",
+    "chg": 0.26,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자동차튜닝관련주",
+    "chg": 0.26,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "에이프로젠그룹주",
+    "chg": 0.25,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태풍·장마 관련주",
+    "chg": 0.24,
+    "up": 6,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코스피 고배당 50",
+    "chg": 0.23,
+    "up": 22,
+    "down": 22,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "온실가스 관련주",
+    "chg": 0.23,
+    "up": 7,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "네오위즈그룹주",
+    "chg": 0.22,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "운수창고 관련주",
+    "chg": 0.22,
+    "up": 10,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "일자리(취업) 관련주",
+    "chg": 0.22,
+    "up": 7,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT중소형주",
+    "chg": 0.21,
+    "up": 7,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "모바일SW 관련주",
+    "chg": 0.21,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중소형비메모리",
+    "chg": 0.21,
+    "up": 4,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "STO(증권형 토큰 발행)",
+    "chg": 0.21,
+    "up": 15,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "영상콘텐츠",
+    "chg": 0.21,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "알루미늄",
+    "chg": 0.2,
+    "up": 6,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "홈네트워크관련주",
+    "chg": 0.2,
+    "up": 7,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소방설비/기기 관련주",
+    "chg": 0.19,
+    "up": 3,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "아기상어 관련주",
+    "chg": 0.19,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "종이/목재 관련주",
+    "chg": 0.19,
+    "up": 13,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태양전지(모듈/인버터)관련주",
+    "chg": 0.18,
+    "up": 2,
+    "down": 0,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(금융)",
+    "chg": 0.18,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대형기계주",
+    "chg": 0.18,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태양광(장비/부품)관련주",
+    "chg": 0.18,
+    "up": 6,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "팜유 관련주",
+    "chg": 0.18,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼성그룹주",
+    "chg": 0.18,
+    "up": 9,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자전거관련주",
+    "chg": 0.17,
+    "up": 3,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "철도 가스 관련주",
+    "chg": 0.17,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "그룹지주회사",
+    "chg": 0.17,
+    "up": 24,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "디지털방송관련주",
+    "chg": 0.17,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "일회용포장재",
+    "chg": 0.17,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "품절주",
+    "chg": 0.16,
+    "up": 2,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "MS관련주",
+    "chg": 0.16,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "광통신",
+    "chg": 0.16,
+    "up": 6,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼성전자밸류체인",
+    "chg": 0.15,
+    "up": 6,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대두 관련주",
+    "chg": 0.15,
+    "up": 7,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LCD소재 관련주",
+    "chg": 0.15,
+    "up": 6,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기오토바이관련주",
+    "chg": 0.15,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "EUV(노광 장비) 관련주",
+    "chg": 0.14,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "치과의료관련주",
+    "chg": 0.13,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기차 충전소 관련주",
+    "chg": 0.13,
+    "up": 12,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "UAM",
+    "chg": 0.13,
+    "up": 4,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "무림그룹주",
+    "chg": 0.13,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(전기/전자)",
+    "chg": 0.12,
+    "up": 10,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "온디바이스 AI",
+    "chg": 0.12,
+    "up": 9,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환경관련주",
+    "chg": 0.12,
+    "up": 5,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "민자발전관련주",
+    "chg": 0.11,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "석유화학",
+    "chg": 0.11,
+    "up": 15,
+    "down": 20,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "금리상승 수혜주",
+    "chg": 0.11,
+    "up": 15,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ATM관련주",
+    "chg": 0.11,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "디지털화폐",
+    "chg": 0.1,
+    "up": 8,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "건설주",
+    "chg": 0.1,
+    "up": 24,
+    "down": 26,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "불화수소 관련주",
+    "chg": 0.1,
+    "up": 7,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "컴퓨터전화통합(CTI)관련주",
+    "chg": 0.1,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "화학주",
+    "chg": 0.1,
+    "up": 33,
+    "down": 47,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체장비",
+    "chg": 0.1,
+    "up": 34,
+    "down": 43,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "플라스틱관련주",
+    "chg": 0.09,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "수소차 관련주",
+    "chg": 0.09,
+    "up": 26,
+    "down": 21,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "마스크/손세척제 관련주",
+    "chg": 0.09,
+    "up": 10,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "농심그룹주",
+    "chg": 0.09,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "주정제조 관련주",
+    "chg": 0.09,
+    "up": 4,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "두산그룹주",
+    "chg": 0.09,
+    "up": 5,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "가스원유",
+    "chg": 0.08,
+    "up": 5,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "티몬관련주",
+    "chg": 0.08,
+    "up": 5,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소프트웨어 관련주",
+    "chg": 0.08,
+    "up": 4,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "물류 운송 관련주",
+    "chg": 0.08,
+    "up": 11,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "내수주",
+    "chg": 0.08,
+    "up": 37,
+    "down": 34,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코스닥 우량기업",
+    "chg": 0.07,
+    "up": 167,
+    "down": 168,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유가상승 피해주",
+    "chg": 0.07,
+    "up": 7,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼성전자관련주",
+    "chg": 0.07,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "첨단의료복합단지",
+    "chg": 0.07,
+    "up": 4,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태양광 관련주",
+    "chg": 0.07,
+    "up": 6,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "5G 관련주",
+    "chg": 0.07,
+    "up": 19,
+    "down": 19,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(운수창고)",
+    "chg": 0.07,
+    "up": 6,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자사주 고비중",
+    "chg": 0.06,
+    "up": 8,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대상그룹주",
+    "chg": 0.06,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "고체산화물 연료전지",
+    "chg": 0.06,
+    "up": 5,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "핀테크관련주",
+    "chg": 0.05,
+    "up": 16,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "육계관련주",
+    "chg": 0.05,
+    "up": 5,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "애그플레이션(농약)",
+    "chg": 0.05,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소재(대형)",
+    "chg": 0.05,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "6G 관련주",
+    "chg": 0.04,
+    "up": 16,
+    "down": 18,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "이산화탄소배출권관련주",
+    "chg": 0.04,
+    "up": 3,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "가스 관련주",
+    "chg": 0.04,
+    "up": 5,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "화이자 관련주",
+    "chg": 0.04,
+    "up": 3,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "그린홈 설비 관련주",
+    "chg": 0.04,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유해가스저감 관련주",
+    "chg": 0.04,
+    "up": 1,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소재 국산화 관련주",
+    "chg": 0.04,
+    "up": 3,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(비금속 광물)",
+    "chg": 0.04,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환율(위안화 강세) 관련주",
+    "chg": 0.04,
+    "up": 6,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "HBM 관련주",
+    "chg": 0.03,
+    "up": 15,
+    "down": 21,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "폐기물자원화관련주",
+    "chg": 0.03,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "카드제조관련주",
+    "chg": 0.02,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "겨울(한파) 관련주",
+    "chg": 0.01,
+    "up": 10,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "타미플루관련주",
+    "chg": 0.01,
+    "up": 4,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "석유/가스 관련주",
+    "chg": 0.01,
+    "up": 7,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "CBDC 관련주",
+    "chg": 0.01,
+    "up": 6,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스마트워크 관련주",
+    "chg": 0.01,
+    "up": 7,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오툴/서비스 관련주",
+    "chg": 0.01,
+    "up": 3,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "의료정밀 관련주",
+    "chg": 0.01,
+    "up": 12,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "모바일콘텐츠관련주",
+    "chg": 0.0,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼성계열 관련주",
+    "chg": 0.0,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스마트팩토리(제조업르네상스)",
+    "chg": 0.0,
+    "up": 9,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "아스트라제네카",
+    "chg": 0.0,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코리아 밸류업(자유소비재)",
+    "chg": -0.0,
+    "up": 5,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "면세점관련주",
+    "chg": -0.0,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스테이블코인",
+    "chg": -0.0,
+    "up": 7,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "시추 관련주",
+    "chg": -0.0,
+    "up": 8,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "틱톡",
+    "chg": -0.01,
+    "up": 5,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "카카오뱅크 관련주",
+    "chg": -0.01,
+    "up": 6,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "카메라 모듈/부품 관련주",
+    "chg": -0.01,
+    "up": 14,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "친환경 정책주",
+    "chg": -0.01,
+    "up": 7,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "주방가전주",
+    "chg": -0.01,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "제지주",
+    "chg": -0.01,
+    "up": 10,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "물산업관련(상하수도건설)",
+    "chg": -0.01,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기/전력 관련주",
+    "chg": -0.02,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ITS(지능형 교통시스템)",
+    "chg": -0.02,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "블록체인",
+    "chg": -0.02,
+    "up": 6,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인터넷 대표주",
+    "chg": -0.02,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "방위산업 관련주",
+    "chg": -0.02,
+    "up": 12,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "드라마제작관련주",
+    "chg": -0.03,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "오리온그룹주",
+    "chg": -0.03,
+    "up": 0,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "KPX홀딩스",
+    "chg": -0.03,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "디지털 뉴딜정책 관련주",
+    "chg": -0.04,
+    "up": 15,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "의료용 로봇주",
+    "chg": -0.04,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 채권",
+    "chg": -0.04,
+    "up": 6,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "페인트주",
+    "chg": -0.05,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "KT그룹주",
+    "chg": -0.05,
+    "up": 6,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "3D부품 관련주",
+    "chg": -0.05,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "마스크관련주",
+    "chg": -0.06,
+    "up": 3,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "리오프닝 관련주",
+    "chg": -0.06,
+    "up": 15,
+    "down": 27,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AM-OLED소재 관련주",
+    "chg": -0.07,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "쏘카관련주",
+    "chg": -0.08,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "K뉴딜 게임",
+    "chg": -0.08,
+    "up": 3,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체 재료/부품",
+    "chg": -0.08,
+    "up": 15,
+    "down": 21,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "웨어러블 로봇",
+    "chg": -0.09,
+    "up": 6,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "골프 관련주",
+    "chg": -0.09,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "나파모스타트 관련주",
+    "chg": -0.1,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "신종플루예방관련주",
+    "chg": -0.1,
+    "up": 5,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비메모리반도체",
+    "chg": -0.1,
+    "up": 18,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT소프트웨어 관련주",
+    "chg": -0.1,
+    "up": 31,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코스닥 중견기업",
+    "chg": -0.11,
+    "up": 191,
+    "down": 213,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "금관련주",
+    "chg": -0.11,
+    "up": 2,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IT소부장",
+    "chg": -0.11,
+    "up": 8,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "와이파이 관련주",
+    "chg": -0.11,
+    "up": 3,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "수족구병 관련주",
+    "chg": -0.11,
+    "up": 3,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "의료기기(치과)",
+    "chg": -0.11,
+    "up": 3,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유통 관련주",
+    "chg": -0.12,
+    "up": 33,
+    "down": 47,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "엔터테인먼트 관련주",
+    "chg": -0.12,
+    "up": 8,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "시스템반도체",
+    "chg": -0.12,
+    "up": 23,
+    "down": 29,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "신공항관련주",
+    "chg": -0.12,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전쟁 재건 관련주",
+    "chg": -0.13,
+    "up": 9,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(섬유/의복)",
+    "chg": -0.13,
+    "up": 9,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "가상화폐/STO",
+    "chg": -0.13,
+    "up": 9,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "조림사업",
+    "chg": -0.14,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "석탄 관련주",
+    "chg": -0.14,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자전거(제조/도로) 관련주",
+    "chg": -0.14,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "하이드레이트 관련주",
+    "chg": -0.14,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "RFID(전자테그)관련주",
+    "chg": -0.14,
+    "up": 11,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "돼지열병 관련주",
+    "chg": -0.14,
+    "up": 16,
+    "down": 19,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "해운/물류 관련주",
+    "chg": -0.15,
+    "up": 6,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "에너지 관련주",
+    "chg": -0.16,
+    "up": 24,
+    "down": 39,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "한솔그룹주",
+    "chg": -0.16,
+    "up": 3,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "터널관련주",
+    "chg": -0.16,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "일본 불매운동 수혜주",
+    "chg": -0.17,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "올림픽 관련주",
+    "chg": -0.17,
+    "up": 9,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "우선주",
+    "chg": -0.17,
+    "up": 13,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "음식료업종",
+    "chg": -0.18,
+    "up": 34,
+    "down": 35,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "보안(CCTV)관련주",
+    "chg": -0.18,
+    "up": 5,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "셰일가스 관련주",
+    "chg": -0.18,
+    "up": 9,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "팹리스(반도체 설계) 관련주",
+    "chg": -0.18,
+    "up": 10,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "케이뱅크",
+    "chg": -0.18,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자지갑관련주",
+    "chg": -0.18,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "나노기술 관련주",
+    "chg": -0.18,
+    "up": 8,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "OLED 장비주",
+    "chg": -0.19,
+    "up": 7,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "변압기 관련주",
+    "chg": -0.19,
+    "up": 5,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "에탄올 관련주",
+    "chg": -0.19,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "주류제조업",
+    "chg": -0.19,
+    "up": 5,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "HLB그룹주",
+    "chg": -0.19,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ARM관련주",
+    "chg": -0.2,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "GM대우 관련",
+    "chg": -0.2,
+    "up": 3,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중소형바이오",
+    "chg": -0.21,
+    "up": 3,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코스피 배당성장 50",
+    "chg": -0.21,
+    "up": 16,
+    "down": 29,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "우크라이나 재건",
+    "chg": -0.21,
+    "up": 12,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "출산/복지 정책 관련주",
+    "chg": -0.21,
+    "up": 3,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스마트그리드",
+    "chg": -0.22,
+    "up": 6,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼전 파운드리 관련주",
+    "chg": -0.22,
+    "up": 3,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "해운주",
+    "chg": -0.22,
+    "up": 2,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "GTX(고속철도)관련주",
+    "chg": -0.22,
+    "up": 9,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "건강기능식품 관련주",
+    "chg": -0.23,
+    "up": 4,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스마트기기 부품 관련주",
+    "chg": -0.23,
+    "up": 10,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "휴대폰 부품주",
+    "chg": -0.23,
+    "up": 23,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "벽산그룹주",
+    "chg": -0.24,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "금강산 관광관련주",
+    "chg": -0.24,
+    "up": 2,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "구제역/백신 관련주",
+    "chg": -0.24,
+    "up": 9,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "BTS(방탄소년단)관련주",
+    "chg": -0.24,
+    "up": 5,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "NFT 관련주",
+    "chg": -0.24,
+    "up": 9,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "무선인터넷 관련주",
+    "chg": -0.24,
+    "up": 8,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "터치패널 관련주",
+    "chg": -0.24,
+    "up": 4,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "풍력(부품기자재) 관련주",
+    "chg": -0.25,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "탄소섬유 관련주",
+    "chg": -0.25,
+    "up": 4,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "CJ그룹주",
+    "chg": -0.26,
+    "up": 4,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 통화",
+    "chg": -0.26,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "브롬 관련주",
+    "chg": -0.26,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인천소재부동산보유기업",
+    "chg": -0.27,
+    "up": 5,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "무역관련주",
+    "chg": -0.27,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "구제역/광우병 관련주",
+    "chg": -0.27,
+    "up": 7,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "출판 매체복제 관련주",
+    "chg": -0.27,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "해저터널 관련주",
+    "chg": -0.28,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "파이프관련주",
+    "chg": -0.28,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "월드컵관련주",
+    "chg": -0.28,
+    "up": 19,
+    "down": 32,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "수도권 부동산개발 관련",
+    "chg": -0.29,
+    "up": 3,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유가상승 수혜주",
+    "chg": -0.29,
+    "up": 12,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "도시가스/LPG",
+    "chg": -0.29,
+    "up": 5,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "신재생에너지관련주",
+    "chg": -0.3,
+    "up": 19,
+    "down": 25,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "MCU",
+    "chg": -0.3,
+    "up": 0,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기/전자 관련주",
+    "chg": -0.3,
+    "up": 29,
+    "down": 36,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코리아 밸류업 대표주",
+    "chg": -0.3,
+    "up": 6,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "요트 마리나 관련주",
+    "chg": -0.31,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "z-테스트",
+    "chg": -0.31,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LCD관련업체",
+    "chg": -0.31,
+    "up": 8,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "영화/완구/캐릭터",
+    "chg": -0.31,
+    "up": 5,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중국 반도체 관련주",
+    "chg": -0.32,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소재 관련주",
+    "chg": -0.33,
+    "up": 12,
+    "down": 29,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "사조그룹주",
+    "chg": -0.33,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환율(달러 약세) 관련주",
+    "chg": -0.33,
+    "up": 9,
+    "down": 20,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코로나치료제2022",
+    "chg": -0.33,
+    "up": 4,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "카지노 관련주",
+    "chg": -0.33,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "항공주",
+    "chg": -0.34,
+    "up": 3,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(보험)",
+    "chg": -0.34,
+    "up": 2,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환율하락수혜주",
+    "chg": -0.34,
+    "up": 5,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "다우기술그룹주",
+    "chg": -0.34,
+    "up": 5,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "모바일게임 관련주",
+    "chg": -0.34,
+    "up": 7,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "피팅/밸브",
+    "chg": -0.35,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "네옴시티 관련주",
+    "chg": -0.36,
+    "up": 8,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(의료정밀)",
+    "chg": -0.36,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지·자율주행",
+    "chg": -0.36,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AIIB 관련주",
+    "chg": -0.36,
+    "up": 5,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "은행/보험 관련주",
+    "chg": -0.37,
+    "up": 10,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "플랜트 기자재 관련주",
+    "chg": -0.37,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "갤럭시(방수방열)관련주",
+    "chg": -0.37,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "K-뉴딜지수",
+    "chg": -0.37,
+    "up": 12,
+    "down": 26,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "건설기계 관련주",
+    "chg": -0.38,
+    "up": 9,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IPTV 관련주",
+    "chg": -0.38,
+    "up": 7,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "보험(생명보험)",
+    "chg": -0.39,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "카카오그룹주",
+    "chg": -0.39,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "황사관련주",
+    "chg": -0.39,
+    "up": 3,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자동차경량화관련주",
+    "chg": -0.39,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ETF 섹터",
+    "chg": -0.39,
+    "up": 7,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인플레이션 관련주",
+    "chg": -0.39,
+    "up": 18,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(서비스)",
+    "chg": -0.4,
+    "up": 6,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "일동제약그룹주",
+    "chg": -0.4,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환율(달러 강세) 관련주",
+    "chg": -0.4,
+    "up": 5,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "해상 풍력발전 관련주",
+    "chg": -0.4,
+    "up": 7,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "여름 관련주",
+    "chg": -0.4,
+    "up": 15,
+    "down": 19,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "건강관리 관련주",
+    "chg": -0.4,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "게임주",
+    "chg": -0.4,
+    "up": 14,
+    "down": 24,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "MLCC(콘덴서)",
+    "chg": -0.4,
+    "up": 5,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중국소비관련주",
+    "chg": -0.41,
+    "up": 54,
+    "down": 95,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "리모델링/인테리어 관련주",
+    "chg": -0.41,
+    "up": 6,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "진단키트 관련주",
+    "chg": -0.41,
+    "up": 12,
+    "down": 27,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대북송전 관련주",
+    "chg": -0.41,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인도 ETF",
+    "chg": -0.42,
+    "up": 1,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "미디어 콘텐츠",
+    "chg": -0.42,
+    "up": 9,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "백화점",
+    "chg": -0.42,
+    "up": 3,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "핵융합 관련주",
+    "chg": -0.42,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "음압병실 관련주",
+    "chg": -0.42,
+    "up": 1,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "엔젤산업 관련주",
+    "chg": -0.42,
+    "up": 8,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "광학기기 관련주",
+    "chg": -0.42,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "엔화 약세 수혜주",
+    "chg": -0.42,
+    "up": 5,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "플랜트업체",
+    "chg": -0.42,
+    "up": 4,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전력 반도체",
+    "chg": -0.43,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "리비안 관련주",
+    "chg": -0.43,
+    "up": 6,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "디지털콘텐츠 관련주",
+    "chg": -0.43,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(종이/목재)",
+    "chg": -0.43,
+    "up": 2,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "현대중공업그룹주",
+    "chg": -0.43,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "HD현대 그룹주",
+    "chg": -0.43,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LCD장비 관련주",
+    "chg": -0.44,
+    "up": 2,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "정신건강",
+    "chg": -0.44,
+    "up": 3,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "금융자동화기기 관련주",
+    "chg": -0.45,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "일본 경제보복 관련주",
+    "chg": -0.45,
+    "up": 33,
+    "down": 52,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오폴리머 관련주",
+    "chg": -0.45,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "구충제 관련주",
+    "chg": -0.45,
+    "up": 6,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환율(원화 강세) 관련주",
+    "chg": -0.45,
+    "up": 11,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "공기청정기 관련주",
+    "chg": -0.46,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "임플란트 관련주",
+    "chg": -0.46,
+    "up": 4,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "한화그룹주",
+    "chg": -0.46,
+    "up": 5,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대형 엔터주",
+    "chg": -0.47,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "슈퍼박테리아",
+    "chg": -0.48,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "트럼프 정책 수혜주",
+    "chg": -0.48,
+    "up": 4,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "모듈러주택 관련주",
+    "chg": -0.48,
+    "up": 6,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(유틸리티)",
+    "chg": -0.48,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대유위니아",
+    "chg": -0.49,
+    "up": 0,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "디즈니플러스",
+    "chg": -0.49,
+    "up": 5,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "그린홈 정책 관련주",
+    "chg": -0.49,
+    "up": 2,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "원전 관련주",
+    "chg": -0.5,
+    "up": 9,
+    "down": 32,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "동국제강그룹",
+    "chg": -0.5,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "콜드체인(저온 유통)",
+    "chg": -0.5,
+    "up": 5,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "IPTV셋톱박스",
+    "chg": -0.52,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "크라운",
+    "chg": -0.52,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "컴퓨터서비스",
+    "chg": -0.52,
+    "up": 0,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "한화에어로스페이스 관련주",
+    "chg": -0.52,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "싸이월드",
+    "chg": -0.53,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "보안관련주",
+    "chg": -0.53,
+    "up": 8,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "일본 경제보복 피해주",
+    "chg": -0.53,
+    "up": 4,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "엔터 4사",
+    "chg": -0.54,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "강관 관련주",
+    "chg": -0.55,
+    "up": 6,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "제약주",
+    "chg": -0.55,
+    "up": 32,
+    "down": 74,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "애플페이 관련주",
+    "chg": -0.55,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태양전지(박막형) 관련주",
+    "chg": -0.56,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "여행레저관련주",
+    "chg": -0.56,
+    "up": 4,
+    "down": 20,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "덱사메타손 관련주",
+    "chg": -0.56,
+    "up": 3,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "물(수자원)관련주",
+    "chg": -0.57,
+    "up": 6,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "개성공단 관련주",
+    "chg": -0.57,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "화장지관련주",
+    "chg": -0.57,
+    "up": 1,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "트럼프 정책 피해주",
+    "chg": -0.57,
+    "up": 3,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "조선주",
+    "chg": -0.57,
+    "up": 4,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "여행/카지노 관련주",
+    "chg": -0.58,
+    "up": 2,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지 음극재",
+    "chg": -0.58,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "송유/가스관관련주",
+    "chg": -0.58,
+    "up": 5,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "남북경협관련주",
+    "chg": -0.58,
+    "up": 13,
+    "down": 19,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "퀀텀에너지주",
+    "chg": -0.59,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "디지털음원관련주",
+    "chg": -0.59,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "우유주",
+    "chg": -0.59,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "에너지장비 및 서비스",
+    "chg": -0.59,
+    "up": 6,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체후공정관련주",
+    "chg": -0.6,
+    "up": 4,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "방역 및 백신 관련주",
+    "chg": -0.6,
+    "up": 8,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "원자력 대형주",
+    "chg": -0.6,
+    "up": 1,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "국민성장펀드 수혜주",
+    "chg": -0.6,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "친환경 도로 관련주",
+    "chg": -0.6,
+    "up": 2,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "반도체 IP/디자인하우스",
+    "chg": -0.61,
+    "up": 1,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소캠(SOCAMM)",
+    "chg": -0.61,
+    "up": 4,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유틸리티 관련주",
+    "chg": -0.61,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유리기판 관련주",
+    "chg": -0.61,
+    "up": 9,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "조류독감 관련주",
+    "chg": -0.62,
+    "up": 8,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유아용품·콘텐츠관련주",
+    "chg": -0.62,
+    "up": 6,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "동원그룹주",
+    "chg": -0.62,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "그래핀 관련주",
+    "chg": -0.62,
+    "up": 6,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "방위산업 대형주",
+    "chg": -0.62,
+    "up": 2,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "초전도체 관련주",
+    "chg": -0.63,
+    "up": 5,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "치매 치료제 관련주",
+    "chg": -0.63,
+    "up": 3,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "물산업관련(배관)",
+    "chg": -0.64,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "조선기자재",
+    "chg": -0.64,
+    "up": 8,
+    "down": 22,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "mRNA",
+    "chg": -0.65,
+    "up": 6,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태양광(잉곳/웨이퍼)관련주",
+    "chg": -0.65,
+    "up": 0,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코리아 밸류업(커뮤니케이션)",
+    "chg": -0.65,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "에스엠관련주",
+    "chg": -0.65,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "폐렴(마이코플라스마)",
+    "chg": -0.65,
+    "up": 4,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스푸트니크",
+    "chg": -0.65,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "3D프린터 관련주",
+    "chg": -0.66,
+    "up": 6,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "기계 관련주",
+    "chg": -0.66,
+    "up": 29,
+    "down": 63,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "지진관련주(내진설계)",
+    "chg": -0.67,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중소형엔터주",
+    "chg": -0.67,
+    "up": 3,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "OLED소재",
+    "chg": -0.67,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "풍력발전 관련주",
+    "chg": -0.68,
+    "up": 14,
+    "down": 27,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "음원/음반 관련주",
+    "chg": -0.68,
+    "up": 4,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스레드관련주",
+    "chg": -0.69,
+    "up": 3,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "환율상승수혜주",
+    "chg": -0.69,
+    "up": 10,
+    "down": 21,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ASIC(주문형 반도체)",
+    "chg": -0.69,
+    "up": 4,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "마이코플라즈마 폐렴",
+    "chg": -0.69,
+    "up": 4,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비료관련주",
+    "chg": -0.69,
+    "up": 4,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인공태양관련주",
+    "chg": -0.7,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(음식료)",
+    "chg": -0.7,
+    "up": 9,
+    "down": 17,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "지카바이러스 관련주",
+    "chg": -0.7,
+    "up": 5,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코로나19 관련주",
+    "chg": -0.7,
+    "up": 31,
+    "down": 71,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "뉴럴링크",
+    "chg": -0.71,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기 장비 관련주",
+    "chg": -0.72,
+    "up": 8,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "기본주택",
+    "chg": -0.72,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "애그플레이션(농기계)",
+    "chg": -0.72,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "수산주",
+    "chg": -0.72,
+    "up": 2,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스테이블코인 관련주",
+    "chg": -0.72,
+    "up": 3,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전고체배터리",
+    "chg": -0.73,
+    "up": 7,
+    "down": 21,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "나노-탄소나노튜브 관련주",
+    "chg": -0.73,
+    "up": 3,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "세종시 관련주",
+    "chg": -0.74,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ESS(에너지저장시스템)관련",
+    "chg": -0.74,
+    "up": 12,
+    "down": 22,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "교육/온라인교육 관련주",
+    "chg": -0.75,
+    "up": 8,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "SSD 관련주",
+    "chg": -0.75,
+    "up": 4,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "디지털영상저장장치",
+    "chg": -0.75,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중동 리스크 관련주",
+    "chg": -0.76,
+    "up": 7,
+    "down": 29,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "NI(네트워크통합)관련주",
+    "chg": -0.76,
+    "up": 4,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "신종플루 관련주",
+    "chg": -0.77,
+    "up": 5,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태양광(폴리실리콘)관련주",
+    "chg": -0.78,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "애경그룹",
+    "chg": -0.78,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AI챗봇 관련주",
+    "chg": -0.78,
+    "up": 19,
+    "down": 31,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "롯데그룹주",
+    "chg": -0.79,
+    "up": 3,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "의료기기",
+    "chg": -0.79,
+    "up": 10,
+    "down": 20,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "하수처리 관련주",
+    "chg": -0.79,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "후쿠시마 오염수 관련주",
+    "chg": -0.79,
+    "up": 5,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "건축자재 관련주",
+    "chg": -0.8,
+    "up": 14,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "맥신관련주",
+    "chg": -0.8,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "원격검침관련주",
+    "chg": -0.8,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오베터 관련주",
+    "chg": -0.8,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "항공기 부품 관련주",
+    "chg": -0.81,
+    "up": 3,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오신약 관련주",
+    "chg": -0.81,
+    "up": 4,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "여행주",
+    "chg": -0.81,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "쇼핑관련주",
+    "chg": -0.82,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "화장품주",
+    "chg": -0.82,
+    "up": 18,
+    "down": 53,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "광케이블 관련주",
+    "chg": -0.82,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "한진그룹주",
+    "chg": -0.83,
+    "up": 2,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "엔비디아수혜주",
+    "chg": -0.83,
+    "up": 3,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오인식(생체인식)",
+    "chg": -0.83,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "출산장려정책 관련주",
+    "chg": -0.83,
+    "up": 6,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코리아 밸류업(산업재)",
+    "chg": -0.83,
+    "up": 4,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "조선/ LNG선 관련주",
+    "chg": -0.84,
+    "up": 7,
+    "down": 24,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태영그룹",
+    "chg": -0.84,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "의류주",
+    "chg": -0.84,
+    "up": 6,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "식품주",
+    "chg": -0.84,
+    "up": 11,
+    "down": 20,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "종합상사",
+    "chg": -0.85,
+    "up": 2,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "MSCI 관련주",
+    "chg": -0.86,
+    "up": 6,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "저PBR/원자력발전 관련주",
+    "chg": -0.86,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "철강금속",
+    "chg": -0.86,
+    "up": 17,
+    "down": 44,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "위안화절상 수혜주",
+    "chg": -0.86,
+    "up": 1,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중고차 관련주",
+    "chg": -0.86,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "T-50 관련주",
+    "chg": -0.86,
+    "up": 1,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "라면관련주",
+    "chg": -0.87,
+    "up": 3,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "영풍",
+    "chg": -0.88,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "엠폭스(원숭이두창) 관련주",
+    "chg": -0.88,
+    "up": 4,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "렘데시비르 관련주",
+    "chg": -0.89,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "수술용 로봇",
+    "chg": -0.89,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "우선주(중소형)",
+    "chg": -0.89,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "JW그룹주",
+    "chg": -0.9,
+    "up": 1,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(유통)",
+    "chg": -0.91,
+    "up": 2,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "보험(손해보험)",
+    "chg": -0.91,
+    "up": 1,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "SOC(사회간접자본) 관련주",
+    "chg": -0.91,
+    "up": 12,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "그린뉴딜 관련주",
+    "chg": -0.92,
+    "up": 4,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "업종(의약품)",
+    "chg": -0.92,
+    "up": 11,
+    "down": 43,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전해액 관련주",
+    "chg": -0.92,
+    "up": 2,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "태블릿PC관련주",
+    "chg": -0.92,
+    "up": 8,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "K뉴딜 배터리",
+    "chg": -0.94,
+    "up": 1,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "콘텐츠 관련주",
+    "chg": -0.94,
+    "up": 7,
+    "down": 24,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전력설비",
+    "chg": -0.94,
+    "up": 10,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "행정도시이전관련주",
+    "chg": -0.95,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "넥센그룹주",
+    "chg": -0.96,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지 전고체",
+    "chg": -0.97,
+    "up": 7,
+    "down": 20,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인터넷전화(VoIP)",
+    "chg": -0.98,
+    "up": 3,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기차 화재 관련주",
+    "chg": -0.98,
+    "up": 7,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비만치료제",
+    "chg": -0.98,
+    "up": 7,
+    "down": 22,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인식기술(음성,동작,지문)",
+    "chg": -0.99,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전선/전력설비 관련주",
+    "chg": -0.99,
+    "up": 9,
+    "down": 17,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "마이크로바이옴",
+    "chg": -1.0,
+    "up": 5,
+    "down": 12,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "주조업체",
+    "chg": -1.0,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "항공사(대형)",
+    "chg": -1.01,
+    "up": 0,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "저출생 관련주",
+    "chg": -1.01,
+    "up": 9,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "간편식/배송",
+    "chg": -1.02,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "보톡스 관련주",
+    "chg": -1.02,
+    "up": 4,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자동차 연비규제강화 관련주",
+    "chg": -1.02,
+    "up": 3,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "배당성향 40% 이상 기업",
+    "chg": -1.02,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "액침냉각 관련주",
+    "chg": -1.03,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오관련주",
+    "chg": -1.03,
+    "up": 45,
+    "down": 116,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "자원개발(대기업)",
+    "chg": -1.03,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LNG관련주",
+    "chg": -1.03,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "웅진그룹주",
+    "chg": -1.04,
+    "up": 1,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대왕고래",
+    "chg": -1.04,
+    "up": 1,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "독감·코로나 등 감염병",
+    "chg": -1.06,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지 장비주",
+    "chg": -1.06,
+    "up": 8,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스마트하이웨이 관련주",
+    "chg": -1.06,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기차 배터리 관련주",
+    "chg": -1.06,
+    "up": 1,
+    "down": 19,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "U-헬스케어의료기기 관련주",
+    "chg": -1.07,
+    "up": 3,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "갤럭시(메탈케이스)관련주",
+    "chg": -1.08,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "시멘트주",
+    "chg": -1.08,
+    "up": 2,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "원숭이두창주",
+    "chg": -1.08,
+    "up": 2,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "정유·가스주",
+    "chg": -1.09,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "치매관련주",
+    "chg": -1.09,
+    "up": 9,
+    "down": 28,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유전자 치료제 관련주",
+    "chg": -1.09,
+    "up": 6,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "원자력(UAE컨소시엄)관련주",
+    "chg": -1.1,
+    "up": 1,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "원전 해체 관련주",
+    "chg": -1.1,
+    "up": 3,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "제과류",
+    "chg": -1.11,
+    "up": 1,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "피부 미용",
+    "chg": -1.12,
+    "up": 3,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "KT&G그룹주",
+    "chg": -1.12,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "KISCO홀딩스",
+    "chg": -1.13,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "종전선언관련주",
+    "chg": -1.13,
+    "up": 6,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코로나19 (혈장치료) 관련",
+    "chg": -1.13,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "제약바이오주",
+    "chg": -1.15,
+    "up": 21,
+    "down": 76,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비츠로그룹주",
+    "chg": -1.17,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코스닥 기술성장기업",
+    "chg": -1.18,
+    "up": 29,
+    "down": 53,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "지역화폐",
+    "chg": -1.18,
+    "up": 1,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "GS그룹주",
+    "chg": -1.19,
+    "up": 1,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "영화 관련주",
+    "chg": -1.19,
+    "up": 2,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "국내상장중국기업",
+    "chg": -1.19,
+    "up": 3,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "K 푸드",
+    "chg": -1.2,
+    "up": 3,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전기차 관련주",
+    "chg": -1.21,
+    "up": 15,
+    "down": 32,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "노인복지 관련주",
+    "chg": -1.23,
+    "up": 10,
+    "down": 20,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중국기업관련주",
+    "chg": -1.23,
+    "up": 3,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "STX그룹주",
+    "chg": -1.23,
+    "up": 0,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "인공지능 관련주",
+    "chg": -1.23,
+    "up": 13,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "연예기획",
+    "chg": -1.24,
+    "up": 0,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "미중 무역분쟁 수혜주",
+    "chg": -1.24,
+    "up": 16,
+    "down": 29,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "하이브리드카관련주",
+    "chg": -1.25,
+    "up": 6,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "흑연 관련주",
+    "chg": -1.25,
+    "up": 3,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "백신주",
+    "chg": -1.26,
+    "up": 4,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "생수 관련주",
+    "chg": -1.27,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "정유주",
+    "chg": -1.27,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "AACR",
+    "chg": -1.27,
+    "up": 3,
+    "down": 16,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "보험주",
+    "chg": -1.29,
+    "up": 2,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "나노-필름 관련주",
+    "chg": -1.29,
+    "up": 1,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "빗썸/코인원",
+    "chg": -1.32,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오시밀러 관련주",
+    "chg": -1.32,
+    "up": 6,
+    "down": 25,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전자상거래관련주",
+    "chg": -1.33,
+    "up": 3,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "호텔",
+    "chg": -1.34,
+    "up": 0,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유전자 관련 성장 기대주",
+    "chg": -1.35,
+    "up": 1,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "K뉴딜 바이오",
+    "chg": -1.36,
+    "up": 1,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지·전기차 관련주",
+    "chg": -1.36,
+    "up": 14,
+    "down": 35,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "폐배터리",
+    "chg": -1.39,
+    "up": 8,
+    "down": 21,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지 주도주",
+    "chg": -1.39,
+    "up": 1,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중소형화장품",
+    "chg": -1.4,
+    "up": 1,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소금 관련주",
+    "chg": -1.4,
+    "up": 3,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ASCO(미국임상종양학회)",
+    "chg": -1.41,
+    "up": 3,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "테마파크관련",
+    "chg": -1.43,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "PC및주변기기관련주",
+    "chg": -1.43,
+    "up": 2,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "첨생법 관련주",
+    "chg": -1.43,
+    "up": 2,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지 배터리",
+    "chg": -1.44,
+    "up": 0,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유비쿼터스관련주",
+    "chg": -1.44,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코리아 밸류업(헬스케어)",
+    "chg": -1.44,
+    "up": 1,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "CDMO(위탁개발생산)",
+    "chg": -1.45,
+    "up": 1,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "동작인식관련주",
+    "chg": -1.45,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "조선 대형주",
+    "chg": -1.46,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대형바이오",
+    "chg": -1.47,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "백신여권 관련주",
+    "chg": -1.48,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코리아 밸류업(소재·에너지)",
+    "chg": -1.48,
+    "up": 1,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코스모그룹주",
+    "chg": -1.49,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "양극재관련주",
+    "chg": -1.49,
+    "up": 1,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LFP관련주",
+    "chg": -1.5,
+    "up": 1,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코스닥 150 편입 종목",
+    "chg": -1.5,
+    "up": 5,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "CMO 관련주",
+    "chg": -1.51,
+    "up": 1,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "녹십자그룹주",
+    "chg": -1.55,
+    "up": 0,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "수처리 부품/시스템 관련주",
+    "chg": -1.56,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "국내 코로나 백신",
+    "chg": -1.57,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "아모레그룹주",
+    "chg": -1.58,
+    "up": 1,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LS그룹주",
+    "chg": -1.6,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "백신관련주",
+    "chg": -1.62,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ADC(항체약물접합제)",
+    "chg": -1.63,
+    "up": 1,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "탈모관련주",
+    "chg": -1.64,
+    "up": 5,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "원자재 관련주",
+    "chg": -1.64,
+    "up": 10,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "나노-바이오 관련주",
+    "chg": -1.64,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전선주",
+    "chg": -1.65,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "콜마 그룹",
+    "chg": -1.65,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "경기방어주",
+    "chg": -1.66,
+    "up": 2,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "방사선 관련주",
+    "chg": -1.67,
+    "up": 4,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "줄기세포관련주",
+    "chg": -1.67,
+    "up": 5,
+    "down": 18,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "도시재생",
+    "chg": -1.67,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "네트워크장비 관련주",
+    "chg": -1.67,
+    "up": 5,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "에코프로그룹",
+    "chg": -1.69,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "모더나 관련주",
+    "chg": -1.71,
+    "up": 1,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "시멘트/레미콘 관련주",
+    "chg": -1.71,
+    "up": 4,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "연료전지 관련주",
+    "chg": -1.72,
+    "up": 3,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오",
+    "chg": -1.73,
+    "up": 2,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오텍",
+    "chg": -1.74,
+    "up": 2,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지 소재주",
+    "chg": -1.75,
+    "up": 1,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "U-헬스케어 관련주",
+    "chg": -1.76,
+    "up": 5,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "호반 그룹주",
+    "chg": -1.77,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "블리자드관련주",
+    "chg": -1.79,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "소비재",
+    "chg": -1.81,
+    "up": 0,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "대웅그룹주",
+    "chg": -1.83,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비금속광물 관련주",
+    "chg": -1.83,
+    "up": 8,
+    "down": 13,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지 셀3사",
+    "chg": -1.86,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "의료AI",
+    "chg": -1.94,
+    "up": 6,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지 소재/장비주",
+    "chg": -1.97,
+    "up": 8,
+    "down": 39,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2차전지 대표주",
+    "chg": -1.98,
+    "up": 0,
+    "down": 7,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "셀트리온주",
+    "chg": -2.0,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "바이오진단장비 관련주",
+    "chg": -2.01,
+    "up": 2,
+    "down": 9,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "프린트부품 관련주",
+    "chg": -2.02,
+    "up": 1,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "LG에너지솔루션관련주",
+    "chg": -2.06,
+    "up": 2,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "포스코그룹주",
+    "chg": -2.07,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "아이핀 관련주",
+    "chg": -2.07,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "델타변이치료제",
+    "chg": -2.08,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "디지털헬스 관련주",
+    "chg": -2.08,
+    "up": 4,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "홈쇼핑주",
+    "chg": -2.09,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코리아 밸류업(필수소비재)",
+    "chg": -2.13,
+    "up": 0,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "제대혈관련주",
+    "chg": -2.15,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "비철금속",
+    "chg": -2.17,
+    "up": 10,
+    "down": 24,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "면역항암제",
+    "chg": -2.22,
+    "up": 3,
+    "down": 23,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "ASCO 주목 기업",
+    "chg": -2.23,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "프린터관련주",
+    "chg": -2.24,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼성SDI관련주",
+    "chg": -2.27,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "중국 영화시장 진출 기업",
+    "chg": -2.28,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "니켈 관련주",
+    "chg": -2.28,
+    "up": 2,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "리튬 관련주",
+    "chg": -2.3,
+    "up": 3,
+    "down": 14,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "이수그룹주",
+    "chg": -2.38,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "양자암호 관련주",
+    "chg": -2.39,
+    "up": 8,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "구리관련주",
+    "chg": -2.43,
+    "up": 1,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "원격의료/비대면진료",
+    "chg": -2.44,
+    "up": 2,
+    "down": 21,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "체육복표관련주",
+    "chg": -2.46,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "폐기물 관련주",
+    "chg": -2.48,
+    "up": 6,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "혈장치료",
+    "chg": -2.56,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "전구체 관련주",
+    "chg": -2.6,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "양자 컴퓨터 관련주",
+    "chg": -2.64,
+    "up": 2,
+    "down": 10,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "세포치료제관련",
+    "chg": -2.65,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "OCI 그룹주",
+    "chg": -2.65,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "경영권 분쟁 관련주",
+    "chg": -2.66,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "코비박",
+    "chg": -2.69,
+    "up": 0,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "빙과주",
+    "chg": -2.71,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "나트륨이온 배터리",
+    "chg": -2.99,
+    "up": 1,
+    "down": 8,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "유심",
+    "chg": -3.05,
+    "up": 1,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "미용기기 관련주",
+    "chg": -3.06,
+    "up": 5,
+    "down": 15,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "딥시크",
+    "chg": -3.19,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "2026 신규상장주",
+    "chg": -3.22,
+    "up": 6,
+    "down": 34,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "페라이트 관련주",
+    "chg": -3.28,
+    "up": 3,
+    "down": 11,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "분자진단관련주",
+    "chg": -3.71,
+    "up": 0,
+    "down": 6,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "스마트카드 관련주",
+    "chg": -3.99,
+    "up": 0,
+    "down": 3,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "페라이트/희토류 관련주",
+    "chg": -4.44,
+    "up": 3,
+    "down": 20,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "삼화그룹주",
+    "chg": -4.99,
+    "up": 1,
+    "down": 2,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "희귀금속(희토류)관련",
+    "chg": -5.32,
+    "up": 1,
+    "down": 18,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "U-헬스케어의료정보솔루션관련",
+    "chg": -6.01,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시"
+   },
+   {
+    "name": "요소수",
+    "chg": -7.2,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시"
+   }
+  ],
+  "selected": [
+   {
+    "name": "지능형로봇관련주",
+    "chg": 12.55,
+    "up": 11,
+    "down": 8,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 15,
+    "n_valid": 15,
+    "n_up_kis": 9,
+    "n_down_kis": 5,
+    "chg_kis_avg": 4.22,
+    "theme_value_eok": 4794.28,
+    "usual_leaders": [
+     {
+      "code": "018260",
+      "name": "삼성에스디에스",
+      "avg_value20_eok": 1685.32,
+      "mktcap_eok": 236692.0,
+      "chg": 5.52
+     },
+     {
+      "code": "066570",
+      "name": "LG전자",
+      "avg_value20_eok": 1276.81,
+      "mktcap_eok": 288562.0,
+      "chg": 5.52
+     },
+     {
+      "code": "108490",
+      "name": "로보티즈",
+      "avg_value20_eok": 816.58,
+      "mktcap_eok": 38952.0,
+      "chg": 1.92
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [
+     {
+      "code": "018260",
+      "name": "삼성에스디에스",
+      "chg": 5.52,
+      "value_prev_eok": 2190.25,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "066570",
+      "name": "LG전자",
+      "chg": 5.52,
+      "value_prev_eok": 1798.67,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "043710",
+      "name": "코스리거글로벌",
+      "chg": 20.29,
+      "value_prev_eok": 27.99,
+      "basis": "상승률 1위"
+     }
+    ],
+    "members": [
+     {
+      "code": "018260",
+      "name": "삼성에스디에스",
+      "kind": "주식",
+      "prev_close": 306000,
+      "chg": 5.52,
+      "value_prev_eok": 2190.25,
+      "avg_value20_eok": 1685.32,
+      "note": null
+     },
+     {
+      "code": "066570",
+      "name": "LG전자",
+      "kind": "주식",
+      "prev_close": 177800,
+      "chg": 5.52,
+      "value_prev_eok": 1798.67,
+      "avg_value20_eok": 1276.81,
+      "note": null
+     },
+     {
+      "code": "108490",
+      "name": "로보티즈",
+      "kind": "주식",
+      "prev_close": 265500,
+      "chg": 1.92,
+      "value_prev_eok": 345.22,
+      "avg_value20_eok": 816.58,
+      "note": null
+     },
+     {
+      "code": "032820",
+      "name": "우리기술",
+      "kind": "주식",
+      "prev_close": 8230,
+      "chg": 1.23,
+      "value_prev_eok": 152.03,
+      "avg_value20_eok": 194.85,
+      "note": null
+     },
+     {
+      "code": "090710",
+      "name": "휴림로봇",
+      "kind": "주식",
+      "prev_close": 6660,
+      "chg": -0.6,
+      "value_prev_eok": 96.2,
+      "avg_value20_eok": 358.47,
+      "note": null
+     },
+     {
+      "code": "475400",
+      "name": "씨메스로보틱스",
+      "kind": "주식",
+      "prev_close": 25100,
+      "chg": 6.36,
+      "value_prev_eok": 54.21,
+      "avg_value20_eok": 65.64,
+      "note": null
+     },
+     {
+      "code": "347860",
+      "name": "알체라",
+      "kind": "주식",
+      "prev_close": 1425,
+      "chg": 18.55,
+      "value_prev_eok": 37.06,
+      "avg_value20_eok": 5.27,
+      "note": null
+     },
+     {
+      "code": "420610",
+      "name": "인텔리빅스",
+      "kind": "주식",
+      "prev_close": 10540,
+      "chg": -0.85,
+      "value_prev_eok": 35.45,
+      "avg_value20_eok": 141.98,
+      "note": null
+     },
+     {
+      "code": "043710",
+      "name": "코스리거글로벌",
+      "kind": "주식",
+      "prev_close": 4625,
+      "chg": 20.29,
+      "value_prev_eok": 27.99,
+      "avg_value20_eok": 2.09,
+      "note": null
+     },
+     {
+      "code": "056080",
+      "name": "유진로봇",
+      "kind": "주식",
+      "prev_close": 8000,
+      "chg": -0.74,
+      "value_prev_eok": 20.91,
+      "avg_value20_eok": 99.23,
+      "note": null
+     },
+     {
+      "code": "321820",
+      "name": "아티스트컴퍼니",
+      "kind": "주식",
+      "prev_close": 4460,
+      "chg": 12.34,
+      "value_prev_eok": 17.88,
+      "avg_value20_eok": 5.44,
+      "note": null
+     },
+     {
+      "code": "053350",
+      "name": "이니텍",
+      "kind": "주식",
+      "prev_close": 4800,
+      "chg": -4.95,
+      "value_prev_eok": 7.53,
+      "avg_value20_eok": 14.26,
+      "note": null
+     },
+     {
+      "code": "010820",
+      "name": "퍼스텍",
+      "kind": "주식",
+      "prev_close": 4410,
+      "chg": -1.56,
+      "value_prev_eok": 7.25,
+      "avg_value20_eok": 10.96,
+      "note": null
+     },
+     {
+      "code": "066430",
+      "name": "아이로보틱스",
+      "kind": "주식",
+      "prev_close": 2015,
+      "chg": 0.25,
+      "value_prev_eok": 3.63,
+      "avg_value20_eok": 43.26,
+      "note": null
+     },
+     {
+      "code": "030350",
+      "name": "드래곤플라이",
+      "kind": "주식",
+      "prev_close": 973,
+      "chg": 0.0,
+      "value_prev_eok": 0.0,
+      "avg_value20_eok": 0.0,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "휴머니젠관련주",
+    "chg": 11.5,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 3,
+    "n_valid": 3,
+    "n_up_kis": 3,
+    "n_down_kis": 0,
+    "chg_kis_avg": 11.5,
+    "theme_value_eok": 25.81,
+    "usual_leaders": [],
+    "usual_note": "평소 대장 부족: 20일 평균 거래대금 10억원 이상 0종목(필요 2) → 섹터 3 후보 제외",
+    "prev_leaders": [
+     {
+      "code": "123840",
+      "name": "뉴온",
+      "chg": 29.73,
+      "value_prev_eok": 25.56,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "200230",
+      "name": "텔콘RF제약",
+      "chg": 3.7,
+      "value_prev_eok": 0.24,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "123840",
+      "name": "뉴온",
+      "kind": "주식",
+      "prev_close": 2090,
+      "chg": 29.73,
+      "value_prev_eok": 25.56,
+      "avg_value20_eok": 5.99,
+      "note": null
+     },
+     {
+      "code": "200230",
+      "name": "텔콘RF제약",
+      "kind": "주식",
+      "prev_close": 1935,
+      "chg": 3.7,
+      "value_prev_eok": 0.24,
+      "avg_value20_eok": 0.21,
+      "note": null
+     },
+     {
+      "code": "042040",
+      "name": "케이피엠테크",
+      "kind": "주식",
+      "prev_close": 4230,
+      "chg": 1.08,
+      "value_prev_eok": 0.01,
+      "avg_value20_eok": 0.14,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "피지컬 AI/휴머노이드 로봇",
+    "chg": 6.95,
+    "up": 32,
+    "down": 9,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 39,
+    "n_valid": 39,
+    "n_up_kis": 31,
+    "n_down_kis": 7,
+    "chg_kis_avg": 2.85,
+    "theme_value_eok": 36622.6,
+    "usual_leaders": [
+     {
+      "code": "005930",
+      "name": "삼성전자",
+      "avg_value20_eok": 31952.23,
+      "mktcap_eok": 10739614.0,
+      "chg": 1.6
+     },
+     {
+      "code": "005380",
+      "name": "현대차",
+      "avg_value20_eok": 2056.01,
+      "mktcap_eok": 664318.0,
+      "chg": 3.16
+     },
+     {
+      "code": "012330",
+      "name": "현대모비스",
+      "avg_value20_eok": 1614.11,
+      "mktcap_eok": 413624.0,
+      "chg": 3.6
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [
+     {
+      "code": "005930",
+      "name": "삼성전자",
+      "chg": 1.6,
+      "value_prev_eok": 22429.78,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "005380",
+      "name": "현대차",
+      "chg": 3.16,
+      "value_prev_eok": 4230.49,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "347860",
+      "name": "알체라",
+      "chg": 18.55,
+      "value_prev_eok": 37.06,
+      "basis": "상승률 1위"
+     }
+    ],
+    "members": [
+     {
+      "code": "005930",
+      "name": "삼성전자",
+      "kind": "주식",
+      "prev_close": 183700,
+      "chg": 1.6,
+      "value_prev_eok": 22429.78,
+      "avg_value20_eok": 31952.23,
+      "note": null
+     },
+     {
+      "code": "005380",
+      "name": "현대차",
+      "kind": "주식",
+      "prev_close": 326500,
+      "chg": 3.16,
+      "value_prev_eok": 4230.49,
+      "avg_value20_eok": 2056.01,
+      "note": null
+     },
+     {
+      "code": "066570",
+      "name": "LG전자",
+      "kind": "주식",
+      "prev_close": 177800,
+      "chg": 5.52,
+      "value_prev_eok": 1798.67,
+      "avg_value20_eok": 1276.81,
+      "note": null
+     },
+     {
+      "code": "012330",
+      "name": "현대모비스",
+      "kind": "주식",
+      "prev_close": 460500,
+      "chg": 3.6,
+      "value_prev_eok": 1697.57,
+      "avg_value20_eok": 1614.11,
+      "note": null
+     },
+     {
+      "code": "307950",
+      "name": "현대오토에버",
+      "kind": "주식",
+      "prev_close": 500000,
+      "chg": 9.17,
+      "value_prev_eok": 1156.49,
+      "avg_value20_eok": 561.65,
+      "note": null
+     },
+     {
+      "code": "000270",
+      "name": "기아",
+      "kind": "주식",
+      "prev_close": 111500,
+      "chg": 1.46,
+      "value_prev_eok": 955.62,
+      "avg_value20_eok": 932.62,
+      "note": null
+     },
+     {
+      "code": "011070",
+      "name": "LG이노텍",
+      "kind": "주식",
+      "prev_close": 369000,
+      "chg": 7.42,
+      "value_prev_eok": 852.63,
+      "avg_value20_eok": 595.6,
+      "note": null
+     },
+     {
+      "code": "086280",
+      "name": "현대글로비스",
+      "kind": "주식",
+      "prev_close": 235000,
+      "chg": 1.51,
+      "value_prev_eok": 642.2,
+      "avg_value20_eok": 335.81,
+      "note": null
+     },
+     {
+      "code": "277810",
+      "name": "레인보우로보틱스",
+      "kind": "주식",
+      "prev_close": 536000,
+      "chg": 2.1,
+      "value_prev_eok": 496.65,
+      "avg_value20_eok": 1385.3,
+      "note": null
+     },
+     {
+      "code": "125490",
+      "name": "한라캐스트",
+      "kind": "주식",
+      "prev_close": 14740,
+      "chg": 5.59,
+      "value_prev_eok": 401.02,
+      "avg_value20_eok": 484.3,
+      "note": null
+     },
+     {
+      "code": "437730",
+      "name": "삼현",
+      "kind": "주식",
+      "prev_close": 77700,
+      "chg": 2.24,
+      "value_prev_eok": 370.31,
+      "avg_value20_eok": 927.19,
+      "note": null
+     },
+     {
+      "code": "108490",
+      "name": "로보티즈",
+      "kind": "주식",
+      "prev_close": 265500,
+      "chg": 1.92,
+      "value_prev_eok": 345.22,
+      "avg_value20_eok": 816.58,
+      "note": null
+     },
+     {
+      "code": "448900",
+      "name": "한국피아이엠",
+      "kind": "주식",
+      "prev_close": 86500,
+      "chg": 6.79,
+      "value_prev_eok": 283.7,
+      "avg_value20_eok": 370.72,
+      "note": null
+     },
+     {
+      "code": "290550",
+      "name": "디케이티",
+      "kind": "주식",
+      "prev_close": 30000,
+      "chg": 10.7,
+      "value_prev_eok": 235.12,
+      "avg_value20_eok": 199.22,
+      "note": null
+     },
+     {
+      "code": "471800",
+      "name": "에이엘로봇",
+      "kind": "주식",
+      "prev_close": 25300,
+      "chg": 2.02,
+      "value_prev_eok": 201.38,
+      "avg_value20_eok": 984.83,
+      "note": null
+     },
+     {
+      "code": "475400",
+      "name": "씨메스로보틱스",
+      "kind": "주식",
+      "prev_close": 25100,
+      "chg": 6.36,
+      "value_prev_eok": 54.21,
+      "avg_value20_eok": 65.64,
+      "note": null
+     },
+     {
+      "code": "389500",
+      "name": "에스비비테크",
+      "kind": "주식",
+      "prev_close": 48400,
+      "chg": 0.1,
+      "value_prev_eok": 53.2,
+      "avg_value20_eok": 84.86,
+      "note": null
+     },
+     {
+      "code": "022100",
+      "name": "포스코DX",
+      "kind": "주식",
+      "prev_close": 24400,
+      "chg": 2.95,
+      "value_prev_eok": 50.05,
+      "avg_value20_eok": 114.91,
+      "note": null
+     },
+     {
+      "code": "348340",
+      "name": "뉴로메카",
+      "kind": "주식",
+      "prev_close": 19220,
+      "chg": 2.84,
+      "value_prev_eok": 47.43,
+      "avg_value20_eok": 95.82,
+      "note": null
+     },
+     {
+      "code": "466100",
+      "name": "클로봇",
+      "kind": "주식",
+      "prev_close": 24450,
+      "chg": 0.82,
+      "value_prev_eok": 46.71,
+      "avg_value20_eok": 190.77,
+      "note": null
+     },
+     {
+      "code": "160190",
+      "name": "하이젠알앤엠",
+      "kind": "주식",
+      "prev_close": 29400,
+      "chg": 1.2,
+      "value_prev_eok": 44.91,
+      "avg_value20_eok": 144.03,
+      "note": null
+     },
+     {
+      "code": "011210",
+      "name": "현대위아",
+      "kind": "주식",
+      "prev_close": 55000,
+      "chg": 0.73,
+      "value_prev_eok": 41.29,
+      "avg_value20_eok": 44.13,
+      "note": null
+     },
+     {
+      "code": "347860",
+      "name": "알체라",
+      "kind": "주식",
+      "prev_close": 1425,
+      "chg": 18.55,
+      "value_prev_eok": 37.06,
+      "avg_value20_eok": 5.27,
+      "note": null
+     },
+     {
+      "code": "420610",
+      "name": "인텔리빅스",
+      "kind": "주식",
+      "prev_close": 10540,
+      "chg": -0.85,
+      "value_prev_eok": 35.45,
+      "avg_value20_eok": 141.98,
+      "note": null
+     },
+     {
+      "code": "477850",
+      "name": "마키나락스",
+      "kind": "주식",
+      "prev_close": 16950,
+      "chg": 0.0,
+      "value_prev_eok": 23.53,
+      "avg_value20_eok": 45.33,
+      "note": null
+     },
+     {
+      "code": "321820",
+      "name": "아티스트컴퍼니",
+      "kind": "주식",
+      "prev_close": 4460,
+      "chg": 12.34,
+      "value_prev_eok": 17.88,
+      "avg_value20_eok": 5.44,
+      "note": null
+     },
+     {
+      "code": "199430",
+      "name": "케이엔알시스템",
+      "kind": "주식",
+      "prev_close": 19080,
+      "chg": 0.95,
+      "value_prev_eok": 16.91,
+      "avg_value20_eok": 37.63,
+      "note": null
+     },
+     {
+      "code": "464080",
+      "name": "에스오에스랩",
+      "kind": "주식",
+      "prev_close": 9550,
+      "chg": -0.73,
+      "value_prev_eok": 11.68,
+      "avg_value20_eok": 35.45,
+      "note": null
+     },
+     {
+      "code": "459510",
+      "name": "나우로보틱스",
+      "kind": "주식",
+      "prev_close": 12220,
+      "chg": -1.13,
+      "value_prev_eok": 9.68,
+      "avg_value20_eok": 14.83,
+      "note": null
+     },
+     {
+      "code": "117730",
+      "name": "티로보틱스",
+      "kind": "주식",
+      "prev_close": 14170,
+      "chg": 0.07,
+      "value_prev_eok": 6.45,
+      "avg_value20_eok": 34.01,
+      "note": null
+     },
+     {
+      "code": "101170",
+      "name": "우림피티에스",
+      "kind": "주식",
+      "prev_close": 9870,
+      "chg": 2.07,
+      "value_prev_eok": 6.13,
+      "avg_value20_eok": 17.72,
+      "note": null
+     },
+     {
+      "code": "264450",
+      "name": "유비쿼스",
+      "kind": "주식",
+      "prev_close": 11160,
+      "chg": 0.81,
+      "value_prev_eok": 5.48,
+      "avg_value20_eok": 5.49,
+      "note": null
+     },
+     {
+      "code": "282880",
+      "name": "코윈로보틱스",
+      "kind": "주식",
+      "prev_close": 10920,
+      "chg": -1.09,
+      "value_prev_eok": 5.28,
+      "avg_value20_eok": 4.69,
+      "note": null
+     },
+     {
+      "code": "455900",
+      "name": "엔젤로보틱스",
+      "kind": "주식",
+      "prev_close": 20700,
+      "chg": -0.48,
+      "value_prev_eok": 4.46,
+      "avg_value20_eok": 14.91,
+      "note": null
+     },
+     {
+      "code": "140670",
+      "name": "알에스오토메이션",
+      "kind": "주식",
+      "prev_close": 8060,
+      "chg": -0.86,
+      "value_prev_eok": 2.88,
+      "avg_value20_eok": 9.23,
+      "note": null
+     },
+     {
+      "code": "286940",
+      "name": "롯데이노베이트",
+      "kind": "주식",
+      "prev_close": 19850,
+      "chg": 1.33,
+      "value_prev_eok": 1.97,
+      "avg_value20_eok": 5.26,
+      "note": null
+     },
+     {
+      "code": "000850",
+      "name": "화천기공",
+      "kind": "주식",
+      "prev_close": 33300,
+      "chg": 2.94,
+      "value_prev_eok": 1.67,
+      "avg_value20_eok": 2.27,
+      "note": null
+     },
+     {
+      "code": "432470",
+      "name": "케이엔에스",
+      "kind": "주식",
+      "prev_close": 8560,
+      "chg": -3.39,
+      "value_prev_eok": 0.83,
+      "avg_value20_eok": 2.15,
+      "note": null
+     },
+     {
+      "code": "061090",
+      "name": "세나테크놀로지",
+      "kind": "주식",
+      "prev_close": 30000,
+      "chg": 0.67,
+      "value_prev_eok": 0.61,
+      "avg_value20_eok": 2.09,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "전자파차단수혜주",
+    "chg": 6.68,
+    "up": 2,
+    "down": 1,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 3,
+    "n_valid": 3,
+    "n_up_kis": 2,
+    "n_down_kis": 1,
+    "chg_kis_avg": 6.68,
+    "theme_value_eok": 30.21,
+    "usual_leaders": [],
+    "usual_note": "평소 대장 부족: 20일 평균 거래대금 10억원 이상 0종목(필요 2) → 섹터 3 후보 제외",
+    "prev_leaders": [
+     {
+      "code": "043710",
+      "name": "코스리거글로벌",
+      "chg": 20.29,
+      "value_prev_eok": 27.99,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "032960",
+      "name": "동일기연",
+      "chg": 0.58,
+      "value_prev_eok": 0.27,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "043710",
+      "name": "코스리거글로벌",
+      "kind": "주식",
+      "prev_close": 4625,
+      "chg": 20.29,
+      "value_prev_eok": 27.99,
+      "avg_value20_eok": 2.09,
+      "note": null
+     },
+     {
+      "code": "000390",
+      "name": "SP삼화",
+      "kind": "주식",
+      "prev_close": 6070,
+      "chg": -0.82,
+      "value_prev_eok": 1.95,
+      "avg_value20_eok": 2.25,
+      "note": null
+     },
+     {
+      "code": "032960",
+      "name": "동일기연",
+      "kind": "주식",
+      "prev_close": 2620,
+      "chg": 0.58,
+      "value_prev_eok": 0.27,
+      "avg_value20_eok": 0.67,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "야놀자 관련주",
+    "chg": 5.91,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 5,
+    "n_valid": 5,
+    "n_up_kis": 4,
+    "n_down_kis": 1,
+    "chg_kis_avg": 5.91,
+    "theme_value_eok": 3548.44,
+    "usual_leaders": [
+     {
+      "code": "027360",
+      "name": "아주IB투자",
+      "avg_value20_eok": 453.28,
+      "mktcap_eok": 6251.0,
+      "chg": 25.24
+     },
+     {
+      "code": "088350",
+      "name": "한화생명",
+      "avg_value20_eok": 97.89,
+      "mktcap_eok": 35219.0,
+      "chg": 1.88
+     },
+     {
+      "code": "003530",
+      "name": "한화투자증권",
+      "avg_value20_eok": 24.72,
+      "mktcap_eok": 10013.0,
+      "chg": 1.47
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [
+     {
+      "code": "027360",
+      "name": "아주IB투자",
+      "chg": 25.24,
+      "value_prev_eok": 3362.63,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "088350",
+      "name": "한화생명",
+      "chg": 1.88,
+      "value_prev_eok": 162.97,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "027360",
+      "name": "아주IB투자",
+      "kind": "주식",
+      "prev_close": 5160,
+      "chg": 25.24,
+      "value_prev_eok": 3362.63,
+      "avg_value20_eok": 453.28,
+      "note": null
+     },
+     {
+      "code": "088350",
+      "name": "한화생명",
+      "kind": "주식",
+      "prev_close": 4055,
+      "chg": 1.88,
+      "value_prev_eok": 162.97,
+      "avg_value20_eok": 97.89,
+      "note": null
+     },
+     {
+      "code": "003530",
+      "name": "한화투자증권",
+      "kind": "주식",
+      "prev_close": 3785,
+      "chg": 1.47,
+      "value_prev_eok": 19.24,
+      "avg_value20_eok": 24.72,
+      "note": null
+     },
+     {
+      "code": "035080",
+      "name": "그래디언트",
+      "kind": "주식",
+      "prev_close": 13130,
+      "chg": -1.94,
+      "value_prev_eok": 2.36,
+      "avg_value20_eok": 3.7,
+      "note": null
+     },
+     {
+      "code": "019550",
+      "name": "SBI인베스트먼트",
+      "kind": "주식",
+      "prev_close": 530,
+      "chg": 2.91,
+      "value_prev_eok": 1.24,
+      "avg_value20_eok": 1.67,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "스페이스X",
+    "chg": 5.23,
+    "up": 8,
+    "down": 3,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 11,
+    "n_valid": 11,
+    "n_up_kis": 8,
+    "n_down_kis": 3,
+    "chg_kis_avg": 5.23,
+    "theme_value_eok": 6778.79,
+    "usual_leaders": [
+     {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "avg_value20_eok": 708.5,
+      "mktcap_eok": 12696.0,
+      "chg": 12.47
+     },
+     {
+      "code": "027360",
+      "name": "아주IB투자",
+      "avg_value20_eok": 453.28,
+      "mktcap_eok": 6251.0,
+      "chg": 25.24
+     },
+     {
+      "code": "006800",
+      "name": "미래에셋증권",
+      "avg_value20_eok": 434.28,
+      "mktcap_eok": 143086.0,
+      "chg": 3.33
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [
+     {
+      "code": "027360",
+      "name": "아주IB투자",
+      "chg": 25.24,
+      "value_prev_eok": 3362.63,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "chg": 12.47,
+      "value_prev_eok": 2018.4,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "027360",
+      "name": "아주IB투자",
+      "kind": "주식",
+      "prev_close": 5160,
+      "chg": 25.24,
+      "value_prev_eok": 3362.63,
+      "avg_value20_eok": 453.28,
+      "note": null
+     },
+     {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "kind": "주식",
+      "prev_close": 23900,
+      "chg": 12.47,
+      "value_prev_eok": 2018.4,
+      "avg_value20_eok": 708.5,
+      "note": null
+     },
+     {
+      "code": "347700",
+      "name": "스피어",
+      "kind": "주식",
+      "prev_close": 27100,
+      "chg": -4.41,
+      "value_prev_eok": 404.4,
+      "avg_value20_eok": 402.88,
+      "note": null
+     },
+     {
+      "code": "006800",
+      "name": "미래에셋증권",
+      "kind": "주식",
+      "prev_close": 26350,
+      "chg": 3.33,
+      "value_prev_eok": 304.77,
+      "avg_value20_eok": 434.28,
+      "note": null
+     },
+     {
+      "code": "274090",
+      "name": "켄코아에어로스페이스",
+      "kind": "주식",
+      "prev_close": 10480,
+      "chg": 6.94,
+      "value_prev_eok": 295.56,
+      "avg_value20_eok": 38.35,
+      "note": null
+     },
+     {
+      "code": "001430",
+      "name": "세아베스틸지주",
+      "kind": "주식",
+      "prev_close": 40500,
+      "chg": 6.58,
+      "value_prev_eok": 145.06,
+      "avg_value20_eok": 84.97,
+      "note": null
+     },
+     {
+      "code": "295310",
+      "name": "에이치브이엠",
+      "kind": "주식",
+      "prev_close": 77100,
+      "chg": 4.05,
+      "value_prev_eok": 130.94,
+      "avg_value20_eok": 135.09,
+      "note": null
+     },
+     {
+      "code": "099320",
+      "name": "쎄트렉아이",
+      "kind": "주식",
+      "prev_close": 98500,
+      "chg": 5.57,
+      "value_prev_eok": 71.2,
+      "avg_value20_eok": 91.05,
+      "note": null
+     },
+     {
+      "code": "451760",
+      "name": "컨텍",
+      "kind": "주식",
+      "prev_close": 10900,
+      "chg": 1.4,
+      "value_prev_eok": 28.24,
+      "avg_value20_eok": 32.35,
+      "note": null
+     },
+     {
+      "code": "225190",
+      "name": "LK삼양",
+      "kind": "주식",
+      "prev_close": 4545,
+      "chg": -2.78,
+      "value_prev_eok": 11.09,
+      "avg_value20_eok": 75.57,
+      "note": null
+     },
+     {
+      "code": "417010",
+      "name": "나노팀",
+      "kind": "주식",
+      "prev_close": 5890,
+      "chg": -0.84,
+      "value_prev_eok": 6.5,
+      "avg_value20_eok": 19.23,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "전통기판",
+    "chg": 5.0,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 5,
+    "n_valid": 5,
+    "n_up_kis": 4,
+    "n_down_kis": 1,
+    "chg_kis_avg": 5.0,
+    "theme_value_eok": 2155.84,
+    "usual_leaders": [
+     {
+      "code": "353200",
+      "name": "대덕전자",
+      "avg_value20_eok": 915.78,
+      "mktcap_eok": 39336.0,
+      "chg": 0.51
+     },
+     {
+      "code": "222800",
+      "name": "심텍",
+      "avg_value20_eok": 853.89,
+      "mktcap_eok": 40221.0,
+      "chg": 0.2
+     },
+     {
+      "code": "007660",
+      "name": "이수페타시스",
+      "avg_value20_eok": 541.65,
+      "mktcap_eok": 54249.0,
+      "chg": -0.27
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [
+     {
+      "code": "090460",
+      "name": "비에이치",
+      "chg": 22.76,
+      "value_prev_eok": 1249.41,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "353200",
+      "name": "대덕전자",
+      "chg": 0.51,
+      "value_prev_eok": 303.44,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "090460",
+      "name": "비에이치",
+      "kind": "주식",
+      "prev_close": 19900,
+      "chg": 22.76,
+      "value_prev_eok": 1249.41,
+      "avg_value20_eok": 100.05,
+      "note": null
+     },
+     {
+      "code": "353200",
+      "name": "대덕전자",
+      "kind": "주식",
+      "prev_close": 79600,
+      "chg": 0.51,
+      "value_prev_eok": 303.44,
+      "avg_value20_eok": 915.78,
+      "note": null
+     },
+     {
+      "code": "222800",
+      "name": "심텍",
+      "kind": "주식",
+      "prev_close": 101100,
+      "chg": 0.2,
+      "value_prev_eok": 286.47,
+      "avg_value20_eok": 853.89,
+      "note": null
+     },
+     {
+      "code": "007660",
+      "name": "이수페타시스",
+      "kind": "주식",
+      "prev_close": 73900,
+      "chg": -0.27,
+      "value_prev_eok": 169.68,
+      "avg_value20_eok": 541.65,
+      "note": null
+     },
+     {
+      "code": "356860",
+      "name": "티엘비",
+      "kind": "주식",
+      "prev_close": 44800,
+      "chg": 1.82,
+      "value_prev_eok": 146.84,
+      "avg_value20_eok": 350.98,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "그랩관련주",
+    "chg": 4.72,
+    "up": 3,
+    "down": 0,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 3,
+    "n_valid": 3,
+    "n_up_kis": 3,
+    "n_down_kis": 0,
+    "chg_kis_avg": 4.72,
+    "theme_value_eok": 2660.98,
+    "usual_leaders": [
+     {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "avg_value20_eok": 708.5,
+      "mktcap_eok": 12696.0,
+      "chg": 12.47
+     },
+     {
+      "code": "042510",
+      "name": "라온시큐어",
+      "avg_value20_eok": 547.26,
+      "mktcap_eok": 3149.0,
+      "chg": 0.89
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [
+     {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "chg": 12.47,
+      "value_prev_eok": 2018.4,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "042510",
+      "name": "라온시큐어",
+      "chg": 0.89,
+      "value_prev_eok": 634.37,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "kind": "주식",
+      "prev_close": 23900,
+      "chg": 12.47,
+      "value_prev_eok": 2018.4,
+      "avg_value20_eok": 708.5,
+      "note": null
+     },
+     {
+      "code": "042510",
+      "name": "라온시큐어",
+      "kind": "주식",
+      "prev_close": 28350,
+      "chg": 0.89,
+      "value_prev_eok": 634.37,
+      "avg_value20_eok": 547.26,
+      "note": null
+     },
+     {
+      "code": "026890",
+      "name": "스틱인베스트먼트",
+      "kind": "주식",
+      "prev_close": 7670,
+      "chg": 0.79,
+      "value_prev_eok": 8.21,
+      "avg_value20_eok": 3.56,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "창업투자사",
+    "chg": 4.55,
+    "up": 16,
+    "down": 2,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 18,
+    "n_valid": 18,
+    "n_up_kis": 16,
+    "n_down_kis": 2,
+    "chg_kis_avg": 4.55,
+    "theme_value_eok": 5559.16,
+    "usual_leaders": [
+     {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "avg_value20_eok": 708.5,
+      "mktcap_eok": 12696.0,
+      "chg": 12.47
+     },
+     {
+      "code": "027360",
+      "name": "아주IB투자",
+      "avg_value20_eok": 453.28,
+      "mktcap_eok": 6251.0,
+      "chg": 25.24
+     },
+     {
+      "code": "330730",
+      "name": "스톤브릿지벤처스",
+      "avg_value20_eok": 57.01,
+      "mktcap_eok": 929.0,
+      "chg": 2.53
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [
+     {
+      "code": "027360",
+      "name": "아주IB투자",
+      "chg": 25.24,
+      "value_prev_eok": 3362.63,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "chg": 12.47,
+      "value_prev_eok": 2018.4,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "027360",
+      "name": "아주IB투자",
+      "kind": "주식",
+      "prev_close": 5160,
+      "chg": 25.24,
+      "value_prev_eok": 3362.63,
+      "avg_value20_eok": 453.28,
+      "note": null
+     },
+     {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "kind": "주식",
+      "prev_close": 23900,
+      "chg": 12.47,
+      "value_prev_eok": 2018.4,
+      "avg_value20_eok": 708.5,
+      "note": null
+     },
+     {
+      "code": "241520",
+      "name": "DSC인베스트먼트",
+      "kind": "주식",
+      "prev_close": 7550,
+      "chg": -0.13,
+      "value_prev_eok": 84.94,
+      "avg_value20_eok": 49.19,
+      "note": null
+     },
+     {
+      "code": "041190",
+      "name": "우리기술투자",
+      "kind": "주식",
+      "prev_close": 4160,
+      "chg": 0.48,
+      "value_prev_eok": 23.12,
+      "avg_value20_eok": 39.92,
+      "note": null
+     },
+     {
+      "code": "030210",
+      "name": "다올투자증권",
+      "kind": "주식",
+      "prev_close": 4150,
+      "chg": 2.72,
+      "value_prev_eok": 21.29,
+      "avg_value20_eok": 30.15,
+      "note": null
+     },
+     {
+      "code": "003530",
+      "name": "한화투자증권",
+      "kind": "주식",
+      "prev_close": 3785,
+      "chg": 1.47,
+      "value_prev_eok": 19.24,
+      "avg_value20_eok": 24.72,
+      "note": null
+     },
+     {
+      "code": "330730",
+      "name": "스톤브릿지벤처스",
+      "kind": "주식",
+      "prev_close": 5060,
+      "chg": 2.53,
+      "value_prev_eok": 13.62,
+      "avg_value20_eok": 57.01,
+      "note": null
+     },
+     {
+      "code": "019660",
+      "name": "글로본",
+      "kind": "주식",
+      "prev_close": 900,
+      "chg": 20.16,
+      "value_prev_eok": 3.74,
+      "avg_value20_eok": 1.33,
+      "note": null
+     },
+     {
+      "code": "021080",
+      "name": "에이티넘인베스트",
+      "kind": "주식",
+      "prev_close": 1817,
+      "chg": 2.95,
+      "value_prev_eok": 3.42,
+      "avg_value20_eok": 3.48,
+      "note": null
+     },
+     {
+      "code": "307930",
+      "name": "컴퍼니케이",
+      "kind": "주식",
+      "prev_close": 5480,
+      "chg": 1.86,
+      "value_prev_eok": 2.03,
+      "avg_value20_eok": 3.57,
+      "note": null
+     },
+     {
+      "code": "293580",
+      "name": "나우IB",
+      "kind": "주식",
+      "prev_close": 4450,
+      "chg": 3.73,
+      "value_prev_eok": 1.33,
+      "avg_value20_eok": 1.16,
+      "note": null
+     },
+     {
+      "code": "019550",
+      "name": "SBI인베스트먼트",
+      "kind": "주식",
+      "prev_close": 530,
+      "chg": 2.91,
+      "value_prev_eok": 1.24,
+      "avg_value20_eok": 1.67,
+      "note": null
+     },
+     {
+      "code": "452300",
+      "name": "캡스톤파트너스",
+      "kind": "주식",
+      "prev_close": 2100,
+      "chg": 0.48,
+      "value_prev_eok": 0.96,
+      "avg_value20_eok": 1.34,
+      "note": null
+     },
+     {
+      "code": "027830",
+      "name": "대성창투",
+      "kind": "주식",
+      "prev_close": 3490,
+      "chg": 2.2,
+      "value_prev_eok": 0.95,
+      "avg_value20_eok": 0.63,
+      "note": null
+     },
+     {
+      "code": "246690",
+      "name": "TS인베스트먼트",
+      "kind": "주식",
+      "prev_close": 1684,
+      "chg": 2.06,
+      "value_prev_eok": 0.93,
+      "avg_value20_eok": 0.71,
+      "note": null
+     },
+     {
+      "code": "019570",
+      "name": "GMI벤처",
+      "kind": "주식",
+      "prev_close": 2300,
+      "chg": -0.86,
+      "value_prev_eok": 0.71,
+      "avg_value20_eok": 1.5,
+      "note": null
+     },
+     {
+      "code": "309960",
+      "name": "LB인베스트먼트",
+      "kind": "주식",
+      "prev_close": 3950,
+      "chg": 1.02,
+      "value_prev_eok": 0.49,
+      "avg_value20_eok": 0.59,
+      "note": null
+     },
+     {
+      "code": "016600",
+      "name": "큐캐피탈",
+      "kind": "주식",
+      "prev_close": 1810,
+      "chg": 0.56,
+      "value_prev_eok": 0.12,
+      "avg_value20_eok": 0.48,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "위치정보보호법관련주",
+    "chg": 3.95,
+    "up": 4,
+    "down": 1,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 5,
+    "n_valid": 5,
+    "n_up_kis": 4,
+    "n_down_kis": 1,
+    "chg_kis_avg": 3.95,
+    "theme_value_eok": 15.9,
+    "usual_leaders": [],
+    "usual_note": "평소 대장 부족: 20일 평균 거래대금 10억원 이상 0종목(필요 2) → 섹터 3 후보 제외",
+    "prev_leaders": [
+     {
+      "code": "078860",
+      "name": "아이오케이이엔엠",
+      "chg": 16.29,
+      "value_prev_eok": 14.64,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "042110",
+      "name": "에스씨디",
+      "chg": 0.74,
+      "value_prev_eok": 0.53,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "078860",
+      "name": "아이오케이이엔엠",
+      "kind": "주식",
+      "prev_close": 7210,
+      "chg": 16.29,
+      "value_prev_eok": 14.64,
+      "avg_value20_eok": 7.5,
+      "note": null
+     },
+     {
+      "code": "042110",
+      "name": "에스씨디",
+      "kind": "주식",
+      "prev_close": 816,
+      "chg": 0.74,
+      "value_prev_eok": 0.53,
+      "avg_value20_eok": 2.28,
+      "note": null
+     },
+     {
+      "code": "036000",
+      "name": "예림당",
+      "kind": "주식",
+      "prev_close": 2710,
+      "chg": 1.5,
+      "value_prev_eok": 0.41,
+      "avg_value20_eok": 0.8,
+      "note": null
+     },
+     {
+      "code": "036630",
+      "name": "세종텔레콤",
+      "kind": "주식",
+      "prev_close": 9740,
+      "chg": 1.46,
+      "value_prev_eok": 0.28,
+      "avg_value20_eok": 0.91,
+      "note": null
+     },
+     {
+      "code": "007120",
+      "name": "미래아이앤지",
+      "kind": "주식",
+      "prev_close": 830,
+      "chg": -0.24,
+      "value_prev_eok": 0.04,
+      "avg_value20_eok": 0.43,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "텔레매틱스관련주",
+    "chg": 3.94,
+    "up": 3,
+    "down": 1,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 5,
+    "n_valid": 5,
+    "n_up_kis": 3,
+    "n_down_kis": 1,
+    "chg_kis_avg": 3.94,
+    "theme_value_eok": 18.02,
+    "usual_leaders": [],
+    "usual_note": "평소 대장 부족: 20일 평균 거래대금 10억원 이상 0종목(필요 2) → 섹터 3 후보 제외",
+    "prev_leaders": [
+     {
+      "code": "078860",
+      "name": "아이오케이이엔엠",
+      "chg": 16.29,
+      "value_prev_eok": 14.64,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "084730",
+      "name": "팅크웨어",
+      "chg": 4.5,
+      "value_prev_eok": 2.54,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "078860",
+      "name": "아이오케이이엔엠",
+      "kind": "주식",
+      "prev_close": 7210,
+      "chg": 16.29,
+      "value_prev_eok": 14.64,
+      "avg_value20_eok": 7.5,
+      "note": null
+     },
+     {
+      "code": "084730",
+      "name": "팅크웨어",
+      "kind": "주식",
+      "prev_close": 5810,
+      "chg": 4.5,
+      "value_prev_eok": 2.54,
+      "avg_value20_eok": 5.71,
+      "note": null
+     },
+     {
+      "code": "061040",
+      "name": "알에프텍",
+      "kind": "주식",
+      "prev_close": 6760,
+      "chg": -1.46,
+      "value_prev_eok": 0.81,
+      "avg_value20_eok": 0.43,
+      "note": null
+     },
+     {
+      "code": "025440",
+      "name": "DH오토웨어",
+      "kind": "주식",
+      "prev_close": 2610,
+      "chg": 0.38,
+      "value_prev_eok": 0.03,
+      "avg_value20_eok": 0.1,
+      "note": null
+     },
+     {
+      "code": "038950",
+      "name": "파인디지털",
+      "kind": "주식",
+      "prev_close": 3175,
+      "chg": 0.0,
+      "value_prev_eok": 0.0,
+      "avg_value20_eok": 0.07,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "마리화나",
+    "chg": 3.79,
+    "up": 4,
+    "down": 4,
+    "sign_basis": "표시",
+    "direction": "up",
+    "n_members": 10,
+    "n_valid": 10,
+    "n_up_kis": 4,
+    "n_down_kis": 4,
+    "chg_kis_avg": 3.41,
+    "theme_value_eok": 139.78,
+    "usual_leaders": [],
+    "usual_note": "평소 대장 부족: 20일 평균 거래대금 10억원 이상 1종목(필요 2) → 섹터 3 후보 제외",
+    "prev_leaders": [
+     {
+      "code": "900100",
+      "name": "파이온엑스",
+      "chg": 30.0,
+      "value_prev_eok": 2.98,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "082850",
+      "name": "우리바이오",
+      "chg": 5.88,
+      "value_prev_eok": 2.21,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "000100",
+      "name": "유한양행",
+      "kind": "주식",
+      "prev_close": 73800,
+      "chg": -2.12,
+      "value_prev_eok": 123.75,
+      "avg_value20_eok": 175.27,
+      "note": null
+     },
+     {
+      "code": "265740",
+      "name": "엔에프씨",
+      "kind": "주식",
+      "prev_close": 6390,
+      "chg": -1.69,
+      "value_prev_eok": 3.46,
+      "avg_value20_eok": 5.38,
+      "note": null
+     },
+     {
+      "code": "256840",
+      "name": "한국비엔씨",
+      "kind": "주식",
+      "prev_close": 2600,
+      "chg": 0.0,
+      "value_prev_eok": 3.15,
+      "avg_value20_eok": 6.56,
+      "note": null
+     },
+     {
+      "code": "900100",
+      "name": "파이온엑스",
+      "kind": "주식",
+      "prev_close": 1131,
+      "chg": 30.0,
+      "value_prev_eok": 2.98,
+      "avg_value20_eok": 0.5,
+      "note": null
+     },
+     {
+      "code": "082850",
+      "name": "우리바이오",
+      "kind": "주식",
+      "prev_close": 3240,
+      "chg": 5.88,
+      "value_prev_eok": 2.21,
+      "avg_value20_eok": 0.51,
+      "note": null
+     },
+     {
+      "code": "052420",
+      "name": "오성첨단소재",
+      "kind": "주식",
+      "prev_close": 8320,
+      "chg": -0.12,
+      "value_prev_eok": 2.01,
+      "avg_value20_eok": 1.71,
+      "note": null
+     },
+     {
+      "code": "278650",
+      "name": "HLB바이오스텝",
+      "kind": "주식",
+      "prev_close": 3025,
+      "chg": 0.17,
+      "value_prev_eok": 1.57,
+      "avg_value20_eok": 3.51,
+      "note": null
+     },
+     {
+      "code": "175250",
+      "name": "아이큐어",
+      "kind": "주식",
+      "prev_close": 1167,
+      "chg": -0.34,
+      "value_prev_eok": 0.46,
+      "avg_value20_eok": 1.14,
+      "note": null
+     },
+     {
+      "code": "061250",
+      "name": "화일약품",
+      "kind": "주식",
+      "prev_close": 6130,
+      "chg": 2.34,
+      "value_prev_eok": 0.19,
+      "avg_value20_eok": 0.41,
+      "note": null
+     },
+     {
+      "code": "031860",
+      "name": "디에이치엑스컴퍼니",
+      "kind": "주식",
+      "prev_close": 6930,
+      "chg": 0.0,
+      "value_prev_eok": 0.0,
+      "avg_value20_eok": 0.0,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "요소수",
+    "chg": -7.2,
+    "up": 0,
+    "down": 5,
+    "sign_basis": "표시",
+    "direction": "down",
+    "n_members": 5,
+    "n_valid": 5,
+    "n_up_kis": 0,
+    "n_down_kis": 5,
+    "chg_kis_avg": -7.21,
+    "theme_value_eok": 123.83,
+    "usual_leaders": [
+     {
+      "code": "000910",
+      "name": "유니온",
+      "avg_value20_eok": 16.91,
+      "mktcap_eok": 439.0,
+      "chg": -18.17
+     },
+     {
+      "code": "069260",
+      "name": "TKG휴켐스",
+      "avg_value20_eok": 16.43,
+      "mktcap_eok": 4668.0,
+      "chg": -1.38
+     },
+     {
+      "code": "004000",
+      "name": "롯데정밀화학",
+      "avg_value20_eok": 15.1,
+      "mktcap_eok": 8630.0,
+      "chg": -0.45
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [],
+    "members": [
+     {
+      "code": "000910",
+      "name": "유니온",
+      "kind": "주식",
+      "prev_close": 2815,
+      "chg": -18.17,
+      "value_prev_eok": 63.72,
+      "avg_value20_eok": 16.91,
+      "note": null
+     },
+     {
+      "code": "047400",
+      "name": "유니온머티리얼",
+      "kind": "주식",
+      "prev_close": 3560,
+      "chg": -15.74,
+      "value_prev_eok": 38.34,
+      "avg_value20_eok": 5.11,
+      "note": null
+     },
+     {
+      "code": "004000",
+      "name": "롯데정밀화학",
+      "kind": "주식",
+      "prev_close": 33450,
+      "chg": -0.45,
+      "value_prev_eok": 10.19,
+      "avg_value20_eok": 15.1,
+      "note": null
+     },
+     {
+      "code": "069260",
+      "name": "TKG휴켐스",
+      "kind": "주식",
+      "prev_close": 11420,
+      "chg": -1.38,
+      "value_prev_eok": 6.79,
+      "avg_value20_eok": 16.43,
+      "note": null
+     },
+     {
+      "code": "001390",
+      "name": "KG케미칼",
+      "kind": "주식",
+      "prev_close": 3485,
+      "chg": -0.29,
+      "value_prev_eok": 4.79,
+      "avg_value20_eok": 6.37,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "U-헬스케어의료정보솔루션관련",
+    "chg": -6.01,
+    "up": 0,
+    "down": 4,
+    "sign_basis": "표시",
+    "direction": "down",
+    "n_members": 4,
+    "n_valid": 4,
+    "n_up_kis": 0,
+    "n_down_kis": 4,
+    "chg_kis_avg": -6.01,
+    "theme_value_eok": 36.32,
+    "usual_leaders": [],
+    "usual_note": "평소 대장 부족: 20일 평균 거래대금 10억원 이상 1종목(필요 2) → 섹터 3 후보 제외",
+    "prev_leaders": [],
+    "members": [
+     {
+      "code": "032620",
+      "name": "GC메디아이",
+      "kind": "주식",
+      "prev_close": 4100,
+      "chg": -4.09,
+      "value_prev_eok": 16.66,
+      "avg_value20_eok": 34.63,
+      "note": null
+     },
+     {
+      "code": "033230",
+      "name": "인성정보",
+      "kind": "주식",
+      "prev_close": 904,
+      "chg": -11.11,
+      "value_prev_eok": 9.01,
+      "avg_value20_eok": 8.39,
+      "note": null
+     },
+     {
+      "code": "032850",
+      "name": "비트컴퓨터",
+      "kind": "주식",
+      "prev_close": 4775,
+      "chg": -2.85,
+      "value_prev_eok": 5.4,
+      "avg_value20_eok": 5.3,
+      "note": null
+     },
+     {
+      "code": "071200",
+      "name": "인피니트헬스케어",
+      "kind": "주식",
+      "prev_close": 9740,
+      "chg": -5.98,
+      "value_prev_eok": 5.25,
+      "avg_value20_eok": 4.87,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "희귀금속(희토류)관련",
+    "chg": -5.32,
+    "up": 1,
+    "down": 18,
+    "sign_basis": "표시",
+    "direction": "down",
+    "n_members": 20,
+    "n_valid": 20,
+    "n_up_kis": 1,
+    "n_down_kis": 18,
+    "chg_kis_avg": -5.32,
+    "theme_value_eok": 1493.75,
+    "usual_leaders": [
+     {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "avg_value20_eok": 620.88,
+      "mktcap_eok": 220291.0,
+      "chg": -0.36
+     },
+     {
+      "code": "047050",
+      "name": "포스코인터내셔널",
+      "avg_value20_eok": 315.05,
+      "mktcap_eok": 93767.0,
+      "chg": -2.56
+     },
+     {
+      "code": "010130",
+      "name": "고려아연",
+      "avg_value20_eok": 200.91,
+      "mktcap_eok": 204764.0,
+      "chg": -8.32
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [
+     {
+      "code": "003010",
+      "name": "혜인",
+      "chg": 0.59,
+      "value_prev_eok": 331.8,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "kind": "주식",
+      "prev_close": 278000,
+      "chg": -0.36,
+      "value_prev_eok": 426.98,
+      "avg_value20_eok": 620.88,
+      "note": null
+     },
+     {
+      "code": "003010",
+      "name": "혜인",
+      "kind": "주식",
+      "prev_close": 6870,
+      "chg": 0.59,
+      "value_prev_eok": 331.8,
+      "avg_value20_eok": 56.52,
+      "note": null
+     },
+     {
+      "code": "010130",
+      "name": "고려아연",
+      "kind": "주식",
+      "prev_close": 981000,
+      "chg": -8.32,
+      "value_prev_eok": 277.7,
+      "avg_value20_eok": 200.91,
+      "note": null
+     },
+     {
+      "code": "047050",
+      "name": "포스코인터내셔널",
+      "kind": "주식",
+      "prev_close": 53300,
+      "chg": -2.56,
+      "value_prev_eok": 180.95,
+      "avg_value20_eok": 315.05,
+      "note": null
+     },
+     {
+      "code": "000910",
+      "name": "유니온",
+      "kind": "주식",
+      "prev_close": 2815,
+      "chg": -18.17,
+      "value_prev_eok": 63.72,
+      "avg_value20_eok": 16.91,
+      "note": null
+     },
+     {
+      "code": "004560",
+      "name": "현대비앤지스틸",
+      "kind": "주식",
+      "prev_close": 12080,
+      "chg": -9.78,
+      "value_prev_eok": 56.71,
+      "avg_value20_eok": 15.61,
+      "note": null
+     },
+     {
+      "code": "285490",
+      "name": "노바텍",
+      "kind": "주식",
+      "prev_close": 13120,
+      "chg": -7.08,
+      "value_prev_eok": 39.94,
+      "avg_value20_eok": 13.61,
+      "note": null
+     },
+     {
+      "code": "047400",
+      "name": "유니온머티리얼",
+      "kind": "주식",
+      "prev_close": 3560,
+      "chg": -15.74,
+      "value_prev_eok": 38.34,
+      "avg_value20_eok": 5.11,
+      "note": null
+     },
+     {
+      "code": "001120",
+      "name": "LX인터내셔널",
+      "kind": "주식",
+      "prev_close": 34000,
+      "chg": 0.0,
+      "value_prev_eok": 18.74,
+      "avg_value20_eok": 42.53,
+      "note": null
+     },
+     {
+      "code": "011230",
+      "name": "삼화전자",
+      "kind": "주식",
+      "prev_close": 1873,
+      "chg": -13.49,
+      "value_prev_eok": 15.1,
+      "avg_value20_eok": 6.93,
+      "note": null
+     },
+     {
+      "code": "009520",
+      "name": "포스코엠텍",
+      "kind": "주식",
+      "prev_close": 11410,
+      "chg": -4.52,
+      "value_prev_eok": 14.78,
+      "avg_value20_eok": 16.0,
+      "note": null
+     },
+     {
+      "code": "081150",
+      "name": "티플랙스",
+      "kind": "주식",
+      "prev_close": 2325,
+      "chg": -8.1,
+      "value_prev_eok": 12.66,
+      "avg_value20_eok": 7.88,
+      "note": null
+     },
+     {
+      "code": "130660",
+      "name": "한전산업",
+      "kind": "주식",
+      "prev_close": 9970,
+      "chg": -1.09,
+      "value_prev_eok": 10.42,
+      "avg_value20_eok": 10.37,
+      "note": null
+     },
+     {
+      "code": "075970",
+      "name": "동국알앤에스",
+      "kind": "주식",
+      "prev_close": 1574,
+      "chg": -5.52,
+      "value_prev_eok": 2.05,
+      "avg_value20_eok": 0.87,
+      "note": null
+     },
+     {
+      "code": "003580",
+      "name": "HLB글로벌",
+      "kind": "주식",
+      "prev_close": 1152,
+      "chg": -0.43,
+      "value_prev_eok": 0.82,
+      "avg_value20_eok": 1.26,
+      "note": null
+     },
+     {
+      "code": "222420",
+      "name": "쎄노텍",
+      "kind": "주식",
+      "prev_close": 978,
+      "chg": -3.65,
+      "value_prev_eok": 0.81,
+      "avg_value20_eok": 1.02,
+      "note": null
+     },
+     {
+      "code": "091440",
+      "name": "한울소재과학",
+      "kind": "주식",
+      "prev_close": 1032,
+      "chg": -0.29,
+      "value_prev_eok": 0.77,
+      "avg_value20_eok": 5.67,
+      "note": null
+     },
+     {
+      "code": "011300",
+      "name": "우성머티리얼스",
+      "kind": "주식",
+      "prev_close": 1435,
+      "chg": -3.69,
+      "value_prev_eok": 0.71,
+      "avg_value20_eok": 1.39,
+      "note": null
+     },
+     {
+      "code": "037370",
+      "name": "EG",
+      "kind": "주식",
+      "prev_close": 3725,
+      "chg": -3.62,
+      "value_prev_eok": 0.57,
+      "avg_value20_eok": 0.39,
+      "note": null
+     },
+     {
+      "code": "024890",
+      "name": "대원화성",
+      "kind": "주식",
+      "prev_close": 1283,
+      "chg": -0.54,
+      "value_prev_eok": 0.18,
+      "avg_value20_eok": 0.29,
+      "note": null
+     }
+    ]
+   },
+   {
+    "name": "페라이트/희토류 관련주",
+    "chg": -4.44,
+    "up": 3,
+    "down": 20,
+    "sign_basis": "표시",
+    "direction": "down",
+    "n_members": 23,
+    "n_valid": 23,
+    "n_up_kis": 3,
+    "n_down_kis": 20,
+    "chg_kis_avg": -4.44,
+    "theme_value_eok": 1050.93,
+    "usual_leaders": [
+     {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "avg_value20_eok": 620.88,
+      "mktcap_eok": 220291.0,
+      "chg": -0.36
+     },
+     {
+      "code": "229640",
+      "name": "LS에코에너지",
+      "avg_value20_eok": 103.74,
+      "mktcap_eok": 13781.0,
+      "chg": -12.45
+     },
+     {
+      "code": "004710",
+      "name": "한솔테크닉스",
+      "avg_value20_eok": 26.96,
+      "mktcap_eok": 3257.0,
+      "chg": 1.82
+     }
+    ],
+    "usual_note": null,
+    "prev_leaders": [
+     {
+      "code": "004710",
+      "name": "한솔테크닉스",
+      "chg": 1.82,
+      "value_prev_eok": 12.95,
+      "basis": "거래대금 상위"
+     },
+     {
+      "code": "079190",
+      "name": "케스피온",
+      "chg": 1.46,
+      "value_prev_eok": 0.19,
+      "basis": "거래대금 상위"
+     }
+    ],
+    "members": [
+     {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "kind": "주식",
+      "prev_close": 278000,
+      "chg": -0.36,
+      "value_prev_eok": 426.98,
+      "avg_value20_eok": 620.88,
+      "note": null
+     },
+     {
+      "code": "229640",
+      "name": "LS에코에너지",
+      "kind": "주식",
+      "prev_close": 45000,
+      "chg": -12.45,
+      "value_prev_eok": 413.92,
+      "avg_value20_eok": 103.74,
+      "note": null
+     },
+     {
+      "code": "000910",
+      "name": "유니온",
+      "kind": "주식",
+      "prev_close": 2815,
+      "chg": -18.17,
+      "value_prev_eok": 63.72,
+      "avg_value20_eok": 16.91,
+      "note": null
+     },
+     {
+      "code": "285490",
+      "name": "노바텍",
+      "kind": "주식",
+      "prev_close": 13120,
+      "chg": -7.08,
+      "value_prev_eok": 39.94,
+      "avg_value20_eok": 13.61,
+      "note": null
+     },
+     {
+      "code": "047400",
+      "name": "유니온머티리얼",
+      "kind": "주식",
+      "prev_close": 3560,
+      "chg": -15.74,
+      "value_prev_eok": 38.34,
+      "avg_value20_eok": 5.11,
+      "note": null
+     },
+     {
+      "code": "011230",
+      "name": "삼화전자",
+      "kind": "주식",
+      "prev_close": 1873,
+      "chg": -13.49,
+      "value_prev_eok": 15.1,
+      "avg_value20_eok": 6.93,
+      "note": null
+     },
+     {
+      "code": "004710",
+      "name": "한솔테크닉스",
+      "kind": "주식",
+      "prev_close": 6140,
+      "chg": 1.82,
+      "value_prev_eok": 12.95,
+      "avg_value20_eok": 26.96,
+      "note": null
+     },
+     {
+      "code": "402490",
+      "name": "그린리소스",
+      "kind": "주식",
+      "prev_close": 5030,
+      "chg": -4.73,
+      "value_prev_eok": 11.75,
+      "avg_value20_eok": 25.06,
+      "note": null
+     },
+     {
+      "code": "125210",
+      "name": "아모그린텍",
+      "kind": "주식",
+      "prev_close": 6750,
+      "chg": -2.74,
+      "value_prev_eok": 6.15,
+      "avg_value20_eok": 7.54,
+      "note": null
+     },
+     {
+      "code": "357580",
+      "name": "아모센스",
+      "kind": "주식",
+      "prev_close": 5950,
+      "chg": -4.03,
+      "value_prev_eok": 5.05,
+      "avg_value20_eok": 14.77,
+      "note": null
+     },
+     {
+      "code": "095500",
+      "name": "미래나노텍",
+      "kind": "주식",
+      "prev_close": 5390,
+      "chg": -4.09,
+      "value_prev_eok": 4.59,
+      "avg_value20_eok": 4.46,
+      "note": null
+     },
+     {
+      "code": "009470",
+      "name": "삼화전기",
+      "kind": "주식",
+      "prev_close": 26650,
+      "chg": -2.02,
+      "value_prev_eok": 3.77,
+      "avg_value20_eok": 14.79,
+      "note": null
+     },
+     {
+      "code": "263810",
+      "name": "상신전자",
+      "kind": "주식",
+      "prev_close": 2540,
+      "chg": -3.42,
+      "value_prev_eok": 2.94,
+      "avg_value20_eok": 15.74,
+      "note": null
+     },
+     {
+      "code": "075970",
+      "name": "동국알앤에스",
+      "kind": "주식",
+      "prev_close": 1574,
+      "chg": -5.52,
+      "value_prev_eok": 2.05,
+      "avg_value20_eok": 0.87,
+      "note": null
+     },
+     {
+      "code": "015890",
+      "name": "태경산업",
+      "kind": "주식",
+      "prev_close": 4565,
+      "chg": -0.11,
+      "value_prev_eok": 0.86,
+      "avg_value20_eok": 1.32,
+      "note": null
+     },
+     {
+      "code": "222420",
+      "name": "쎄노텍",
+      "kind": "주식",
+      "prev_close": 978,
+      "chg": -3.65,
+      "value_prev_eok": 0.81,
+      "avg_value20_eok": 1.02,
+      "note": null
+     },
+     {
+      "code": "011300",
+      "name": "우성머티리얼스",
+      "kind": "주식",
+      "prev_close": 1435,
+      "chg": -3.69,
+      "value_prev_eok": 0.71,
+      "avg_value20_eok": 1.39,
+      "note": null
+     },
+     {
+      "code": "037370",
+      "name": "EG",
+      "kind": "주식",
+      "prev_close": 3725,
+      "chg": -3.62,
+      "value_prev_eok": 0.57,
+      "avg_value20_eok": 0.39,
+      "note": null
+     },
+     {
+      "code": "148250",
+      "name": "스퀘어텍",
+      "kind": "주식",
+      "prev_close": 1759,
+      "chg": -0.11,
+      "value_prev_eok": 0.27,
+      "avg_value20_eok": 1.19,
+      "note": null
+     },
+     {
+      "code": "079190",
+      "name": "케스피온",
+      "kind": "주식",
+      "prev_close": 1598,
+      "chg": 1.46,
+      "value_prev_eok": 0.19,
+      "avg_value20_eok": 0.47,
+      "note": null
+     },
+     {
+      "code": "024890",
+      "name": "대원화성",
+      "kind": "주식",
+      "prev_close": 1283,
+      "chg": -0.54,
+      "value_prev_eok": 0.18,
+      "avg_value20_eok": 0.29,
+      "note": null
+     },
+     {
+      "code": "007770",
+      "name": "한일화학",
+      "kind": "주식",
+      "prev_close": 7100,
+      "chg": -0.56,
+      "value_prev_eok": 0.05,
+      "avg_value20_eok": 0.07,
+      "note": null
+     },
+     {
+      "code": "101240",
+      "name": "씨큐브",
+      "kind": "주식",
+      "prev_close": 2940,
+      "chg": 0.68,
+      "value_prev_eok": 0.04,
+      "avg_value20_eok": 0.31,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "main_theme": {
+   "basis": "한국경제TV 상승 테마(등락률 상위 12, 제외 규칙 적용) 중 전일 테마 거래대금(구성종목 합계, KIS) × 상승 종목 비율 1위",
+   "pick": {
+    "name": "피지컬 AI/휴머노이드 로봇",
+    "chg": 6.95,
+    "chg_kis_avg": 2.85,
+    "n_members": 39,
+    "n_up": 31,
+    "n_valid": 39,
+    "theme_value_eok": 36622.6,
+    "up_ratio": 0.7949,
+    "score": 29110.27,
+    "top_stocks": [
+     {
+      "code": "005930",
+      "name": "삼성전자",
+      "chg": 1.6,
+      "value_prev_eok": 22429.78
+     },
+     {
+      "code": "005380",
+      "name": "현대차",
+      "chg": 3.16,
+      "value_prev_eok": 4230.49
+     },
+     {
+      "code": "066570",
+      "name": "LG전자",
+      "chg": 5.52,
+      "value_prev_eok": 1798.67
+     }
+    ]
+   },
+   "ranking": [
+    {
+     "name": "피지컬 AI/휴머노이드 로봇",
+     "chg": 6.95,
+     "chg_kis_avg": 2.85,
+     "n_members": 39,
+     "n_up": 31,
+     "n_valid": 39,
+     "theme_value_eok": 36622.6,
+     "up_ratio": 0.7949,
+     "score": 29110.27,
+     "top_stocks": [
+      {
+       "code": "005930",
+       "name": "삼성전자",
+       "chg": 1.6,
+       "value_prev_eok": 22429.78
+      },
+      {
+       "code": "005380",
+       "name": "현대차",
+       "chg": 3.16,
+       "value_prev_eok": 4230.49
+      },
+      {
+       "code": "066570",
+       "name": "LG전자",
+       "chg": 5.52,
+       "value_prev_eok": 1798.67
+      }
+     ]
+    },
+    {
+     "name": "창업투자사",
+     "chg": 4.55,
+     "chg_kis_avg": 4.55,
+     "n_members": 18,
+     "n_up": 16,
+     "n_valid": 18,
+     "theme_value_eok": 5559.16,
+     "up_ratio": 0.8889,
+     "score": 4941.48,
+     "top_stocks": [
+      {
+       "code": "027360",
+       "name": "아주IB투자",
+       "chg": 25.24,
+       "value_prev_eok": 3362.63
+      },
+      {
+       "code": "100790",
+       "name": "미래에셋벤처투자",
+       "chg": 12.47,
+       "value_prev_eok": 2018.4
+      },
+      {
+       "code": "241520",
+       "name": "DSC인베스트먼트",
+       "chg": -0.13,
+       "value_prev_eok": 84.94
+      }
+     ]
+    },
+    {
+     "name": "스페이스X",
+     "chg": 5.23,
+     "chg_kis_avg": 5.23,
+     "n_members": 11,
+     "n_up": 8,
+     "n_valid": 11,
+     "theme_value_eok": 6778.79,
+     "up_ratio": 0.7273,
+     "score": 4930.03,
+     "top_stocks": [
+      {
+       "code": "027360",
+       "name": "아주IB투자",
+       "chg": 25.24,
+       "value_prev_eok": 3362.63
+      },
+      {
+       "code": "100790",
+       "name": "미래에셋벤처투자",
+       "chg": 12.47,
+       "value_prev_eok": 2018.4
+      },
+      {
+       "code": "347700",
+       "name": "스피어",
+       "chg": -4.41,
+       "value_prev_eok": 404.4
+      }
+     ]
+    },
+    {
+     "name": "지능형로봇관련주",
+     "chg": 12.55,
+     "chg_kis_avg": 4.22,
+     "n_members": 15,
+     "n_up": 9,
+     "n_valid": 15,
+     "theme_value_eok": 4794.28,
+     "up_ratio": 0.6,
+     "score": 2876.57,
+     "top_stocks": [
+      {
+       "code": "018260",
+       "name": "삼성에스디에스",
+       "chg": 5.52,
+       "value_prev_eok": 2190.25
+      },
+      {
+       "code": "066570",
+       "name": "LG전자",
+       "chg": 5.52,
+       "value_prev_eok": 1798.67
+      },
+      {
+       "code": "108490",
+       "name": "로보티즈",
+       "chg": 1.92,
+       "value_prev_eok": 345.22
+      }
+     ]
+    },
+    {
+     "name": "야놀자 관련주",
+     "chg": 5.91,
+     "chg_kis_avg": 5.91,
+     "n_members": 5,
+     "n_up": 4,
+     "n_valid": 5,
+     "theme_value_eok": 3548.44,
+     "up_ratio": 0.8,
+     "score": 2838.75,
+     "top_stocks": [
+      {
+       "code": "027360",
+       "name": "아주IB투자",
+       "chg": 25.24,
+       "value_prev_eok": 3362.63
+      },
+      {
+       "code": "088350",
+       "name": "한화생명",
+       "chg": 1.88,
+       "value_prev_eok": 162.97
+      },
+      {
+       "code": "003530",
+       "name": "한화투자증권",
+       "chg": 1.47,
+       "value_prev_eok": 19.24
+      }
+     ]
+    }
+   ]
+  },
+  "raw_members": {
+   "지능형로봇관련주": [
+    [
+     "코스리거글로벌",
+     "4,625",
+     "780",
+     "20.29%",
+     "589,876",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "알체라",
+     "1,425",
+     "223",
+     "18.55%",
+     "2,563,446",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "아티스트컴퍼니",
+     "4,460",
+     "490",
+     "12.34%",
+     "406,077",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "씨메스로보틱스",
+     "25,100",
+     "1,500",
+     "6.36%",
+     "211,938",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "LG전자",
+     "177,800",
+     "9,300",
+     "5.52%",
+     "1,014,499",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "삼성에스디에스",
+     "306,000",
+     "16,000",
+     "5.52%",
+     "729,509",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "로보티즈",
+     "265,500",
+     "5,000",
+     "1.92%",
+     "131,041",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "우리기술",
+     "8,230",
+     "100",
+     "1.23%",
+     "1,850,671",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "아이로보틱스",
+     "2,015",
+     "5",
+     "0.25%",
+     "181,579",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "드래곤플라이",
+     "973",
+     "0",
+     "0.00",
+     "0",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "휴림로봇",
+     "6,660",
+     "40",
+     "0.60%",
+     "1,440,295",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "유진로봇",
+     "8,000",
+     "60",
+     "0.74%",
+     "260,762",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "인텔리빅스",
+     "10,540",
+     "90",
+     "0.85%",
+     "336,443",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "퍼스텍",
+     "4,410",
+     "70",
+     "1.56%",
+     "163,664",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "이니텍",
+     "4,800",
+     "250",
+     "4.95%",
+     "156,085",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "휴머니젠관련주": [
+    [
+     "뉴온",
+     "2,090",
+     "479",
+     "29.73%",
+     "1,318,058",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "텔콘RF제약",
+     "1,935",
+     "69",
+     "3.70%",
+     "12,720",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "케이피엠테크",
+     "4,230",
+     "45",
+     "1.08%",
+     "333",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "피지컬 AI/휴머노이드 로봇": [
+    [
+     "알체라",
+     "1,425",
+     "223",
+     "18.55%",
+     "2,563,446",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "아티스트컴퍼니",
+     "4,460",
+     "490",
+     "12.34%",
+     "406,077",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "디케이티",
+     "30,000",
+     "2,900",
+     "10.70%",
+     "809,115",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "현대오토에버",
+     "500,000",
+     "42,000",
+     "9.17%",
+     "233,779",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "LG이노텍",
+     "369,000",
+     "25,500",
+     "7.42%",
+     "233,829",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "한국피아이엠",
+     "86,500",
+     "5,500",
+     "6.79%",
+     "335,943",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "씨메스로보틱스",
+     "25,100",
+     "1,500",
+     "6.36%",
+     "211,938",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "한라캐스트",
+     "14,740",
+     "780",
+     "5.59%",
+     "2,727,896",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "LG전자",
+     "177,800",
+     "9,300",
+     "5.52%",
+     "1,014,499",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "현대모비스",
+     "460,500",
+     "16,000",
+     "3.60%",
+     "368,393",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "현대차",
+     "326,500",
+     "10,000",
+     "3.16%",
+     "1,284,936",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "포스코DX",
+     "24,400",
+     "700",
+     "2.95%",
+     "205,737",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "화천기공",
+     "33,300",
+     "950",
+     "2.94%",
+     "5,053",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "뉴로메카",
+     "19,220",
+     "530",
+     "2.84%",
+     "248,504",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "삼현",
+     "77,700",
+     "1,700",
+     "2.24%",
+     "477,726",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "레인보우로보틱스",
+     "536,000",
+     "11,000",
+     "2.10%",
+     "93,046",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "우림피티에스",
+     "9,870",
+     "200",
+     "2.07%",
+     "62,862",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "에이엘로봇",
+     "25,300",
+     "500",
+     "2.02%",
+     "811,172",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "로보티즈",
+     "265,500",
+     "5,000",
+     "1.92%",
+     "131,041",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "삼성전자",
+     "183,700",
+     "2,900",
+     "1.60%",
+     "12,222,643",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "현대글로비스",
+     "235,000",
+     "3,500",
+     "1.51%",
+     "273,390",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "기아",
+     "111,500",
+     "1,600",
+     "1.46%",
+     "846,933",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "롯데이노베이트",
+     "19,850",
+     "260",
+     "1.33%",
+     "9,952",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "하이젠알앤엠",
+     "29,400",
+     "350",
+     "1.20%",
+     "154,772",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "케이엔알시스템",
+     "19,080",
+     "180",
+     "0.95%",
+     "89,135",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "클로봇",
+     "24,450",
+     "200",
+     "0.82%",
+     "191,061",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "유비쿼스",
+     "11,160",
+     "90",
+     "0.81%",
+     "49,140",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "현대위아",
+     "55,000",
+     "400",
+     "0.73%",
+     "74,153",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "세나테크놀로지",
+     "30,000",
+     "200",
+     "0.67%",
+     "2,020",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "에스비비테크",
+     "48,400",
+     "50",
+     "0.10%",
+     "108,864",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "티로보틱스",
+     "14,170",
+     "10",
+     "0.07%",
+     "45,701",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "마키나락스",
+     "16,950",
+     "0",
+     "0.00",
+     "139,428",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "엔젤로보틱스",
+     "20,700",
+     "100",
+     "0.48%",
+     "21,497",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "에스오에스랩",
+     "9,550",
+     "70",
+     "0.73%",
+     "122,469",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "인텔리빅스",
+     "10,540",
+     "90",
+     "0.85%",
+     "336,443",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "알에스오토메이션",
+     "8,060",
+     "70",
+     "0.86%",
+     "35,916",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "코윈로보틱스",
+     "10,920",
+     "120",
+     "1.09%",
+     "48,568",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "나우로보틱스",
+     "12,220",
+     "140",
+     "1.13%",
+     "78,776",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "케이엔에스",
+     "8,560",
+     "300",
+     "3.39%",
+     "9,620",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "전자파차단수혜주": [
+    [
+     "코스리거글로벌",
+     "4,625",
+     "780",
+     "20.29%",
+     "589,876",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "동일기연",
+     "2,620",
+     "15",
+     "0.58%",
+     "10,180",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "SP삼화",
+     "6,070",
+     "50",
+     "0.82%",
+     "31,914",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "야놀자 관련주": [
+    [
+     "아주IB투자",
+     "5,160",
+     "1,040",
+     "25.24%",
+     "68,486,821",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "SBI인베스트먼트",
+     "530",
+     "15",
+     "2.91%",
+     "236,958",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "한화생명",
+     "4,055",
+     "75",
+     "1.88%",
+     "3,940,435",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "한화투자증권",
+     "3,785",
+     "55",
+     "1.47%",
+     "507,796",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "그래디언트",
+     "13,130",
+     "260",
+     "1.94%",
+     "17,737",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "스페이스X": [
+    [
+     "아주IB투자",
+     "5,160",
+     "1,040",
+     "25.24%",
+     "68,486,821",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "미래에셋벤처투자",
+     "23,900",
+     "2,650",
+     "12.47%",
+     "8,621,143",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "켄코아에어로스페이스",
+     "10,480",
+     "680",
+     "6.94%",
+     "2,786,166",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "세아베스틸지주",
+     "40,500",
+     "2,500",
+     "6.58%",
+     "356,284",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "쎄트렉아이",
+     "98,500",
+     "5,200",
+     "5.57%",
+     "72,594",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "에이치브이엠",
+     "77,100",
+     "3,000",
+     "4.05%",
+     "171,459",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "미래에셋증권",
+     "26,350",
+     "850",
+     "3.33%",
+     "1,150,963",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "컨텍",
+     "10,900",
+     "150",
+     "1.40%",
+     "263,348",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "나노팀",
+     "5,890",
+     "50",
+     "0.84%",
+     "110,522",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "LK삼양",
+     "4,545",
+     "130",
+     "2.78%",
+     "237,638",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "스피어",
+     "27,100",
+     "1,250",
+     "4.41%",
+     "1,465,645",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "전통기판": [
+    [
+     "비에이치",
+     "19,900",
+     "3,690",
+     "22.76%",
+     "6,330,381",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "티엘비",
+     "44,800",
+     "800",
+     "1.82%",
+     "329,783",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "대덕전자",
+     "79,600",
+     "400",
+     "0.51%",
+     "381,059",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "심텍",
+     "101,100",
+     "200",
+     "0.20%",
+     "282,346",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "이수페타시스",
+     "73,900",
+     "200",
+     "0.27%",
+     "229,113",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "그랩관련주": [
+    [
+     "미래에셋벤처투자",
+     "23,900",
+     "2,650",
+     "12.47%",
+     "8,621,143",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "라온시큐어",
+     "28,350",
+     "250",
+     "0.89%",
+     "2,226,309",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "스틱인베스트먼트",
+     "7,670",
+     "60",
+     "0.79%",
+     "106,465",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "창업투자사": [
+    [
+     "아주IB투자",
+     "5,160",
+     "1,040",
+     "25.24%",
+     "68,486,821",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "글로본",
+     "900",
+     "151",
+     "20.16%",
+     "474,963",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "미래에셋벤처투자",
+     "23,900",
+     "2,650",
+     "12.47%",
+     "8,621,143",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "나우IB",
+     "4,450",
+     "160",
+     "3.73%",
+     "30,483",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "에이티넘인베스트",
+     "1,817",
+     "52",
+     "2.95%",
+     "190,064",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "SBI인베스트먼트",
+     "530",
+     "15",
+     "2.91%",
+     "236,958",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "다올투자증권",
+     "4,150",
+     "110",
+     "2.72%",
+     "505,168",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "스톤브릿지벤처스",
+     "5,060",
+     "125",
+     "2.53%",
+     "270,856",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "대성창투",
+     "3,490",
+     "75",
+     "2.20%",
+     "27,142",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "TS인베스트먼트",
+     "1,684",
+     "34",
+     "2.06%",
+     "55,307",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "컴퍼니케이",
+     "5,480",
+     "100",
+     "1.86%",
+     "37,683",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "한화투자증권",
+     "3,785",
+     "55",
+     "1.47%",
+     "507,796",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "LB인베스트먼트",
+     "3,950",
+     "40",
+     "1.02%",
+     "12,454",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "큐캐피탈",
+     "1,810",
+     "10",
+     "0.56%",
+     "6,599",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "우리기술투자",
+     "4,160",
+     "20",
+     "0.48%",
+     "556,920",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "캡스톤파트너스",
+     "2,100",
+     "10",
+     "0.48%",
+     "45,857",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "DSC인베스트먼트",
+     "7,550",
+     "10",
+     "0.13%",
+     "1,107,933",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "GMI벤처",
+     "2,300",
+     "20",
+     "0.86%",
+     "30,870",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "위치정보보호법관련주": [
+    [
+     "아이오케이이엔엠",
+     "7,210",
+     "1,010",
+     "16.29%",
+     "202,976",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "예림당",
+     "2,710",
+     "40",
+     "1.50%",
+     "15,350",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "세종텔레콤",
+     "9,740",
+     "140",
+     "1.46%",
+     "2,910",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "에스씨디",
+     "816",
+     "6",
+     "0.74%",
+     "65,325",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "미래아이앤지",
+     "830",
+     "2",
+     "0.24%",
+     "4,575",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "텔레매틱스관련주": [
+    [
+     "아이오케이이엔엠",
+     "7,210",
+     "1,010",
+     "16.29%",
+     "202,976",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "팅크웨어",
+     "5,810",
+     "250",
+     "4.50%",
+     "44,180",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "DH오토웨어",
+     "2,610",
+     "10",
+     "0.38%",
+     "1,028",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "파인디지털",
+     "3,175",
+     "0",
+     "0.00",
+     "67",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "알에프텍",
+     "6,760",
+     "100",
+     "1.46%",
+     "11,770",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "마리화나": [
+    [
+     "파이온엑스",
+     "1,131",
+     "261",
+     "30.00%",
+     "268,988",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "우리바이오",
+     "3,240",
+     "180",
+     "5.88%",
+     "69,232",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "화일약품",
+     "6,130",
+     "140",
+     "2.34%",
+     "3,112",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "HLB바이오스텝",
+     "3,025",
+     "5",
+     "0.17%",
+     "52,365",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "디에이치엑스컴퍼니",
+     "6,930",
+     "0",
+     "0.00",
+     "0",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "한국비엔씨",
+     "2,600",
+     "0",
+     "0.00",
+     "121,555",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "오성첨단소재",
+     "8,320",
+     "10",
+     "0.12%",
+     "24,127",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "아이큐어",
+     "1,167",
+     "4",
+     "0.34%",
+     "39,313",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "엔에프씨",
+     "6,390",
+     "110",
+     "1.69%",
+     "53,969",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "유한양행",
+     "73,800",
+     "1,600",
+     "2.12%",
+     "166,237",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "요소수": [
+    [
+     "KG케미칼",
+     "3,485",
+     "10",
+     "0.29%",
+     "137,162",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "롯데정밀화학",
+     "33,450",
+     "150",
+     "0.45%",
+     "30,188",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "TKG휴켐스",
+     "11,420",
+     "160",
+     "1.38%",
+     "59,298",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "유니온머티리얼",
+     "3,560",
+     "665",
+     "15.74%",
+     "971,414",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "유니온",
+     "2,815",
+     "625",
+     "18.17%",
+     "2,215,160",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "U-헬스케어의료정보솔루션관련": [
+    [
+     "비트컴퓨터",
+     "4,775",
+     "140",
+     "2.85%",
+     "112,385",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "GC메디아이",
+     "4,100",
+     "175",
+     "4.09%",
+     "395,157",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "인피니트헬스케어",
+     "9,740",
+     "620",
+     "5.98%",
+     "53,177",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "인성정보",
+     "904",
+     "113",
+     "11.11%",
+     "966,698",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "희귀금속(희토류)관련": [
+    [
+     "혜인",
+     "6,870",
+     "40",
+     "0.59%",
+     "4,509,641",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "LX인터내셔널",
+     "34,000",
+     "0",
+     "0.00",
+     "55,261",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "한울소재과학",
+     "1,032",
+     "3",
+     "0.29%",
+     "76,001",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "POSCO홀딩스",
+     "278,000",
+     "1,000",
+     "0.36%",
+     "152,711",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "HLB글로벌",
+     "1,152",
+     "5",
+     "0.43%",
+     "71,689",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "대원화성",
+     "1,283",
+     "7",
+     "0.54%",
+     "13,635",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "한전산업",
+     "9,970",
+     "110",
+     "1.09%",
+     "104,048",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "포스코인터내셔널",
+     "53,300",
+     "1,400",
+     "2.56%",
+     "339,937",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "EG",
+     "3,725",
+     "140",
+     "3.62%",
+     "15,280",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "쎄노텍",
+     "978",
+     "37",
+     "3.65%",
+     "82,496",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "우성머티리얼스",
+     "1,435",
+     "55",
+     "3.69%",
+     "49,799",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "포스코엠텍",
+     "11,410",
+     "540",
+     "4.52%",
+     "129,061",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "동국알앤에스",
+     "1,574",
+     "92",
+     "5.52%",
+     "129,486",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "노바텍",
+     "13,120",
+     "1,000",
+     "7.08%",
+     "311,291",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "티플랙스",
+     "2,325",
+     "205",
+     "8.10%",
+     "544,428",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "고려아연",
+     "981,000",
+     "89,000",
+     "8.32%",
+     "28,042",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "현대비앤지스틸",
+     "12,080",
+     "1,310",
+     "9.78%",
+     "476,054",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "삼화전자",
+     "1,873",
+     "292",
+     "13.49%",
+     "788,287",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "유니온머티리얼",
+     "3,560",
+     "665",
+     "15.74%",
+     "971,414",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "유니온",
+     "2,815",
+     "625",
+     "18.17%",
+     "2,215,160",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ],
+   "페라이트/희토류 관련주": [
+    [
+     "한솔테크닉스",
+     "6,140",
+     "110",
+     "1.82%",
+     "212,439",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "케스피온",
+     "1,598",
+     "23",
+     "1.46%",
+     "11,753",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "씨큐브",
+     "2,940",
+     "20",
+     "0.68%",
+     "1,464",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "태경산업",
+     "4,565",
+     "5",
+     "0.11%",
+     "18,885",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "스퀘어텍",
+     "1,759",
+     "2",
+     "0.11%",
+     "15,399",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "POSCO홀딩스",
+     "278,000",
+     "1,000",
+     "0.36%",
+     "152,711",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "대원화성",
+     "1,283",
+     "7",
+     "0.54%",
+     "13,635",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "한일화학",
+     "7,100",
+     "40",
+     "0.56%",
+     "633",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "삼화전기",
+     "26,650",
+     "550",
+     "2.02%",
+     "14,090",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "아모그린텍",
+     "6,750",
+     "190",
+     "2.74%",
+     "90,721",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "상신전자",
+     "2,540",
+     "90",
+     "3.42%",
+     "114,865",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "EG",
+     "3,725",
+     "140",
+     "3.62%",
+     "15,280",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "쎄노텍",
+     "978",
+     "37",
+     "3.65%",
+     "82,496",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "우성머티리얼스",
+     "1,435",
+     "55",
+     "3.69%",
+     "49,799",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "아모센스",
+     "5,950",
+     "250",
+     "4.03%",
+     "84,529",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "미래나노텍",
+     "5,390",
+     "230",
+     "4.09%",
+     "84,581",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "그린리소스",
+     "5,030",
+     "250",
+     "4.73%",
+     "233,451",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "동국알앤에스",
+     "1,574",
+     "92",
+     "5.52%",
+     "129,486",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "노바텍",
+     "13,120",
+     "1,000",
+     "7.08%",
+     "311,291",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "LS에코에너지",
+     "45,000",
+     "6,400",
+     "12.45%",
+     "918,253",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "삼화전자",
+     "1,873",
+     "292",
+     "13.49%",
+     "788,287",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "유니온머티리얼",
+     "3,560",
+     "665",
+     "15.74%",
+     "971,414",
+     "보기",
+     "보기",
+     "보기"
+    ],
+    [
+     "유니온",
+     "2,815",
+     "625",
+     "18.17%",
+     "2,215,160",
+     "보기",
+     "보기",
+     "보기"
+    ]
+   ]
+  }
+ },
+ "macro_probe": {
+  "미 10년물(%)": {
+   "source": "KIS 해외 기간별시세 I/Y0202",
+   "date": "20261224",
+   "close": 5.04,
+   "prev_date": "20261223",
+   "prev_close": 5.03,
+   "chg_pct": 0.2
+  },
+  "VIX": {
+   "source": "KIS 해외 기간별시세 N/VIX",
+   "date": "20261224",
+   "close": 14.82,
+   "prev_date": "20261223",
+   "prev_close": 15.68,
+   "chg_pct": -5.48
+  },
+  "원/달러": {
+   "source": "KIS 해외 기간별시세 X/FX@KRW",
+   "date": "20261225",
+   "close": 1337.0,
+   "prev_date": "20261224",
+   "prev_close": 1334.1,
+   "chg_pct": 0.22
+  },
+  "금": {
+   "source": "KIS 해외 기간별시세 N/NYGOLD",
+   "date": "20261224",
+   "close": 3646.7,
+   "prev_date": "20261223",
+   "prev_close": 3618.6,
+   "chg_pct": 0.78
+  },
+  "WTI": {
+   "source": "KIS 해외 기간별시세 N/WTIF",
+   "date": "20261224",
+   "close": 80.93,
+   "prev_date": "20261223",
+   "prev_close": 81.29,
+   "chg_pct": -0.44
+  },
+  "달러인덱스": {
+   "source": "KIS 해외선물 상품기본정보 DXH27 ICE 정산가 (Dollar Index-202703 선물, 현물지수 아님)",
+   "date": "20261224",
+   "close": 105.755,
+   "prev_date": "20261222",
+   "prev_close": 105.815,
+   "chg_pct": -0.06,
+   "contract": "DXH27",
+   "exch": "ICE",
+   "basis": "정산가",
+   "note": null,
+   "raw": {
+    "sttl_price": "105.755",
+    "sttl_date": "20261224",
+    "exch_cd": "ICE",
+    "expr_date": "20270316",
+    "sub_exch_nm": "US"
+   }
+  }
+ },
+ "dart_dozen": {
+  "status": "ok",
+  "from": "20261224",
+  "to": "20261228",
+  "corp_code": "01563667",
+  "items": []
+ },
+ "errors": [],
+ "notes": []
+}
